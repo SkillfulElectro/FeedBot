@@ -3,151 +3,95 @@
   <channel>
     <title>NYT &gt; Top Stories</title>
     <link>https://www.nytimes.com</link>
-    <atom:link href="https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml?_cb=1795848801709" rel="self" type="application/rss+xml"></atom:link>
+    <atom:link href="https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml" rel="self" type="application/rss+xml"></atom:link>
     <description></description>
     <language>en-us</language>
     <copyright>Copyright 2026 The New York Times Company</copyright>
-    <lastBuildDate>Sat, 28 Nov 2026 06:53:21 +0000</lastBuildDate>
-    <pubDate>Sat, 28 Nov 2026 05:19:36 +0000</pubDate>
+    <lastBuildDate>Sat, 28 Nov 2026 15:57:12 +0000</lastBuildDate>
+    <pubDate>Sat, 28 Nov 2026 15:28:27 +0000</pubDate>
     <image>
       <title>NYT &gt; Top Stories</title>
       <url>https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png</url>
       <link>https://www.nytimes.com</link>
     </image>
     <item>
-      <title>Russia’s Big Ambitions for A.I. Are Undercut by Constraints of War</title>
-      <link>https://www.nytimes.com/2026/11/27/world/europe/russia-ai-journey-conference.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/11/27/world/europe/russia-ai-journey-conference.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/11/27/world/europe/russia-ai-journey-conference.html" rel="standout"></atom:link>
-      <description>Russian officials see artificial intelligence as a way to solve the country’s pressing problems. But Russia’s technological development has been held back.</description>
-      <dc:creator>Ivan Nechepurenko</dc:creator>
-      <pubDate>Fri, 27 Nov 2026 21:41:12 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Artificial Intelligence</category>
+      <title>Millions of Children Are Losing Food Stamps</title>
+      <link>https://www.nytimes.com/2026/11/28/us/politics/millions-of-children-are-losing-food-stamps.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/11/28/us/politics/millions-of-children-are-losing-food-stamps.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/11/28/us/politics/millions-of-children-are-losing-food-stamps.html" rel="standout"></atom:link>
+      <description>Republicans said the cuts, part of their domestic policy bill, would root out fraud and push adults to work. But two million children have lost benefits.</description>
+      <dc:creator>Jason DeParle and Emily Kask</dc:creator>
+      <pubDate>Sat, 28 Nov 2026 10:02:18 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Law and Legislation</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">One Big Beautiful Bill Act (2025)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Food Stamps</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Parenting</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">American Enterprise Institute for Public Policy Research</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Center on Budget and Policy Priorities</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Congressional Budget Office</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Republican Party</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/11/23/multimedia/00DC-SNAP-CUTS-wthl/00DC-SNAP-CUTS-wthl-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Emily Kask for The New York Times</media:credit>
+      <media:description>Ivana Norgah in her classroom at the Wilcox Academy of Early Learning in New Orleans.</media:description>
+    </item>
+    <item>
+      <title>Ukraine’s Deep Strikes Grow in Scale and Scope Across Russia and Beyond</title>
+      <link>https://www.nytimes.com/2026/11/28/world/europe/ukraine-russia-long-range-strikes.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/11/28/world/europe/ukraine-russia-long-range-strikes.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/11/28/world/europe/ukraine-russia-long-range-strikes.html" rel="standout"></atom:link>
+      <description>A campaign aimed at depriving Moscow’s war machine of fuel, weapons and money has been criticized by the Trump administration.</description>
+      <dc:creator>Marc Santora</dc:creator>
+      <pubDate>Sat, 28 Nov 2026 13:25:27 +0000</pubDate>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Russian Invasion of Ukraine (2022)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Data Centers</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Robots and Robotics</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Sberbank</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Gref, German O</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Putin, Vladimir V</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Refineries</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Colby, Elbridge A</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Zelensky, Volodymyr</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Ukraine</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Russia</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/11/27/multimedia/27int-russia-AI-001-cfkp/27int-russia-AI-001-cfkp-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Vyacheslav Prokofyev/Sputnik, via Reuters</media:credit>
-      <media:description>In a photo released by state-run media, President Vladimir V. Putin, President Kassym-Jomart Tokayev of Kazakhstan and the chief executive of Sberbank, German O. Gref, viewed an exhibition at the A.I. Journey conference in Moscow on Thursday.</media:description>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/11/28/multimedia/28int-ukraine-air-war-01-top-kgtp/28int-ukraine-air-war-01-top-kgtp-mediumSquareAt3X-v3.jpg" width="1800"></media:content>
+      <media:credit>Reuters</media:credit>
+      <media:description>Smoke rising from an oil refinery after a Ukrainian drone strike in Moscow in September. Kyiv has been trying to turn Russia’s immense geographic scale and far-flung military and economic assets into a liability.</media:description>
     </item>
     <item>
-      <title>Trump’s Embrace of Xi and Huang Stuns China Critics in Washington</title>
-      <link>https://www.nytimes.com/2026/11/28/us/politics/trump-china-critics-nvidia.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/11/28/us/politics/trump-china-critics-nvidia.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/11/28/us/politics/trump-china-critics-nvidia.html" rel="standout"></atom:link>
-      <description>Warnings from hard-liners have grown more urgent amid what some call a winner-take-all race for A.I. dominance.</description>
-      <dc:creator>Michael Crowley</dc:creator>
-      <pubDate>Sat, 28 Nov 2026 05:19:36 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States International Relations</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Industrial Espionage</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Computer Chips</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Espionage and Intelligence Services</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">NVIDIA Corporation</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Huang, Jen-Hsun</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Xi Jinping</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">China</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/11/28/multimedia/28dc-china-hawks-01-twfl/28dc-china-hawks-01-twfl-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Kenny Holston/The New York Times</media:credit>
+      <title>Freed From a Notorious Syrian Prison, but Still Trapped by Its Terror</title>
+      <link>https://www.nytimes.com/2026/11/28/world/middleeast/freed-from-a-notorious-syrian-prison-but-still-trapped-by-its-terror.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/11/28/world/middleeast/freed-from-a-notorious-syrian-prison-but-still-trapped-by-its-terror.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/11/28/world/middleeast/freed-from-a-notorious-syrian-prison-but-still-trapped-by-its-terror.html" rel="standout"></atom:link>
+      <description>Ahmed al-Shalh expected to perish in Sednaya prison. Abruptly released after a decade, he reveled in marriage and fatherhood but struggled to shake his ghosts.</description>
+      <dc:creator>Raja Abdulrahim</dc:creator>
+      <pubDate>Sat, 28 Nov 2026 10:00:23 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Syria</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">War and Armed Conflicts</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Sednaya Prison (Syria)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Political Prisoners</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Torture</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Human Rights and Human Rights Violations</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Refugees and Displaced Persons</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Assad, Bashar al-</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">vis-photo</category>
+      <media:content height="1802" medium="image" url="https://static01.nyt.com/images/2026/11/28/multimedia/28syria-prisoner-01-bflz/28syria-prisoner-01-bflz-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Nicole Tung for The New York Times</media:credit>
     </item>
     <item>
-      <title>Andrea Stewart-Cousins, New York’s First Female Senate Majority Leader, Dies</title>
-      <link>https://www.nytimes.com/2026/11/27/us/andrea-stewart-cousins-dead.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/11/27/us/andrea-stewart-cousins-dead.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/11/27/us/andrea-stewart-cousins-dead.html" rel="standout"></atom:link>
-      <description>Ms. Stewart-Cousins, 76, served in the State Senate for 20 years. Her sudden death leaves a leadership void among top state Democrats.</description>
-      <dc:creator>Benjamin Oreskes, Maya King and Dana Rubinstein</dc:creator>
-      <pubDate>Sat, 28 Nov 2026 03:28:49 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">State Legislatures</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Stewart-Cousins, Andrea</category>
-      <media:content height="1701" medium="image" url="https://static01.nyt.com/images/2026/11/27/multimedia/27met-cousins-death-kpcz/27met-cousins-death-kpcz-mediumSquareAt3X.jpg" width="1700"></media:content>
-      <media:credit>Erika P. Rodríguez for The New York Times</media:credit>
-      <media:description>Ms. Stewart-Cousins, the majority leader of the New York State Senate, at a leadership reception on Nov. 7, 2025.</media:description>
+      <title>My Balloon Training for the Macy’s Thanksgiving Day Parade</title>
+      <link>https://www.nytimes.com/2026/11/25/podcasts/the-daily/dont-let-go-my-balloon-training-for-the-macys-thanksgiving-day-parade.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/11/25/podcasts/the-daily/dont-let-go-my-balloon-training-for-the-macys-thanksgiving-day-parade.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/11/25/podcasts/the-daily/dont-let-go-my-balloon-training-for-the-macys-thanksgiving-day-parade.html" rel="standout"></atom:link>
+      <description>For the 100th parade, our host flew one of its icons.</description>
+      <dc:creator>Michael Barbaro and Graham Dickie</dc:creator>
+      <pubDate>Thu, 26 Nov 2026 10:15:43 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Thanksgiving Day</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Macy&#39;s Inc</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Parades</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">New York City</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Balloons (Toys)</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/11/21/multimedia/daily-thanksgiving-promo-2-balloons-cwkg/daily-thanksgiving-promo-2-balloons-cwkg-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Graham Dickie for The New York Times</media:credit>
     </item>
     <item>
-      <title>Supreme Court Rulings Cheered by Republicans Wound Up Hurting Them</title>
-      <link>https://www.nytimes.com/2026/11/27/us/politics/supreme-court-rulings-midterms-voting.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/11/27/us/politics/supreme-court-rulings-midterms-voting.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/11/27/us/politics/supreme-court-rulings-midterms-voting.html" rel="standout"></atom:link>
-      <description>Decisions on voting rights, immigration and corruption generated a backlash that helped spur turnout that drove the Democratic sweep of Congress.</description>
-      <dc:creator>Carl Hulse</dc:creator>
-      <pubDate>Sat, 28 Nov 2026 02:46:33 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Midterm Elections (2026)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Voting Rights Act (1965)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Redistricting and Reapportionment</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Corruption (Institutional)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Democratic Party</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Republican Party</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Supreme Court (US)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Emanuel, Rahm</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Colom, Scott</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Clyburn, James E</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Blumenthal, Richard</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Roberts, John G Jr</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Mississippi</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">South Carolina</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">United States</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/11/27/multimedia/00DC-BACKLASH-01-vzhc/00DC-BACKLASH-01-vzhc-mediumSquareAt3X-v2.jpg" width="1800"></media:content>
-      <media:credit>Alex Kent/The New York Times</media:credit>
-      <media:description>Other Supreme Court rulings influenced the election as well, including a decision allowing construction of the White House ballroom to continue.</media:description>
-    </item>
-    <item>
-      <title>Five Big Questions for the 2028 Presidential Race</title>
-      <link>https://www.nytimes.com/2026/11/27/us/politics/2028-presidential-race-questions.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/11/27/us/politics/2028-presidential-race-questions.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/11/27/us/politics/2028-presidential-race-questions.html" rel="standout"></atom:link>
-      <description>Will JD Vance and Marco Rubio run? What about Kamala Harris and Alexandria Ocasio-Cortez? And, of course, what role will President Trump play?</description>
-      <dc:creator>Tim Balk</dc:creator>
-      <pubDate>Fri, 27 Nov 2026 23:51:52 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Presidential Election of 2028</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Primaries and Caucuses</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Ocasio-Cortez, Alexandria</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Harris, Kamala D</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Vance, J D</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Rubio, Marco</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Democratic Party</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Republican Party</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/11/27/multimedia/27pol-2028-five-questions-01-bqvw/27pol-2028-five-questions-01-bqvw-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Alex Kent/The New York Times</media:credit>
-      <media:description>The 2028 race for the White House is quietly taking shape, even though no major candidates have announced campaigns yet.</media:description>
-    </item>
-    <item>
-      <title>Black Friday Deals and Holiday Sales Are Big Money for Influencers</title>
-      <link>https://www.nytimes.com/2026/11/27/business/influencers-black-friday-deals-holiday-shopping.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/11/27/business/influencers-black-friday-deals-holiday-shopping.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/11/27/business/influencers-black-friday-deals-holiday-shopping.html" rel="standout"></atom:link>
-      <description>A growing part of a brand’s Black Friday and Cyber Monday marketing strategy rests on paying top dollar for social media influencers to post videos.</description>
-      <dc:creator>Aruni Soni and Kim Bhasin</dc:creator>
-      <pubDate>Fri, 27 Nov 2026 15:29:05 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Advertising and Marketing</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Social Media</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Online Advertising</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">E-Commerce</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Shopping and Retail</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Black Friday and Cyber Monday (Shopping)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Fashion and Apparel</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Cosmetics and Toiletries</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Gifts</category>
-      <category domain="">Social Media Influencers</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Instagram Inc</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">L&#39;Oreal SA</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Interactive Advertising Bureau</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">TikTok (ByteDance)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Unilever NV</category>
-      <media:content height="1802" medium="image" url="https://static01.nyt.com/images/2026/11/27/multimedia/27biz-influencer-holiday-shopping-mcvk/27biz-influencer-holiday-shopping-mcvk-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Brian Karlsson for The New York Times</media:credit>
-      <media:description>The holiday season is when many social media influencers, like Brie DElia, can greatly increase their monthly income.</media:description>
-    </item>
-    <item>
-      <title>Some Americans canceled or postponed Thanksgiving dinners amid power outages and storms.</title>
+      <title>After Storms and Power Outages, Some Try Thanksgiving Do-Overs</title>
       <link>https://www.nytimes.com/2026/11/27/us/thanksgiving-delayed-storm.html</link>
       <guid isPermaLink="true">https://www.nytimes.com/2026/11/27/us/thanksgiving-delayed-storm.html</guid>
       <atom:link href="https://www.nytimes.com/2026/11/27/us/thanksgiving-delayed-storm.html" rel="standout"></atom:link>
@@ -164,199 +108,111 @@
       <media:description>Parade floats were lined up on Manhattan’s Upper West Side, where the Macy’s Thanksgiving Day Parade was postponed because of weather. Storms forced many Americans to change Thanksgiving plans on Thursday.</media:description>
     </item>
     <item>
-      <title>What to Know About the (Rescheduled) Macy’s Thanksgiving Parade</title>
-      <link>https://www.nytimes.com/2026/11/27/nyregion/rescheduled-macys-thanksgiving-parade.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/11/27/nyregion/rescheduled-macys-thanksgiving-parade.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/11/27/nyregion/rescheduled-macys-thanksgiving-parade.html" rel="standout"></atom:link>
-      <description>Yes, there will be balloons. Some people even got a sneak peek at them. Here’s what to expect for Saturday’s version of the postponed holiday event.</description>
-      <dc:creator>Christopher Maag</dc:creator>
-      <pubDate>Fri, 27 Nov 2026 22:32:37 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Parades</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Thanksgiving Day</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">New York City</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/11/27/multimedia/27met-saturday-parade-WTK-cglh/27met-saturday-parade-WTK-cglh-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Graham Dickie for The New York Times</media:credit>
-      <media:description>Smiling at inflation? The Macy’s Thanksgiving Day Parade balloons returned to New York on Friday afternoon.</media:description>
-    </item>
-    <item>
-      <title>Thanksgiving Storm Leaves More Than 400,000 Without Power on the East Coast</title>
-      <link>https://www.nytimes.com/2026/11/27/us/thanksgiving-weather-east-coast-storm.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/11/27/us/thanksgiving-weather-east-coast-storm.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/11/27/us/thanksgiving-weather-east-coast-storm.html" rel="standout"></atom:link>
-      <description>Conditions continued to improve on Friday after heavy rain and strong winds lashed the coast from Virginia to New York. But many remained without power and travel disruptions persisted.</description>
-      <dc:creator>Qasim Nauman, Francesca Regalado and Amanda Holpuch</dc:creator>
-      <pubDate>Sat, 28 Nov 2026 02:11:55 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Weather</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">National Weather Service</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">New England States (US)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Northeastern States (US)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Mid-Atlantic States (US)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">New York City</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Thanksgiving Day</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Power Failures and Blackouts</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Delays (Transportation)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Central Park (Manhattan, NY)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">East Coast (US)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">New Jersey</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">New York Metropolitan Area</category>
-      <media:content height="1801" medium="image" url="https://static01.nyt.com/images/2026/11/27/multimedia/27xp-storm-toll-01-htqv/27xp-storm-toll-01-htqv-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Anna Rose Layden/Reuters</media:credit>
-      <media:description>A downed tree crushes a car during a rain storm near the Van Ness neighborhood in Washington D.C. on Thursday.</media:description>
-    </item>
-    <item>
-      <title>It’s Boom Times for Old TV Shows. New TV, Not So Much.</title>
-      <link>https://www.nytimes.com/2026/11/27/business/media/old-tv-shows-mad-men.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/11/27/business/media/old-tv-shows-mad-men.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/11/27/business/media/old-tv-shows-mad-men.html" rel="standout"></atom:link>
-      <description>Fewer original series, decision fatigue and a desire for comfort have viewers escaping to the past.</description>
-      <dc:creator>John Koblin</dc:creator>
-      <pubDate>Fri, 27 Nov 2026 17:02:48 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Television</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Ratings (Audience Measurement)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Bloys, Casey</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Greenblatt, Robert</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Landgraf, John</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">Band of Brothers (TV Program)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">Seinfeld (TV Program)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">Stranger Things (TV Program)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">Grand Theft Auto VI (Video Game)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">Cheers (TV Program)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">The Pitt (TV Program)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">Succession (TV Program)</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/11/27/business/00biz-library-tv/00biz-library-tv-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Ricardo Santos</media:credit>
-    </item>
-    <item>
-      <title>2 TV Shows Take on Sam Bankman-Fried and FTX</title>
-      <link>https://www.nytimes.com/2026/11/27/business/media/sam-bankman-fried-ftx-altruists.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/11/27/business/media/sam-bankman-fried-ftx-altruists.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/11/27/business/media/sam-bankman-fried-ftx-altruists.html" rel="standout"></atom:link>
-      <description>The limited series “The Altruists” and the documentary “The Boy Who Stole Billions?” offer different takes on the crypto exchange founder’s role in one of the largest frauds in history.</description>
-      <dc:creator>Nicole Sperling</dc:creator>
-      <pubDate>Fri, 27 Nov 2026 10:02:09 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Television</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Documentary Films and Programs</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Virtual Currency</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Frauds and Swindling</category>
+      <title>Pedro Pascal’s Life Began With a Rupture. He’s Still Coming to Terms With It.</title>
+      <link>https://www.nytimes.com/2026/11/28/magazine/pedro-pascal-interview.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/11/28/magazine/pedro-pascal-interview.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/11/28/magazine/pedro-pascal-interview.html" rel="standout"></atom:link>
+      <description>At 51, the actor and “Behemoth!” star is navigating his past and embracing his present. </description>
+      <dc:creator>Lulu Garcia-Navarro</dc:creator>
+      <pubDate>Sat, 28 Nov 2026 14:48:44 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Theater</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Content Type: Personal Profile</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">The Altruists (TV Program)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Moore, Graham</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Netflix Inc</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">The Boy Who Stole Billions? (TV Program)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Burstein, Nanette</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Amazon.com Inc</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Bankman-Fried, Sam</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Ellison, Caroline (1994- )</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">HK FTX Trading Ltd (Futures Exchange)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Alameda Research LLC</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Movies</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Refugees and Displaced Persons</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">LAByrinth Theater Co</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Cruz, Nilo</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Ibsen, Henrik</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Pascal, Pedro</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Williams, Florence</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Chile</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">California</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Cuba</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Los Angeles (Calif)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">New York City</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Orange County (Calif)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">San Antonio (Tex)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Santiago (Chile)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">Behemoth (Movie)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">Game of Thrones (TV Program)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">The Mandalorian (TV Program)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">The Last of Us (TV Program)</category>
+      <media:content height="1802" medium="image" url="https://static01.nyt.com/images/2026/12/06/magazine/06mag-interview-pascal-05/06mag-interview-pascal-05-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Philip Montgomery for The New York Times</media:credit>
     </item>
     <item>
-      <title>For One Stormy Moment, D.C. Reveled in a Blank Wall Where Trump’s Name Once Hung</title>
-      <link>https://www.nytimes.com/2026/11/27/us/politics/kennedy-center-trump-name-tarp.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/11/27/us/politics/kennedy-center-trump-name-tarp.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/11/27/us/politics/kennedy-center-trump-name-tarp.html" rel="standout"></atom:link>
-      <description>High winds dislodged a section of tarp obscuring the removal of the president’s name from the John F. Kennedy Center for the Performing Arts, whipping up some members of the capital.</description>
-      <dc:creator>Elizabeth Williamson</dc:creator>
-      <pubDate>Sat, 28 Nov 2026 01:26:03 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Building (Construction)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Kennedy, John F, Center for the Performing Arts</category>
+      <title>What the World’s Richest Man Did to the World’s Poorest Children</title>
+      <link>https://www.nytimes.com/2026/11/28/opinion/elon-musk-usaid-south-sudan.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/11/28/opinion/elon-musk-usaid-south-sudan.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/11/28/opinion/elon-musk-usaid-south-sudan.html" rel="standout"></atom:link>
+      <description>In South Sudan, I discovered more deaths as a result of Elon Musk’s U.S.A.I.D. cuts.</description>
+      <dc:creator>Nicholas Kristof</dc:creator>
+      <pubDate>Sat, 28 Nov 2026 12:20:07 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Humanitarian Aid</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">United States Agency for International Development</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Musk, Elon</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Kennedy, John Fitzgerald</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Floca, Matt</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Beatty, Joyce</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Washington (DC)</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/11/27/multimedia/27dc-tarps-lpjw/27dc-tarps-lpjw-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Salwan Georges for The New York Times</media:credit>
-      <media:description>A tarp covered the facade of the John F. Kennedy Center for the Performing Arts in September.</media:description>
-    </item>
-    <item>
-      <title>Planning Board to Hold Last-Minute Meeting to Consider Trump’s D.C. Construction</title>
-      <link>https://www.nytimes.com/2026/11/27/us/politics/planning-board-trump-construction-meeting.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/11/27/us/politics/planning-board-trump-construction-meeting.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/11/27/us/politics/planning-board-trump-construction-meeting.html" rel="standout"></atom:link>
-      <description>President Trump will lose control over the National Capital Planning Commission after Democrats take control of Congress in January. It could give final approval to some of his prized projects.</description>
-      <dc:creator>Luke Broadwater</dc:creator>
-      <pubDate>Sat, 28 Nov 2026 02:33:52 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">National Parks, Monuments and Seashores</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Building (Construction)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Democratic Party</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">National Capital Planning Commission</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">East Potomac Park (Washington, DC)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Washington (DC)</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/11/27/multimedia/27dc-planning-pzmq/27dc-planning-pzmq-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Eric Lee for The New York Times</media:credit>
-      <media:description>East Potomac Park last month, one of the sites of President Trump’s proposed construction projects around the city.</media:description>
-    </item>
-    <item>
-      <title>Princess Kate’s Cancer Documentary ‘Heal’: 3 Takeaways</title>
-      <link>https://www.nytimes.com/2026/11/27/world/europe/princess-catherine-kate-heal-cancer-documentary.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/11/27/world/europe/princess-catherine-kate-heal-cancer-documentary.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/11/27/world/europe/princess-catherine-kate-heal-cancer-documentary.html" rel="standout"></atom:link>
-      <description>‘Heal,’ a 30-minute authorized documentary released this week, offers glimpses into Catherine’s recovery since her 2024 cancer diagnosis and treatment.</description>
-      <dc:creator>Megan Specia</dc:creator>
-      <pubDate>Sat, 28 Nov 2026 01:35:00 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Documentary Films and Programs</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Cancer</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Hikes and Hiking</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">England</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Great Britain</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Catherine, Princess of Wales</category>
-      <media:content height="1798" medium="image" url="https://static01.nyt.com/images/2026/11/27/multimedia/27int-uk-royals-catherine-cancer--pkgv/27int-uk-royals-catherine-cancer--pkgv-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Pool photo by Aaron Chown</media:credit>
-      <media:description>Catherine, Princess of Wales, touring a hospital wing in Bordon, England, in November.</media:description>
-    </item>
-    <item>
-      <title>I Prosecuted Government Corruption. We’re in Trouble.</title>
-      <link>https://www.nytimes.com/2026/11/27/opinion/corruption-government-prosecutions.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/11/27/opinion/corruption-government-prosecutions.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/11/27/opinion/corruption-government-prosecutions.html" rel="standout"></atom:link>
-      <description>Federal prosecutors will struggle to prosecute any corrupt government official for years.</description>
-      <dc:creator>Kate Gilbert</dc:creator>
-      <pubDate>Fri, 27 Nov 2026 11:00:10 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Corruption (Institutional)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Federal-State Relations (US)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">South Sudan</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Juba (South Sudan)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">International Relations</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Politics and Government</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Government Employees</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Justice Department</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Ethics and Official Misconduct</category>
-      <media:content height="1799" medium="image" url="https://static01.nyt.com/images/2026/11/27/opinion/27gilbert/27gilbert-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Álvaro Bernis</media:credit>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/11/29/multimedia/00kristof-aid-13-kqpg/00kristof-aid-13-kqpg-mediumSquareAt3X-v2.jpg" width="1800"></media:content>
+      <media:credit>Malin Fezehai for The New York Times</media:credit>
     </item>
     <item>
-      <title>What to Do About the Epidemic of Bad Dogs</title>
-      <link>https://www.nytimes.com/2026/11/27/opinion/what-to-do-about-the-epidemic-of-bad-dogs.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/11/27/opinion/what-to-do-about-the-epidemic-of-bad-dogs.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/11/27/opinion/what-to-do-about-the-epidemic-of-bad-dogs.html" rel="standout"></atom:link>
-      <description>The status quo view of good and bad dog behavior is often deeply unfair to dogs.</description>
-      <dc:creator>Jessica Pierce</dc:creator>
-      <pubDate>Fri, 27 Nov 2026 16:39:59 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Dogs</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Animal Behavior</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Pets</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/11/30/opinion/27pierce/27pierce-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Mark Krzepis</media:credit>
+      <title>I Interrogated Saddam Hussein. This Is What We Got Wrong.</title>
+      <link>https://www.nytimes.com/2026/11/28/opinion/saddam-hussein-us-iraq-war.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/11/28/opinion/saddam-hussein-us-iraq-war.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/11/28/opinion/saddam-hussein-us-iraq-war.html" rel="standout"></atom:link>
+      <description>As the Iraqi dictator’s chief F.B.I. interrogator, I learned how much pre-Iraq war profilers got wrong about him.</description>
+      <dc:creator>George Piro</dc:creator>
+      <pubDate>Sat, 28 Nov 2026 15:17:54 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">International Relations</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Intelligence and Intelligence Tests (IQ)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Federal Bureau of Investigation</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Hussein, Saddam</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Iraq</category>
+      <media:content height="1801" medium="image" url="https://static01.nyt.com/images/2026/12/08/opinion/28piro1/08piro1-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>A. Abbas/Magnum Photos</media:credit>
     </item>
     <item>
-      <title>Anita DeFrantz, Who Rowed Her Way Into Olympic History, Dies at 74</title>
-      <link>https://www.nytimes.com/2026/11/27/sports/anita-defrantz-dead.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/11/27/sports/anita-defrantz-dead.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/11/27/sports/anita-defrantz-dead.html" rel="standout"></atom:link>
-      <description>She was the first Black woman to win an Olympic medal in rowing. She then became a relentless advocate for women’s inclusion in the Olympics.</description>
-      <dc:creator>Jeré Longman</dc:creator>
-      <pubDate>Sat, 28 Nov 2026 01:52:45 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Anita DeFrantz</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Rowing</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Black People</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Deaths (Obituaries)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Olympic Games (1980)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Women and Girls</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Records and Achievements</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Olympic Games (1976)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">International Olympic Committee</category>
+      <title>Retail Therapy</title>
+      <link>https://www.nytimes.com/2026/11/28/briefing/retail-therapy.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/11/28/briefing/retail-therapy.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/11/28/briefing/retail-therapy.html" rel="standout"></atom:link>
+      <description>It’s holiday shopping season. Do not panic.</description>
+      <dc:creator>Melissa Kirsch</dc:creator>
+      <pubDate>Sat, 28 Nov 2026 11:19:47 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">internal-storyline-no</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">internal-open-access-from-nl</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Gifts</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Shopping and Retail</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Thanksgiving Day</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">E-Commerce</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/11/30/multimedia/28themorning-nl/28themorning-nl-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>María Jesús Contreras</media:credit>
+    </item>
+    <item>
+      <title>Canada’s Arctic Reservists Know the Land. Fewer Young People Do.</title>
+      <link>https://www.nytimes.com/2026/11/28/world/canada/canada-rangers-quebec-arctic-military.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/11/28/world/canada/canada-rangers-quebec-arctic-military.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/11/28/world/canada/canada-rangers-quebec-arctic-military.html" rel="standout"></atom:link>
+      <description>Canada relies on Inuit and First Nations Rangers’ traditional knowledge of the land to protect its most inhospitable corners. But that knowledge is disappearing.</description>
+      <dc:creator>Norimitsu Onishi and Renaud Philippe</dc:creator>
+      <pubDate>Sat, 28 Nov 2026 10:00:44 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Canada</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Quebec Province (Canada)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Umiujaq (Quebec)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Indigenous People</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Arctic Regions</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Defense and Military Forces</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Carney, Mark J</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States International Relations</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Iqaluit (Nunavut)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">vis-photo</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">International Relations</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/11/28/multimedia/28int-Canada-rangers-01-kzlq-copy-promo/28int-Canada-rangers-01-kzlq-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Renaud Philippe for The New York Times</media:credit>
     </item>
   </channel>
 </rss>

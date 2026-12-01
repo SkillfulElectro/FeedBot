@@ -3,222 +3,68 @@
   <channel>
     <title>NYT &gt; Top Stories</title>
     <link>https://www.nytimes.com</link>
-    <atom:link href="https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml?_cb=1796043974973" rel="self" type="application/rss+xml"></atom:link>
+    <atom:link href="https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml" rel="self" type="application/rss+xml"></atom:link>
     <description></description>
     <language>en-us</language>
     <copyright>Copyright 2026 The New York Times Company</copyright>
-    <lastBuildDate>Mon, 30 Nov 2026 13:06:15 +0000</lastBuildDate>
-    <pubDate>Mon, 30 Nov 2026 12:37:33 +0000</pubDate>
+    <lastBuildDate>Tue, 01 Dec 2026 04:00:02 +0000</lastBuildDate>
+    <pubDate>Tue, 01 Dec 2026 03:59:22 +0000</pubDate>
     <image>
       <title>NYT &gt; Top Stories</title>
       <url>https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png</url>
       <link>https://www.nytimes.com</link>
     </image>
     <item>
-      <title>Vox Party Gains as Spain Swings Right, Testing European Politics</title>
-      <link>https://www.nytimes.com/2026/11/30/world/europe/spain-europe-far-right.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/11/30/world/europe/spain-europe-far-right.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/11/30/world/europe/spain-europe-far-right.html" rel="standout"></atom:link>
-      <description>The far right’s strong performance on Sunday could be a prelude to bigger nationalist wins in Europe over the coming year. But the picture is still complex.</description>
-      <dc:creator>Mark Landler</dc:creator>
-      <pubDate>Mon, 30 Nov 2026 08:49:44 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Europe</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Spain</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Sanchez Perez-Castejon, Pedro (1972- )</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Poland</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">France</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Germany</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Hungary</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Serbia</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Meloni, Giorgia (1977- )</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Macron, Emmanuel (1977- )</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Le Pen, Marine</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Vucic, Aleksandar</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Orban, Viktor</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Alternative for Germany</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">France Unbowed (Political Party)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">National Rally (France)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Nationalism (Theory and Philosophy)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Elections</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/11/30/multimedia/30int-spain-assess-cmlq/30int-spain-assess-cmlq-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Emilio Morenatti/Associated Press</media:credit>
-      <media:description>A polling station in Barcelona, Spain, on Sunday. Voters in a dozen other European countries are expected to go to the polls next year. </media:description>
-    </item>
-    <item>
-      <title>Spain’s Far Right Weighs Joining Coalition as Sánchez Quits as Socialist Chief</title>
-      <link>https://www.nytimes.com/2026/11/30/world/europe/spain-election-results-vox-feijoo.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/11/30/world/europe/spain-election-results-vox-feijoo.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/11/30/world/europe/spain-election-results-vox-feijoo.html" rel="standout"></atom:link>
-      <description>Vox, a far-right party, made large gains in the general election, helping to defeat Prime Minister Pedro Sánchez, who resigned as leader of the left-wing Socialist Party.</description>
-      <dc:creator>Carlos Barragán</dc:creator>
-      <pubDate>Mon, 30 Nov 2026 11:32:21 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Spain</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Europe</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Abascal, Santiago</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Feijoo, Alberto Nunez</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Popular Party (Spain)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Vox (Spanish Political Party)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Legislatures and Parliaments</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Elections</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/11/30/multimedia/30int-spain-feijoo-bvwp/30int-spain-feijoo-bvwp-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Thomas Coex/Agence France-Presse — Getty Images</media:credit>
-      <media:description>Santiago Abascal, center, leader of the far-right Vox party, addressing supporters in Madrid after the election on Sunday. Vox won 52 seats in Parliament, up from 33.</media:description>
-    </item>
-    <item>
-      <title>Who Is Alberto Núñez Feijóo, Spain’s Presumed New Leader?</title>
-      <link>https://www.nytimes.com/2026/11/29/world/europe/alberto-nunez-feijoo-spain.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/11/29/world/europe/alberto-nunez-feijoo-spain.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/11/29/world/europe/alberto-nunez-feijoo-spain.html" rel="standout"></atom:link>
-      <description>With Spain’s right-wing opposition triumphing at the polls, Mr. Feijóo, a mainstream conservative, is the favorite to head the next government.</description>
-      <dc:creator>Jason Horowitz and Carlos Barragán</dc:creator>
-      <pubDate>Mon, 30 Nov 2026 01:53:33 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Politics and Government</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Elections</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Feijoo, Alberto Nunez</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Popular Party (Spain)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Sanchez Perez-Castejon, Pedro (1972- )</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Spanish Socialist Workers&#39; Party</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Vox (Spanish Political Party)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Spain</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Galicia (Spain)</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/11/29/multimedia/29int-spain-feijoo-qzbg/29int-spain-feijoo-qzbg-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Marcelo Del Pozo/Reuters</media:credit>
-      <media:description>Alberto Núñez Feijóo during a campaign closing rally on Friday in Seville, Spain.</media:description>
-    </item>
-    <item>
-      <title>Trump Family’s Ties to Nvidia Draw Questions and Criticism</title>
-      <link>https://www.nytimes.com/2026/11/30/us/politics/trump-family-nvidia-investments-ai-crypto.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/11/30/us/politics/trump-family-nvidia-investments-ai-crypto.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/11/30/us/politics/trump-family-nvidia-investments-ai-crypto.html" rel="standout"></atom:link>
-      <description>The Trump family is invested in data center and artificial intelligence firms that have partnerships with Nvidia, creating new concerns about conflicts of interest.</description>
-      <dc:creator>Eric Lipton</dc:creator>
-      <pubDate>Mon, 30 Nov 2026 10:04:20 +0000</pubDate>
+      <title>A White House Ally Could Soon Assume Watchdog Role</title>
+      <link>https://www.nytimes.com/2026/11/30/us/politics/trump-eric-ueland-gao.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/11/30/us/politics/trump-eric-ueland-gao.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/11/30/us/politics/trump-eric-ueland-gao.html" rel="standout"></atom:link>
+      <description>If confirmed, Eric Ueland would receive a 15-year term leading an oversight agency that has recently uncovered a pattern of White House violations.</description>
+      <dc:creator>Tony Romm and Carl Hulse</dc:creator>
+      <pubDate>Mon, 30 Nov 2026 23:25:30 +0000</pubDate>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Artificial Intelligence</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Stocks and Bonds</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Data Centers</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Conflicts of Interest</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">1789 Capital</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">American Bitcoin Corp</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">NVIDIA Corporation</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Huang, Jen-Hsun</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Ethics and Official Misconduct</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Federal Aid (US)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Foreign Aid</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Politics and Government</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Appointments and Executive Changes</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Federal Budget (US)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Government Accountability Office</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Vought, Russell T</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Murkowski, Lisa</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Paul, Rand</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J Jr</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Eric F (1984- )</category>
-      <media:content height="1799" medium="image" url="https://static01.nyt.com/images/2026/11/30/multimedia/30dc-Nvidia-Hut8-phbl/30dc-Nvidia-Hut8-phbl-mediumSquareAt3X-v2.jpg" width="1800"></media:content>
-      <media:credit>Doug Mills/The New York Times</media:credit>
-      <media:description>President Trump’s two elder sons, Donald Trump Jr., left, and Eric Trump, are officers at firms that have invested with Nvidia at several tech companies.</media:description>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Office of Management and Budget (US)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Ueland, Eric</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Senate Committee on Homeland Security and Governmental Affairs</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/11/30/multimedia/30dc-budget-oversight-01-kmqh/30dc-budget-oversight-01-kmqh-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Haiyun Jiang for The New York Times</media:credit>
+      <media:description>If Eric Ueland is confirmed by the Senate, he would transfer from helping run the president’s budgetary operation to overseeing its activities on behalf of Congress for the next 15 years.</media:description>
     </item>
     <item>
-      <title>What Taiwan Can Teach America About Building a Chip Industry</title>
-      <link>https://www.nytimes.com/2026/11/30/business/taiwan-chips-industrial-policy.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/11/30/business/taiwan-chips-industrial-policy.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/11/30/business/taiwan-chips-industrial-policy.html" rel="standout"></atom:link>
-      <description>As Washington pours billions into semiconductor manufacturing, an earlier experiment in Taiwan offers lessons in what government can — and cannot — accomplish.</description>
-      <dc:creator>Steve Lohr</dc:creator>
-      <pubDate>Mon, 30 Nov 2026 10:00:57 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Taiwan</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Computer Chips</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Chang, Morris</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Hsinchu (Taiwan)</category>
+      <title>Judge Delays Execution of Fort Hood Shooter</title>
+      <link>https://www.nytimes.com/2026/11/30/us/politics/fort-hood-nidal-hasan-execution.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/11/30/us/politics/fort-hood-nidal-hasan-execution.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/11/30/us/politics/fort-hood-nidal-hasan-execution.html" rel="standout"></atom:link>
+      <description>Former Maj. Nidal Malik Hasan had been scheduled to die by firing squad on Thursday for the murders of 13 people at Fort Hood in 2009. The judge gave him until June 1 to file a full challenge.</description>
+      <dc:creator>John Ismay and Jenna Ebbers</dc:creator>
+      <pubDate>Tue, 01 Dec 2026 01:41:38 +0000</pubDate>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Politics and Government</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Innovation</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">United States</category>
-      <media:content height="1799" medium="image" url="https://static01.nyt.com/images/2026/11/02/multimedia/02biz-taiwan-chips-01-fhzl/02biz-taiwan-chips-01-fhzl-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Lam Yik Fei for The New York Times</media:credit>
-      <media:description>Hsinchu Science Park became ground zero for Taiwan’s rise as a high-tech economy.</media:description>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Hasan, Nidal Malik</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Fort Hood (Tex)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Fort Hood Shooting (2009)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Capital Punishment</category>
+      <media:content height="1801" medium="image" url="https://static01.nyt.com/images/2026/11/30/arts/2026-11-30T153455Z_1420251621_RC28YOAQUUV9_RTRMADP_3_USA-MILITARY-EXECUTION/2026-11-30T153455Z_1420251621_RC28YOAQUUV9_RTRMADP_3_USA-MILITARY-EXECUTION-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Doug Barrett/Reuters</media:credit>
     </item>
     <item>
-      <title>Rodrigo Duterte, Former President of Philippines, Pleaded Not Guilty at His I.C.C. Trial. Here’s What to Know.</title>
-      <link>https://www.nytimes.com/2026/11/29/world/asia/rodrigo-duterte-drug-war-icc-trial.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/11/29/world/asia/rodrigo-duterte-drug-war-icc-trial.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/11/29/world/asia/rodrigo-duterte-drug-war-icc-trial.html" rel="standout"></atom:link>
-      <description>Rodrigo Duterte, the former president of the Philippines, is on trial at an international court for his brutal crackdown on drugs. But he remains popular at home.</description>
-      <dc:creator>Verena Hölzl, Aie Balagtas See and Jeanna Smialek</dc:creator>
-      <pubDate>Mon, 30 Nov 2026 10:57:54 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Drug Abuse and Traffic</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Politics and Government</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">War Crimes, Genocide and Crimes Against Humanity</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Deaths (Fatalities)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">International Criminal Court</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Duterte, Rodrigo</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Philippines</category>
-      <media:content height="1801" medium="image" url="https://static01.nyt.com/images/2026/11/30/multimedia/30int-icc-duterte-wtk-01-jcph/30int-icc-duterte-wtk-01-jcph-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Ilvy Njiokiktjien for The New York Times</media:credit>
-      <media:description>Supporters of former President Rodrigo Duterte of the Philippines gathered outside the International Criminal Court detention center, on the outskirts of The Hague, in February.</media:description>
-    </item>
-    <item>
-      <title>Beyond Resilience: How Life Goes On in Lebanon</title>
-      <link>https://www.nytimes.com/2026/11/30/world/middleeast/beyond-resilience-beirut-lebanon.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/11/30/world/middleeast/beyond-resilience-beirut-lebanon.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/11/30/world/middleeast/beyond-resilience-beirut-lebanon.html" rel="standout"></atom:link>
-      <description>The country’s people are known for enduring through hardship and turmoil, but many are exhausted by the suffering and dread of daily life after another year of conflict.</description>
-      <dc:creator>Abdi Latif Dahir and Laura Boushnak</dc:creator>
-      <pubDate>Mon, 30 Nov 2026 11:12:41 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Beirut (Lebanon)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Hezbollah</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Iran</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Dahiya (Lebanon)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Israel</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Lebanon</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">vis-photo</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">War and Armed Conflicts</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">US and Israeli Attack on Iran (2026)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Refugees and Displaced Persons</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Evacuations and Evacuees</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Anxiety and Stress</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Drones (Pilotless Planes)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Tripoli (Lebanon)</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/11/04/multimedia/04Lebanon-resilience-01-tgzb/04Lebanon-resilience-01-tgzb-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:description>In Lebanon, life and loss have long existed side by side, often in the most extraordinary ways.</media:description>
-    </item>
-    <item>
-      <title>Held Back on Gaza Deal, Trump Convenes Board of Peace</title>
-      <link>https://www.nytimes.com/2026/11/30/world/middleeast/gaza-board-of-peace-trump.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/11/30/world/middleeast/gaza-board-of-peace-trump.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/11/30/world/middleeast/gaza-board-of-peace-trump.html" rel="standout"></atom:link>
-      <description>President Trump’s aides have voiced increasing frustration over delays in his peace plan for Gaza, and have pressed Prime Minister Benjamin Netanyahu of Israel to move ahead with the truce.</description>
-      <dc:creator>Adam Rasgon and Aaron Boxerman</dc:creator>
-      <pubDate>Mon, 30 Nov 2026 12:37:33 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Israel-Gaza War (2023- )</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Peace Process</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Board of Peace</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Netanyahu, Benjamin</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Kushner, Jared</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Mladenov, Nickolay E</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Gaza Strip</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Palestinians</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States International Relations</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/11/29/multimedia/29int-gaza-bop-photo1-clbh/29int-gaza-bop-photo1-clbh-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Bashar Taleb/Agence France-Presse — Getty Images</media:credit>
-      <media:description>Little of the ambitious vision for Gaza outlined by the Trump administration has come to pass. The Jabaliya refugee camp on Saturday. </media:description>
-    </item>
-    <item>
-      <title>Our 2026 Cookie Week Recipes Are Here</title>
-      <link>https://cooking.nytimes.com/article/2026-holiday-cookie-week-recipes</link>
-      <guid isPermaLink="true">https://cooking.nytimes.com/article/2026-holiday-cookie-week-recipes</guid>
-      <atom:link href="https://cooking.nytimes.com/article/2026-holiday-cookie-week-recipes" rel="standout"></atom:link>
-      <description>Dazzling tiramisù bars, hypnotizing peppermint pinwheels and sweet-tart blood orange shortbreads: It’s time to get baking.</description>
-      <dc:creator>Vaughn Vreeland</dc:creator>
-      <pubDate>Mon, 30 Nov 2026 10:02:06 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Holidays and Special Occasions</category>
-      <category domain="">holidays 2026</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Cookies</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Bakeries and Baked Products</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Content Type: Service</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/11/30/multimedia/30FD-COOKIE-WEEK-PROMO-mbwk/30FD-COOKIE-WEEK-PROMO-mbwk-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Mark Weinberg for The New York Times. Food Stylist: Young Gun Lee. Prop Stylist: Megan Hedgpeth.</media:credit>
-    </item>
-    <item>
-      <title>Hegseth Is Eager to Bring Back Firing Squads. In 1945, the Army Hid One.</title>
-      <link>https://www.nytimes.com/2026/11/30/us/hegseth-is-eager-to-bring-back-firing-squads-in-1945-the-army-hid-one.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/11/30/us/hegseth-is-eager-to-bring-back-firing-squads-in-1945-the-army-hid-one.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/11/30/us/hegseth-is-eager-to-bring-back-firing-squads-in-1945-the-army-hid-one.html" rel="standout"></atom:link>
-      <description>A mass shooter at Fort Hood in Texas is scheduled for execution this week. The 1945 case of an Army deserter shows what might happen next.</description>
+      <title>Pete Hegseth Is Reviving Firing Squads. Here’s What Happened the Last Time.</title>
+      <link>https://www.nytimes.com/2026/11/30/us/hegseth-army-firing-squad-execution-fort-hood.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/11/30/us/hegseth-army-firing-squad-execution-fort-hood.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/11/30/us/hegseth-army-firing-squad-execution-fort-hood.html" rel="standout"></atom:link>
+      <description>The Army plans to execute a mass shooter at Fort Hood in Texas. The 1945 case of an Army deserter shows what might happen next.</description>
       <dc:creator>Dave Philipps</dc:creator>
-      <pubDate>Mon, 30 Nov 2026 10:02:23 +0000</pubDate>
+      <pubDate>Mon, 30 Nov 2026 23:04:33 +0000</pubDate>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Defense and Military Forces</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">World War II (1939-45)</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Capital Punishment</category>
@@ -235,81 +81,279 @@
       <media:description>Pvt. Eddie D. Slovik was shot for desertion in 1945.</media:description>
     </item>
     <item>
-      <title>Challenge to Trump’s R.N.C. Pick Tests His Hold on the G.O.P.</title>
-      <link>https://www.nytimes.com/2026/11/30/us/politics/rnc-chair-race-trump-republicans.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/11/30/us/politics/rnc-chair-race-trump-republicans.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/11/30/us/politics/rnc-chair-race-trump-republicans.html" rel="standout"></atom:link>
-      <description>The battle to lead the party after a midterm trouncing is emerging as an early testing ground of whether Republicans are willing to defy President Trump.</description>
-      <dc:creator>Bayliss Wagner</dc:creator>
-      <pubDate>Mon, 30 Nov 2026 10:04:20 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Midterm Elections (2026)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Republican National Committee</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Gruters, Joseph R (1977- )</category>
+      <title>Wall St. Loses Ground for Third Straight Month as A.I. Trade Unravels</title>
+      <link>https://www.nytimes.com/2026/11/30/business/stocks-sp500-tech-october.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/11/30/business/stocks-sp500-tech-october.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/11/30/business/stocks-sp500-tech-october.html" rel="standout"></atom:link>
+      <description>The S&amp;P 500 had its worst monthly performance since March, despite a rally in the last week.</description>
+      <dc:creator>Joe Rennison and Eshe Nelson</dc:creator>
+      <pubDate>Mon, 30 Nov 2026 21:05:30 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Standard &amp; Poor&#39;s 500-Stock Index</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Stocks and Bonds</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Artificial Intelligence</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">NVIDIA Corporation</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
-      <media:content height="1799" medium="image" url="https://static01.nyt.com/images/2026/09/09/multimedia/30pol-rnc-wtk-hp-promo/30pol-rnc-wtk-hp-promo-mediumSquareAt3X-v2.jpg" width="1800"></media:content>
-      <media:credit>Ruth Fremson/The New York Times</media:credit>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Huang, Jen-Hsun</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">United States</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/11/30/multimedia/30biz-markets-qbgc/30biz-markets-qbgc-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Brendan McDermid/Reuters</media:credit>
     </item>
     <item>
-      <title>Are We Closer Than We Think to World War III?</title>
-      <link>https://www.nytimes.com/2026/11/30/world/europe/world-war-3-iran-ukraine-nuclear-trump.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/11/30/world/europe/world-war-3-iran-ukraine-nuclear-trump.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/11/30/world/europe/world-war-3-iran-ukraine-nuclear-trump.html" rel="standout"></atom:link>
-      <description>In a world increasingly at war, the danger is rising that regional conflicts could merge, pitting great powers directly against one another.</description>
-      <dc:creator>Neil MacFarquhar</dc:creator>
-      <pubDate>Mon, 30 Nov 2026 10:00:32 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">International Relations</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Russian Invasion of Ukraine (2022)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">US and Israeli Attack on Iran (2026)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States International Relations</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">War and Armed Conflicts</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Defense and Military Forces</category>
+      <title>An Earthquake Rattled Nerves in L.A. Now Comes a ‘Life-Threatening’ Storm.</title>
+      <link>https://www.nytimes.com/2026/11/30/us/los-angeles-rain-earthquake-anxiety.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/11/30/us/los-angeles-rain-earthquake-anxiety.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/11/30/us/los-angeles-rain-earthquake-anxiety.html" rel="standout"></atom:link>
+      <description>Los Angeles residents are preparing for a deluge that could flood streets and cause mudslides. The region has become all too familiar with perilous moments.</description>
+      <dc:creator>Jill Cowan and Corina Knoll</dc:creator>
+      <pubDate>Mon, 30 Nov 2026 23:59:11 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Landslides and Mudslides</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Earthquakes</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Wildfires</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Floods</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Southern California Wildfires (Jan 2025)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Los Angeles (Calif)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Weather</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">California</category>
+      <media:content height="1798" medium="image" url="https://static01.nyt.com/images/2026/11/30/multimedia/30nat-la-anxiety-gphj/30nat-la-anxiety-gphj-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Frederic J. Brown/Agence France-Presse — Getty Images</media:credit>
+      <media:description>Workers prepare sandbags in Altadena, Calif., before a heavy storm that could cause serious flooding and mudslides.</media:description>
+    </item>
+    <item>
+      <title>Southern California Storm Threatens Flooding, Prompting L.A. Evacuation Warnings</title>
+      <link>https://www.nytimes.com/2026/11/30/weather/la-rain-storm-forecast.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/11/30/weather/la-rain-storm-forecast.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/11/30/weather/la-rain-storm-forecast.html" rel="standout"></atom:link>
+      <description>Weather forecasters have issued one of their most intense rain warnings for Tuesday.</description>
+      <dc:creator>Nazaneen Ghaffar and Judson Jones</dc:creator>
+      <pubDate>Mon, 30 Nov 2026 23:37:13 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Floods</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Wildfires</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Weather</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Coastal Areas</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Disasters and Emergencies</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Wind</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">California</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Los Angeles (Calif)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Los Angeles County (Calif)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">San Diego County (Calif)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Santa Barbara (Calif)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Ventura County (Calif)</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/11/30/multimedia/30wea-castorms-wcbt/30wea-castorms-wcbt-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Daniel Cole/Reuters</media:credit>
+      <media:description>Light rain in Agoura Hills, Calif., on Monday. A larger storm is expected later in the day.</media:description>
+    </item>
+    <item>
+      <title>Los Angeles Rain Isn’t Rare, but This Storm’s Intensity Might Be</title>
+      <link>https://www.nytimes.com/2026/11/30/weather/la-rain-el-nino-california.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/11/30/weather/la-rain-el-nino-california.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/11/30/weather/la-rain-el-nino-california.html" rel="standout"></atom:link>
+      <description>Here are the key things to know about the storm hitting Southern California this week.</description>
+      <dc:creator>Judson Jones</dc:creator>
+      <pubDate>Tue, 01 Dec 2026 02:44:37 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Weather</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Floods</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Coastal Areas</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">El Nino Southern Oscillation</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Landslides and Mudslides</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">California</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Death Valley (Calif)</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/11/30/multimedia/30wea-intensity-vkjm/30wea-intensity-vkjm-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>William Liang/Associated Press</media:credit>
+      <media:description>Members of the Long Beach Fire Department preparing sandbags on Monday.</media:description>
+    </item>
+    <item>
+      <title>Our 2026 Cookie Week Recipes Are Here</title>
+      <link>https://cooking.nytimes.com/article/2026-holiday-cookie-week-recipes</link>
+      <guid isPermaLink="true">https://cooking.nytimes.com/article/2026-holiday-cookie-week-recipes</guid>
+      <atom:link href="https://cooking.nytimes.com/article/2026-holiday-cookie-week-recipes" rel="standout"></atom:link>
+      <description>Dazzling tiramisù bars, hypnotizing peppermint pinwheels and sweet-tart blood orange shortbreads: It’s time to get baking.</description>
+      <dc:creator>Vaughn Vreeland</dc:creator>
+      <pubDate>Mon, 30 Nov 2026 14:15:30 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Holidays and Special Occasions</category>
+      <category domain="">holidays 2026</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Cookies</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Bakeries and Baked Products</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Content Type: Service</category>
+      <category domain="">Cookie Week 2026</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/11/30/multimedia/30FD-COOKIE-WEEK-PROMO-mbwk/30FD-COOKIE-WEEK-PROMO-mbwk-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Mark Weinberg for The New York Times. Food Stylist: Young Gun Lee. Prop Stylist: Megan Hedgpeth.</media:credit>
+    </item>
+    <item>
+      <title>Rockettes Director Abruptly Departs After Debut of ‘Edgy’ Dance</title>
+      <link>https://www.nytimes.com/2026/11/30/arts/dance/rockettes-branam-radio-city-dolan.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/11/30/arts/dance/rockettes-branam-radio-city-dolan.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/11/30/arts/dance/rockettes-branam-radio-city-dolan.html" rel="standout"></atom:link>
+      <description>The producers of the “Christmas Spectacular” at Radio City Music Hall did not explain the circumstances of Julie Branam’s exit so early in the holiday run.</description>
+      <dc:creator>Julia Jacobs</dc:creator>
+      <pubDate>Mon, 30 Nov 2026 22:35:24 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Appointments and Executive Changes</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Dancing</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Madison Square Garden</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Radio City Music Hall</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Rockettes</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Arnold, Chloe</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Dolan, James L</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">Radio City Christmas Spectacular (Play)</category>
+      <media:content height="1802" medium="image" url="https://static01.nyt.com/images/2026/12/02/multimedia/01cul-rockettes-chief-lzhm/01cul-rockettes-chief-lzhm-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Natasha Moustache/Getty Images</media:credit>
+      <media:description>Julie Branam had been associated with the Rockettes for nearly 40 years and had been director of Radio City Music Hall’s “Christmas Spectacular” since 2014.</media:description>
+    </item>
+    <item>
+      <title>The Strange Story of How Britain’s Greatest Living Explorer Disappeared</title>
+      <link>https://www.nytimes.com/2026/11/30/world/europe/ranulph-fiennes-explorer-missing-found-uk.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/11/30/world/europe/ranulph-fiennes-explorer-missing-found-uk.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/11/30/world/europe/ranulph-fiennes-explorer-missing-found-uk.html" rel="standout"></atom:link>
+      <description>Unable to reach Ranulph Fiennes, 82, for almost two years, some of his oldest friends decided to speak out.</description>
+      <dc:creator>Sarah Lyall</dc:creator>
+      <pubDate>Mon, 30 Nov 2026 19:11:45 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Fiennes, Ranulph</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Exploration and Explorers</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Royal Geographical Society</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Fiennes, Joseph</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">England</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Great Britain</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Wales</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Nursing Homes</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Content Type: Personal Profile</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Millington-Cotes, Louise</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Dementia</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Adult Guardianships and Conservatorships</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Parkinson&#39;s Disease</category>
+      <media:content height="1799" medium="image" url="https://static01.nyt.com/images/2026/11/30/world/30int-uk-fiennes-missing-promo/30int-uk-fiennes-missing-promo-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Chris Jackson/Getty Images</media:credit>
+    </item>
+    <item>
+      <title>Deported to an Unfamiliar Country, a Mother Leaves 4 American Children Behind</title>
+      <link>https://www.nytimes.com/2026/11/30/us/ice-deportation-iowa-family.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/11/30/us/ice-deportation-iowa-family.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/11/30/us/ice-deportation-iowa-family.html" rel="standout"></atom:link>
+      <description>Fatou Traore’s sudden expulsion to Sierra Leone, a country she had never been to, shattered an Iowa family and put a 19-year-old U.S. citizen’s college dreams on hold.</description>
+      <dc:creator>Hamed Aleaziz</dc:creator>
+      <pubDate>Mon, 30 Nov 2026 19:39:30 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Immigration and Customs Enforcement (US)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Immigration and Emigration</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Deportation</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Sierra Leone</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Ivory Coast</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Iowa City (Iowa)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Homeland Security Department</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Families and Family Life</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
+      <media:content height="1333" medium="image" url="https://static01.nyt.com/images/2026/11/30/multimedia/30vid-iowa-deportation-vid-cover-thgv/30vid-iowa-deportation-vid-cover-thgv-mediumSquareAt3X.jpg" width="1333"></media:content>
+      <media:credit>Thalassa Raasch for The New York Times</media:credit>
+    </item>
+    <item>
+      <title>For L.A. Mayor Karen Bass, Relief and a Few Regrets</title>
+      <link>https://www.nytimes.com/2026/11/30/us/politics/los-angeles-mayor-karen-bass.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/11/30/us/politics/los-angeles-mayor-karen-bass.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/11/30/us/politics/los-angeles-mayor-karen-bass.html" rel="standout"></atom:link>
+      <description>The outgoing mayor said in an interview that she knew her re-election bid would be an uphill fight. If she could redo the campaign, she would be more aggressive with her message, she said.</description>
+      <dc:creator>Shawn Hubler</dc:creator>
+      <pubDate>Mon, 30 Nov 2026 20:32:16 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Elections, Mayors</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Midterm Elections (2026)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Wildfires</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Liberalism (US Politics)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Progressivism (Theory and Philosophy)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Southern California Wildfires (Jan 2025)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Getty House (Los Angeles, Calif)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Bass, Karen Ruth</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Pratt, Spencer</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Raman, Nithya</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">California</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Los Angeles (Calif)</category>
+      <media:content height="1799" medium="image" url="https://static01.nyt.com/images/2026/11/29/multimedia/29nat-ca-mayor-bass-kpth/29nat-ca-mayor-bass-kpth-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Gabriela Bhaskar/The New York Times</media:credit>
+      <media:description>Karen Bass, mayor of Los Angeles, lost her bid for re-election in November. </media:description>
+    </item>
+    <item>
+      <title>What the Senate Rumble Between Schumer and Van Hollen Means for Democrats</title>
+      <link>https://www.nytimes.com/2026/11/30/us/politics/schumer-van-hollen-senate-democrats.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/11/30/us/politics/schumer-van-hollen-senate-democrats.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/11/30/us/politics/schumer-van-hollen-senate-democrats.html" rel="standout"></atom:link>
+      <description>The fight over Chuck Schumer reflects a big divide in his party.</description>
+      <dc:creator>Jess Bidgood</dc:creator>
+      <pubDate>Mon, 30 Nov 2026 23:19:23 +0000</pubDate>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Politics and Government</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">World War II (1939-45)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Elections</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Midterm Elections (2026)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Elections, Senate</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Israel-Gaza War (2023- )</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Progressivism (Theory and Philosophy)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">American Israel Public Affairs Committee</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Democratic Party</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Senate</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Schumer, Charles E</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Van Hollen, Christopher Jr</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Alsobrooks, Angela</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Bannon, Stephen K</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Maryland</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">New York State</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/11/30/us/30pol-onpolitics-newsletter/30pol-onpolitics-newsletter-mediumSquareAt3X.png" width="1800"></media:content>
+      <media:credit>Haiyun Jiang/The New York Times</media:credit>
+      <media:description>Senator Chris Van Hollen of Maryland, left, and Senator Chuck Schumer of New York</media:description>
+    </item>
+    <item>
+      <title>Building Damaged in Brooklyn Collapse Will Be Demolished Piece by Piece</title>
+      <link>https://www.nytimes.com/2026/11/30/nyregion/brooklyn-building-collapse-demolition-flatbush.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/11/30/nyregion/brooklyn-building-collapse-demolition-flatbush.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/11/30/nyregion/brooklyn-building-collapse-demolition-flatbush.html" rel="standout"></atom:link>
+      <description>A three-story building on Flatbush Avenue has become more unstable since the structure next to it crumbled earlier this month, killing eight people.</description>
+      <dc:creator>Mihir Zaveri and Cassidy Jensen</dc:creator>
+      <pubDate>Mon, 30 Nov 2026 23:40:49 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Accidents and Safety</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Buildings (Structures)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Flatbush, Brooklyn, Building Collapse (2026)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Demolition</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Hazardous and Toxic Substances</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Buildings Department (NYC)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Flatbush (Brooklyn, NY)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Workplace Hazards and Violations</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/11/30/multimedia/30met-flatbush-tkbl/30met-flatbush-tkbl-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Michelle V. Agins/The New York Times</media:credit>
+      <media:description>After a building collapse sheared off a wall of the adjoining structure, city officials determined that it was too dangerous to try to repair 1323 Flatbush Avenue, and that the building must be torn down.</media:description>
+    </item>
+    <item>
+      <title>Why Is Kim Jong-un Going to China, and What’s in It for Xi?</title>
+      <link>https://www.nytimes.com/2026/11/30/world/asia/north-korea-kim-jong-un-china-summit.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/11/30/world/asia/north-korea-kim-jong-un-china-summit.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/11/30/world/asia/north-korea-kim-jong-un-china-summit.html" rel="standout"></atom:link>
+      <description>The North Korean leader remains heavily dependent on Beijing. His Chinese counterpart, Xi Jinping, can build leverage from being a conduit between Mr. Kim and President Trump.</description>
+      <dc:creator>Choe Sang-Hun and Lily Kuo</dc:creator>
+      <pubDate>Tue, 01 Dec 2026 00:30:51 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">International Relations</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States International Relations</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Nuclear Weapons</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Missiles and Missile Defense Systems</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Arms Control and Limitation and Disarmament</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Korean War</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Embargoes and Sanctions</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Kim Jong-un</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Xi Jinping</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">China</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">North Korea</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Arms Trade</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">North Atlantic Treaty Organization</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Caspian Sea</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">East Asia</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Eastern Europe</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Europe</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Iran</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Shenzhen (China)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Ukraine</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Taiwan</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/11/24/multimedia/00int-ideas-ww3-02-ptbf/00int-ideas-ww3-02-ptbf-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Finbarr O’Reilly for The New York Times</media:credit>
-      <media:description>Ukrainian soldiers training for a night combat mission in the country’s Zaporizhzhia region this year.</media:description>
+      <media:content height="1801" medium="image" url="https://static01.nyt.com/images/2026/11/30/multimedia/30int-nkorea-china-pbcz/30int-nkorea-china-pbcz-mediumSquareAt3X-v2.jpg" width="1800"></media:content>
+      <media:credit>Korean Central News Agency, via Reuters</media:credit>
+      <media:description>North Korean state media released what it said was a photo taken Monday evening of Kim Jong-un with his wife, Ri Sol-ju, before he boarded his train for a trip to China.</media:description>
     </item>
     <item>
-      <title>ICE Released a Mentally Ill Haitian Immigrant. Days Later, She Died.</title>
-      <link>https://www.nytimes.com/2026/11/30/us/daphy-michel-death-ice-haitian-immigrant.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/11/30/us/daphy-michel-death-ice-haitian-immigrant.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/11/30/us/daphy-michel-death-ice-haitian-immigrant.html" rel="standout"></atom:link>
-      <description>The death set off a scramble inside ICE to explain why Daphy Michel, who was 31 and had schizophrenia, had been released without safeguards.</description>
-      <dc:creator>Sejal Govindarao, Brian Conway, Hamed Aleaziz and Miriam Jordan</dc:creator>
-      <pubDate>Mon, 30 Nov 2026 12:18:54 +0000</pubDate>
-    </item>
-    <item>
-      <title>‘Cars Are Cheaper Now’: How Chinese Brands Are Shaking Up Argentina</title>
-      <link>https://www.nytimes.com/2026/11/30/business/chinese-electric-vehicles-argentina.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/11/30/business/chinese-electric-vehicles-argentina.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/11/30/business/chinese-electric-vehicles-argentina.html" rel="standout"></atom:link>
-      <description>Thanks to lower tariffs, Chinese manufacturers are selling plenty of hybrid and electric cars in Argentina, where consumers previously paid a lot for cars without many frills.</description>
-      <dc:creator>Jack Ewing</dc:creator>
-      <pubDate>Mon, 30 Nov 2026 10:58:37 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Automobiles</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Argentina</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Buenos Aires (Argentina)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">BYD Co Ltd</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Zhejiang Geely Holding Group</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Zhejiang Leapmotor Technology Co Ltd</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Ford Motor Co</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Tesla Motors Inc</category>
-      <media:content height="1801" medium="image" url="https://static01.nyt.com/images/2026/11/30/multimedia/30biz-argentina-ev-01-ktwg/30biz-argentina-ev-01-ktwg-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Sarah Pabst for The New York Times</media:credit>
-      <media:description>Chinese cars on sale at Lynk &amp; Co in Buenos Aires.</media:description>
+      <title>North Korean Leaders Usually Travel Abroad by Train — and in Style</title>
+      <link>https://www.nytimes.com/2026/11/30/world/asia/kim-jong-un-train-north-korea-china.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/11/30/world/asia/kim-jong-un-train-north-korea-china.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/11/30/world/asia/kim-jong-un-train-north-korea-china.html" rel="standout"></atom:link>
+      <description>​Kim Jong-un is taking a slow-moving, bulletproof train dubbed “The Sun” to China. Luxurious rail trips are something of a family tradition for the Kim dynasty.</description>
+      <dc:creator>Choe Sang-Hun</dc:creator>
+      <pubDate>Tue, 01 Dec 2026 03:21:48 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">China</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">North Korea</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Kim Jong-un</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">International Relations</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Railroads</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Transit Systems</category>
+      <media:content height="1690" medium="image" url="https://static01.nyt.com/images/2026/12/01/multimedia/01int-nkorea-kim-train-01-twgc/01int-nkorea-kim-train-01-twgc-mediumSquareAt3X.jpg" width="1689"></media:content>
+      <media:credit>Tingshu Wang/Reuters</media:credit>
+      <media:description>A train believed to be carrying Kim Jong-un, the North Korean leader, arrived in Beijing before a military parade last year.</media:description>
     </item>
     <item>
       <title>Health Care Is the Affordability Crisis</title>
@@ -318,7 +362,7 @@
       <atom:link href="https://www.nytimes.com/2026/11/30/opinion/health-care-affordability-crisis.html" rel="standout"></atom:link>
       <description>The amount America spends on health care is already huge, and it’s growing fast.</description>
       <dc:creator>Aaron E. Carroll</dc:creator>
-      <pubDate>Mon, 30 Nov 2026 11:49:02 +0000</pubDate>
+      <pubDate>Mon, 30 Nov 2026 21:34:15 +0000</pubDate>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Medicine and Health</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Health Insurance and Managed Care</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Cost of Living and Affordability</category>
@@ -327,57 +371,42 @@
       <media:credit>Ben Denzer</media:credit>
     </item>
     <item>
-      <title>Trump Can’t Veto Blue State Governors</title>
-      <link>https://www.nytimes.com/2026/11/30/opinion/democrats-governors-trump-veto.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/11/30/opinion/democrats-governors-trump-veto.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/11/30/opinion/democrats-governors-trump-veto.html" rel="standout"></atom:link>
-      <description>By embracing interstate agreements, states controlled by Democrats can advance an affordability agenda without waiting for Congress or the president.</description>
-      <dc:creator>Rotimi Adeoye</dc:creator>
-      <pubDate>Mon, 30 Nov 2026 11:46:57 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">State Legislatures</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Building (Construction)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Factories and Manufacturing</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Federal-State Relations (US)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Affordable Housing</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Prefabricated Buildings</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Democratic Party</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Hobbs, Kathleen M</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/11/25/opinion/25adeoye/25adeoye-mediumSquareAt3X.png" width="1800"></media:content>
-      <media:credit>Nolan Pelletier</media:credit>
+      <title>What the World’s Richest Man Did to the World’s Poorest Children</title>
+      <link>https://www.nytimes.com/2026/11/28/opinion/elon-musk-usaid-south-sudan.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/11/28/opinion/elon-musk-usaid-south-sudan.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/11/28/opinion/elon-musk-usaid-south-sudan.html" rel="standout"></atom:link>
+      <description>In South Sudan, I discovered more deaths as a result of Elon Musk’s U.S.A.I.D. cuts.</description>
+      <dc:creator>Nicholas Kristof</dc:creator>
+      <pubDate>Sat, 28 Nov 2026 12:20:07 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">South Sudan</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Humanitarian Aid</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Foreign Aid</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">United States Agency for International Development</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">United Nations Population Fund</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">World Food Program</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">President&#39;s Emergency Plan for AIDS Relief</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Medicine and Health</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Government Efficiency Department (US)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Musk, Elon</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States International Relations</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/11/29/multimedia/00kristof-aid-13-kqpg/00kristof-aid-13-kqpg-mediumSquareAt3X-v2.jpg" width="1800"></media:content>
+      <media:credit>Malin Fezehai for The New York Times</media:credit>
     </item>
     <item>
-      <title>Permission to Build</title>
-      <link>https://www.nytimes.com/2026/11/30/briefing/congress-building-bill.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/11/30/briefing/congress-building-bill.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/11/30/briefing/congress-building-bill.html" rel="standout"></atom:link>
-      <description>We look at a big bill aimed at speeding up building.</description>
-      <dc:creator>Brad Plumer</dc:creator>
-      <pubDate>Mon, 30 Nov 2026 11:46:05 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">internal-storyline-no</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">internal-open-access-from-nl</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Building (Construction)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Labor and Jobs</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">House of Representatives</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/11/09/climate/09cli-permitting-bill-themorning/09cli-permitting-bill-themorning-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Heather Rousseau/The Roanoke Times, via Associated Press</media:credit>
-    </item>
-    <item>
-      <title>A Real-Life Riff on ‘The Truman Show’ Shocks Denmark</title>
-      <link>https://www.nytimes.com/2026/11/30/world/europe/denmark-everyone-loves-rasmus-tv-truman-show.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/11/30/world/europe/denmark-everyone-loves-rasmus-tv-truman-show.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/11/30/world/europe/denmark-everyone-loves-rasmus-tv-truman-show.html" rel="standout"></atom:link>
-      <description>A comedian thought his moviemaking dreams had come true. He had been tricked, for months, by a cast of nearly 150 people.</description>
-      <dc:creator>Amelia Nierenberg</dc:creator>
-      <pubDate>Mon, 30 Nov 2026 05:01:07 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Television</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Ethics and Official Misconduct</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Bullies</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Frederiksen, Mette</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Berthelsen, Anders W</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Denmark</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/11/24/multimedia/00denmark-show-01-htzf/00denmark-show-01-htzf-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Ida Marie Odgaard/Ritzau Scanpix Foto, via Associated Press</media:credit>
-      <media:description>Rasmus Wallbridge, a Danish comedian, in 2024. He was pranked for months as the unwitting star of a television show.</media:description>
+      <title>Melania Trump’s Christmas Decorations: Flowers, Ribbons and a Hologram</title>
+      <link>https://www.nytimes.com/2026/11/30/us/politics/melania-trump-white-house-christmas.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/11/30/us/politics/melania-trump-white-house-christmas.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/11/30/us/politics/melania-trump-white-house-christmas.html" rel="standout"></atom:link>
+      <description>The White House holiday décor was pretty traditional, with the exception of the shimmering hologram Christmas tree.</description>
+      <dc:creator>Shawn McCreesh and Haiyun Jiang</dc:creator>
+      <pubDate>Tue, 01 Dec 2026 00:34:14 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Christmas</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Christmas Trees</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Melania</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">White House Building (Washington, DC)</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/11/30/multimedia/30dc-decorations-01-qgfw/30dc-decorations-01-qgfw-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:description>Melania Trump’s theme for the White House Christmas decorations this year is “America in Bloom.”</media:description>
     </item>
   </channel>
 </rss>

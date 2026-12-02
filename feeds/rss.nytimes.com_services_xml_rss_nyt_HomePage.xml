@@ -3,540 +3,480 @@
   <channel>
     <title>NYT &gt; Top Stories</title>
     <link>https://www.nytimes.com</link>
-    <atom:link href="https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml?_cb=1796165887845" rel="self" type="application/rss+xml"></atom:link>
+    <atom:link href="https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml" rel="self" type="application/rss+xml"></atom:link>
     <description></description>
     <language>en-us</language>
     <copyright>Copyright 2026 The New York Times Company</copyright>
-    <lastBuildDate>Tue, 01 Dec 2026 22:58:08 +0000</lastBuildDate>
-    <pubDate>Tue, 01 Dec 2026 22:54:34 +0000</pubDate>
+    <lastBuildDate>Wed, 02 Dec 2026 18:05:34 +0000</lastBuildDate>
+    <pubDate>Wed, 02 Dec 2026 18:00:35 +0000</pubDate>
     <image>
       <title>NYT &gt; Top Stories</title>
       <url>https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png</url>
       <link>https://www.nytimes.com</link>
     </image>
     <item>
-      <title>Chuck Schumer Elected Senate Majority Leader, Defeating Chris Van Hollen</title>
-      <link>https://www.nytimes.com/2026/12/01/us/politics/schumer-van-hollen-senate-majority-leader-contest.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/01/us/politics/schumer-van-hollen-senate-majority-leader-contest.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/01/us/politics/schumer-van-hollen-senate-majority-leader-contest.html" rel="standout"></atom:link>
-      <description>Senator Chuck Schumer, the longtime party leader, overwhelmingly beat Senator Chris Van Hollen, who was backed by progressives, in a contest that exposed Democratic divides.</description>
-      <dc:creator>Carl Hulse and Annie Karni</dc:creator>
-      <pubDate>Tue, 01 Dec 2026 21:44:38 +0000</pubDate>
+      <title>Tracking Assault Weapons Bans Across the Country as Court Battles Continue</title>
+      <link>https://www.nytimes.com/2026/09/19/us/politics/assault-weapons-bans-court-cases.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/09/19/us/politics/assault-weapons-bans-court-cases.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/09/19/us/politics/assault-weapons-bans-court-cases.html" rel="standout"></atom:link>
+      <description>Regulations in more than 10 states are at stake as the Supreme Court hears challenges to assault weapons bans in Connecticut and Illinois.</description>
+      <dc:creator>Aishvarya Kavi</dc:creator>
+      <pubDate>Wed, 02 Dec 2026 15:54:30 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Gun Control</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Firearms</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Law and Legislation</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Midterm Elections (2026)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Elections, Senate</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Democratic Party</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Senate</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Schumer, Charles E</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Van Hollen, Christopher Jr</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">New York State</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Maryland</category>
-      <media:content height="1799" medium="image" url="https://static01.nyt.com/images/2026/12/01/multimedia/01dc-senate-promo-lfqp/01dc-senate-promo-lfqp-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Susan Walsh Andrew Caballero-Reynolds/Agence France-Presse — Getty Images</media:credit>
-    </item>
-    <item>
-      <title>Playing the Inside Game, Schumer Returns as Majority Leader</title>
-      <link>https://www.nytimes.com/2026/12/01/us/politics/schumer-majority-leader-insider.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/01/us/politics/schumer-majority-leader-insider.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/01/us/politics/schumer-majority-leader-insider.html" rel="standout"></atom:link>
-      <description>The veteran of almost 50 years in Congress held off a challenge as his colleagues took a look and voted their own interests, not the demands of activist groups.</description>
-      <dc:creator>Carl Hulse</dc:creator>
-      <pubDate>Tue, 01 Dec 2026 20:21:16 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Midterm Elections (2026)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Elections, Senate</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Democratic Party</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Senate</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Schumer, Charles E</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Van Hollen, Christopher Jr</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Liberalism (US Politics)</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/01/multimedia/01dc-schumer-reelection-mzhq/01dc-schumer-reelection-mzhq-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Kenny Holston/The New York Times</media:credit>
-      <media:description>Senators Chuck Schumer, left, and Chris Van Hollen speak to reporters on Capitol Hill after Senate Democrats re-elected Mr. Schumer as their majority leader on Tuesday, rejecting Mr. Van Hollen.</media:description>
-    </item>
-    <item>
-      <title>Israel’s Eisenkot Poised to Form New Government Without Netanyahu</title>
-      <link>https://www.nytimes.com/2026/12/01/world/middleeast/eisenkot-coalition-forming-new-government.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/01/world/middleeast/eisenkot-coalition-forming-new-government.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/01/world/middleeast/eisenkot-coalition-forming-new-government.html" rel="standout"></atom:link>
-      <description>Gadi Eisenkot said he had struck coalition agreements with parties opposed to Prime Minister Benjamin Netanyahu. A vote and a transition of power could come within days.</description>
-      <dc:creator>David M. Halbfinger</dc:creator>
-      <pubDate>Tue, 01 Dec 2026 19:38:42 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Politics and Government</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Eisenkot, Gadi</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Netanyahu, Benjamin</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Israel</category>
-      <media:content height="1799" medium="image" url="https://static01.nyt.com/images/2026/12/01/multimedia/01int-israel-government-0001-bwhc/01int-israel-government-0001-bwhc-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Ronen Zvulun/Reuters</media:credit>
-      <media:description>Gadi Eisenkot in a meeting at Israel’s Parliament in Jerusalem on Monday. He has said he is “ready for the next and most important step” in forming a government.</media:description>
-    </item>
-    <item>
-      <title>Israel Likely Committed War Crimes in Lebanon During War With Hezbollah, U.N. Investigation Says</title>
-      <link>https://www.nytimes.com/2026/12/01/world/middleeast/israel-war-crimes-lebanon-un.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/01/world/middleeast/israel-war-crimes-lebanon-un.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/01/world/middleeast/israel-war-crimes-lebanon-un.html" rel="standout"></atom:link>
-      <description>A United Nations report suggests that in Israel’s conflict with the militant group Hezbollah, both sides may have acted unlawfully. Israel denounced the claims against it.</description>
-      <dc:creator>Christina Goldbaum</dc:creator>
-      <pubDate>Tue, 01 Dec 2026 14:33:04 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">War and Armed Conflicts</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Iran-Israel Proxy Conflict</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Hezbollah</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">United Nations</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Lebanon</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Israel</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">US and Israeli Attack on Iran (2026)</category>
-      <media:content height="1801" medium="image" url="https://static01.nyt.com/images/2026/12/01/multimedia/01int-un-lebanon-01-phvm/01int-un-lebanon-01-phvm-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Daniel Berehulak/The New York Times</media:credit>
-      <media:description>Rescuers searching the rubble of a building hit by an Israeli airstrike in Tyre, southern Lebanon, in June.</media:description>
-    </item>
-    <item>
-      <title>Israeli Extremists Attack 2 Churches in West Bank</title>
-      <link>https://www.nytimes.com/2026/12/01/world/middleeast/west-bank-settlers-violence.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/01/world/middleeast/west-bank-settlers-violence.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/01/world/middleeast/west-bank-settlers-violence.html" rel="standout"></atom:link>
-      <description>The buildings were vandalized and set on fire, local officials said. The U.S. ambassador said “Israeli terrorists” were behind the attacks, and called on Israel to arrest the perpetrators.</description>
-      <dc:creator>Fatima AbdulKarim, Aaron Boxerman and Gabby Sobelman</dc:creator>
-      <pubDate>Tue, 01 Dec 2026 19:04:24 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Defense and Military Forces</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Israel-Gaza War (2023- )</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Hamas</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Bennett, Naftali</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Eisenkot, Gadi</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Netanyahu, Benjamin</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Gaza Strip</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Jerusalem (Israel)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Israel</category>
-      <media:content height="1801" medium="image" url="https://static01.nyt.com/images/2026/12/01/multimedia/01int-westbank-violence-01-qhmf/01int-westbank-violence-01-qhmf-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>John Wessels/Agence France-Presse — Getty Images</media:credit>
-      <media:description>Assessing the damage inside the Melkite Greek Catholic church in Taybeh in the Israeli-occupied West Bank after an arson attack by Israeli settlers on Tuesday.</media:description>
-    </item>
-    <item>
-      <title>Michael Caine Dies at 93: Oscar-Winning Actor Appeared in More Than 100 Films</title>
-      <link>https://www.nytimes.com/2026/12/01/movies/michael-caine-dead.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/01/movies/michael-caine-dead.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/01/movies/michael-caine-dead.html" rel="standout"></atom:link>
-      <description>He rose from poverty to act in over 100 movies, like “Alfie,” “Hannah and Her Sisters” and three Batman pictures, and he won two Academy Awards.</description>
-      <dc:creator>Robert Berkvist</dc:creator>
-      <pubDate>Tue, 01 Dec 2026 22:17:44 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Caine, Michael</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Movies</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Actors and Actresses</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">Alfie (Movie)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">The Italian Job (1969) (Movie)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">The Ipcress File (Movie)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">The Man Who Would Be King (Movie)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">The Cider House Rules (Movie)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Deaths (Obituaries)</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2020/12/24/obituaries/00Caine2/00Caine2-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Chester Higgins Jr./The New York Times</media:credit>
-      <media:description>Michael Caine in the 1982 film “Deathtrap.” Prolific and versatile, he appeared in more than 100 films over six decades.</media:description>
-    </item>
-    <item>
-      <title>16 Great Michael Caine Movies: ‘The Dark Knight’ ‘Dirty Rotten Scoundrels’ ‘The Prestige’ and More</title>
-      <link>https://www.nytimes.com/2026/12/01/movies/michael-caine-performances-streaming.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/01/movies/michael-caine-performances-streaming.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/01/movies/michael-caine-performances-streaming.html" rel="standout"></atom:link>
-      <description>These standout roles highlight Caine’s range over a career that included more than 100 movies.</description>
-      <dc:creator>Noel Murray and Scott Tobias</dc:creator>
-      <pubDate>Tue, 01 Dec 2026 22:01:26 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Movies</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Actors and Actresses</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Caine, Michael</category>
-      <media:content height="1080" medium="image" url="https://static01.nyt.com/images/2026/12/01/arts/01cul-caine-streaming/01cul-caine-streaming-mediumSquareAt3X.jpg" width="1080"></media:content>
-      <media:credit>Paramount Pictures</media:credit>
-      <media:description>Michael Caine, right, with Julia Foster in the 1966 film “Alfie.”</media:description>
-    </item>
-    <item>
-      <title>Since ‘Batman Begins,’ Michael Caine Was Christopher Nolan’s Go-To Guy</title>
-      <link>https://www.nytimes.com/2026/12/01/movies/michael-caine-christopher-nolan.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/01/movies/michael-caine-christopher-nolan.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/01/movies/michael-caine-christopher-nolan.html" rel="standout"></atom:link>
-      <description>He took the role of Alfred in “Batman Begins” and appeared in seven more films by the director.</description>
-      <dc:creator>Marc Tracy</dc:creator>
-      <pubDate>Tue, 01 Dec 2026 20:48:04 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Movies</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Batman (Fictional Character)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Content Type: Personal Profile</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Caine, Michael</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Nolan, Christopher</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">Batman Begins (Movie)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">Tenet (Movie)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">The Dark Knight (Movie)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">The Dark Knight Rises (Movie)</category>
-    </item>
-    <item>
-      <title>The 10 Best Books of 2026</title>
-      <link>https://www.nytimes.com/2026/12/01/books/review/10-best-books-2026.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/01/books/review/10-best-books-2026.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/01/books/review/10-best-books-2026.html" rel="standout"></atom:link>
-      <description>The staff of The New York Times Book Review choose the year’s top fiction and nonfiction.</description>
-      <pubDate>Tue, 01 Dec 2026 16:25:04 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Two Thousand Twenty Six</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Books and Literature</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">Cool Machine (Book)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Whitehead, Colson</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">The Disappearers (Book)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">James, Marlon (1970- )</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">Kin (Book)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Jones, Tayari</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">Stations (Book)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Kennedy, Louise (Author)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">This Is Where the Serpent Lives (Book)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Mueenuddin, Daniyal</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">Dangerous, Dirty, Violent, and Young: A Fugitive Family in the Revolutionary Underground (Book)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Ayers Dohrn, Zayd</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">Days of Love and Rage: A Story of Ordinary People Forging a Revolution (Book)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Gopal, Anand</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">Death of an Ordinary Man (Book)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Perry, Sarah (1979- )</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">Fear and Fury: The Reagan Eighties, the Bernie Goetz Shootings, and the Rebirth of White Rage (Book)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Thompson, Heather Ann (1963- )</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">The Traveler: One Man&#39;s Quest for Humanity From the South Seas to Revolutionary Paris (Book)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Wulf, Andrea</category>
-      <media:content height="1798" medium="image" url="https://static01.nyt.com/images/2026/12/13/books/13TBR-BEST-BOOKS-TENBEST/13TBR-BEST-BOOKS-TENBEST-mediumSquareAt3X.png" width="1800"></media:content>
-      <media:credit>Daniel Savage</media:credit>
-    </item>
-    <item>
-      <title>John Wayne’s Name Will Be Removed From Orange County Airport Over Racist Comments</title>
-      <link>https://www.nytimes.com/2026/12/01/us/john-wayne-airport-name.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/01/us/john-wayne-airport-name.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/01/us/john-wayne-airport-name.html" rel="standout"></atom:link>
-      <description>Orange County, Calif., officials voted to remove the name of Mr. Wayne, the famed Western actor, because of racist comments he made in 1971.</description>
-      <dc:creator>Heather Knight</dc:creator>
-      <pubDate>Tue, 01 Dec 2026 22:46:29 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Race and Ethnicity</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Names, Geographical</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Awards, Decorations and Honors</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Wayne, John</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Orange County (Calif)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">States (US)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Supreme Court (US)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">New Jersey</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">California</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/01/multimedia/01nat-john-wayne-airport-pjcm/01nat-john-wayne-airport-pjcm-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Mario Tama/Getty Images</media:credit>
-      <media:description>Orange County supervisors voted unanimously in 1979 to name their airport after the actor John Wayne. The decision came a mere nine days after he died of cancer at age 72.</media:description>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Virginia</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">United States</category>
+      <media:content height="1000" medium="image" url="https://static01.nyt.com/images/2026/09/18/multimedia/2026-08-26-assault-weapon-bans-index/2026-08-26-assault-weapon-bans-index-mediumSquareAt3X-v8.png" width="1000"></media:content>
+      <media:credit>The New York Times</media:credit>
     </item>
     <item>
-      <title>Restricted Nvidia Chips Found at Firms in China Linked to Alice Huang</title>
-      <link>https://www.nytimes.com/2026/12/01/business/nvidia-china-ai-chips.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/01/business/nvidia-china-ai-chips.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/01/business/nvidia-china-ai-chips.html" rel="standout"></atom:link>
-      <description>Corporate filings show that nearly 400 servers equipped with some of Nvidia’s most powerful A.I. chips ended up at companies tied to Alice Huang and her family.</description>
-      <dc:creator>Murphy Zhao, Sui-Lee Wee, Xinyun Wu and Pei-Lin Wu</dc:creator>
-      <pubDate>Tue, 01 Dec 2026 18:36:37 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">NVIDIA Corporation</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Huang, Alice (Technology Executive)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">China</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Computer Chips</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Artificial Intelligence</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Megaspeed International Pte Ltd</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Huang, Jen-Hsun</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Kang Wei</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Blacklisting</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Embargoes and Sanctions</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Super Micro Computer Inc</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Gigabyte Technology Co Ltd</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/01/multimedia/01Biz-Nvidia-China-01-mtjp/01Biz-Nvidia-China-01-mtjp-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Eric Lee for The New York Times</media:credit>
-      <media:description>Jensen Huang, chief executive of Nvidia, with a replica of a Blackwell wafer at an event in Washington last year.</media:description>
-    </item>
-    <item>
-      <title>Senator Says Lutnick Refusing to Testify</title>
-      <link>https://www.nytimes.com/2026/12/01/business/economy/lutnick-nvidia-testify.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/01/business/economy/lutnick-nvidia-testify.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/01/business/economy/lutnick-nvidia-testify.html" rel="standout"></atom:link>
-      <description>The commerce secretary was supposed to testify before lawmakers about chip sales to China.</description>
-      <dc:creator>Robert Jimison and Ana Swanson</dc:creator>
-      <pubDate>Tue, 01 Dec 2026 22:08:25 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Huang, Jen-Hsun</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Lutnick, Howard W</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Kennedy, John Neely</category>
+      <title>How The New York Times Covers Supreme Court Arguments</title>
+      <link>https://www.nytimes.com/2026/12/02/insider/how-reporters-cover-supreme-court-arguments.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/02/insider/how-reporters-cover-supreme-court-arguments.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/12/02/insider/how-reporters-cover-supreme-court-arguments.html" rel="standout"></atom:link>
+      <description>A limited number of journalists are allowed in the courtroom, where cameras and cellphones are banned. Here’s how they capture the arguments, the justices and the key moments for readers.</description>
+      <dc:creator>Patrick Healy, Ann E. Marimow and Abbie VanSickle</dc:creator>
+      <pubDate>Wed, 02 Dec 2026 14:41:49 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Decisions and Verdicts</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Senate</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Senate Committee on Banking</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">NVIDIA Corporation</category>
-      <media:content height="1799" medium="image" url="https://static01.nyt.com/images/2026/12/01/multimedia/01dc-lutnick-hfpb/01dc-lutnick-hfpb-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Haiyun Jiang/The New York Times</media:credit>
-      <media:description>Howard Lutnick, secretary of commerce, was refusing to appear at the Senate Banking Committee to discuss U.S. chip exports.</media:description>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Suits and Litigation (Civil)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Courts and the Judiciary</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Supreme Court (US)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Barrett, Amy Coney</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/03/multimedia/00backstory-scotus-vqlb/00backstory-scotues-vqlb-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Alex Kent/The New York Times</media:credit>
+      <media:description>Reporters are not allowed to bring laptops, phones, recorders or other devices into the courtroom.</media:description>
     </item>
     <item>
-      <title>Nvidia’s Jensen Huang Tells Congress He Doesn’t Think He Revealed Secrets During Affair</title>
-      <link>https://www.nytimes.com/2026/12/01/us/politics/congress-jensen-huang-hearings.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/01/us/politics/congress-jensen-huang-hearings.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/01/us/politics/congress-jensen-huang-hearings.html" rel="standout"></atom:link>
-      <description>The Nvidia chief also said he did not believe he gave any sensitive information to a woman with whom he had an affair who U.S. officials believe was spying for China.</description>
-      <dc:creator>Catie Edmondson, David McCabe and Cecilia Kang</dc:creator>
-      <pubDate>Tue, 01 Dec 2026 15:49:08 +0000</pubDate>
+      <title>Silicon Valley’s Spying Problem Goes Beyond Nvidia</title>
+      <link>https://www.nytimes.com/2026/12/02/business/silicon-valley-spying-ai-nvidia.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/02/business/silicon-valley-spying-ai-nvidia.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/12/02/business/silicon-valley-spying-ai-nvidia.html" rel="standout"></atom:link>
+      <description>Even before the Jensen Huang scandal, intelligence officers and major tech firms worried about a growing threat from foreign adversaries. The Trump administration showed little interest.</description>
+      <dc:creator>Kirsten Grind, Sheera Frenkel and Emmy Martin</dc:creator>
+      <pubDate>Wed, 02 Dec 2026 14:14:44 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Artificial Intelligence</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Industrial Espionage</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Anthropic AI LLC</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Google Inc</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">OpenAI Labs</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Oracle Corporation</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Palantir Technologies</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Meta Platforms Inc</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Alfozan, Abdulrahman</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Silicon Valley (Calif)</category>
+      <media:content height="1801" medium="image" url="https://static01.nyt.com/images/2026/12/02/multimedia/02biz-valley-spying-10-kpgl/02biz-valley-spying-10-kpgl-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Demetrius Freeman for The New York Times</media:credit>
+      <media:description>Major American technology companies have long been targets for foreign powers seeking to unlock their secrets, but the A.I. boom has raised the ante in the past half-decade.</media:description>
+    </item>
+    <item>
+      <title>Jensen Huang Surprises Audience With Appearance at Nvidia’s GTC Conference</title>
+      <link>https://www.nytimes.com/2026/12/02/technology/jensen-huang-nvidia-gtc-conference.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/02/technology/jensen-huang-nvidia-gtc-conference.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/12/02/technology/jensen-huang-nvidia-gtc-conference.html" rel="standout"></atom:link>
+      <description>In an interlude between meetings and testimony on Capitol Hill, Mr. Huang spoke about his company’s products, just like old times.</description>
+      <dc:creator>Tripp Mickle</dc:creator>
+      <pubDate>Wed, 02 Dec 2026 17:50:16 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Artificial Intelligence</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Computer Chips</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Espionage and Intelligence Services</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">NVIDIA Corporation</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Huang, Jen-Hsun</category>
+      <media:content height="1660" medium="image" url="https://static01.nyt.com/images/2026/12/02/multimedia/02biz-jensen-gtc-01-qgpf/02biz-jensen-gtc-01-qgpf-mediumSquareAt3X.jpg" width="1660"></media:content>
+      <media:credit>Evelyn Hockstein/Reuters</media:credit>
+      <media:description>Nvidia’s Jensen Huang walked onstage at the GTC Conference to applause and roars from the audience of about 500 people Wednesday.</media:description>
+    </item>
+    <item>
+      <title>Tim Teter, Nvidia’s Top Lawyer, to Testify to Congress Behind Closed Doors</title>
+      <link>https://www.nytimes.com/2026/12/02/technology/nvidia-tim-teter-congress.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/02/technology/nvidia-tim-teter-congress.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/12/02/technology/nvidia-tim-teter-congress.html" rel="standout"></atom:link>
+      <description>Tim Teter, Nvidia’s general counsel for almost a decade, is at the center of a growing cloud of scrutiny around the company.</description>
+      <dc:creator>David McCabe, Catie Edmondson and Cecilia Kang</dc:creator>
+      <pubDate>Wed, 02 Dec 2026 16:43:17 +0000</pubDate>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Industrial Espionage</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Regulation and Deregulation of Industry</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Computer Chips</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Artificial Intelligence</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Smuggling</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Computers and the Internet</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">NVIDIA Corporation</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">House Committee on Foreign Affairs</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Huang, Jen-Hsun</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Meeks, Gregory W</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Mast, Brian J (1980- )</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Tim Teter</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/02/multimedia/02biz-nvidia-sub-pczk/02biz-nvidia-sub-pczk-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Alex Kent/The New York Times</media:credit>
+      <media:description>Tim Teter, Nvidia’s general counsel, arriving on Capitol Hill on Wednesday to testify before Congress.</media:description>
+    </item>
+    <item>
+      <title>Warren Buffett, Billionaire Investor of Berkshire Hathaway, Dies at 96</title>
+      <link>https://www.nytimes.com/2026/12/01/business/warren-buffett-dead.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/01/business/warren-buffett-dead.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/12/01/business/warren-buffett-dead.html" rel="standout"></atom:link>
+      <description>One of the richest men in the world, Mr. Buffett was admired by Main Street and Wall Street alike for his financial acumen and practical investment philosophies.</description>
+      <dc:creator>Andrew Ross Sorkin and Michael J. de la Merced</dc:creator>
+      <pubDate>Wed, 02 Dec 2026 15:28:26 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Deaths (Obituaries)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Stocks and Bonds</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">High Net Worth Individuals</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Banking and Financial Institutions</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Philanthropy</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Berkshire Hathaway Inc</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Buffett, Warren E</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Omaha (Neb)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Munger, Charles T</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Graham, Benjamin</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Gates, Bill</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Gates, Bill and Melinda, Foundation</category>
+      <media:content height="1799" medium="image" url="https://static01.nyt.com/images/2026/12/01/multimedia/01obit_buffett_warren-FINAL-fztw/01obit_buffett_warren-FINAL-fztw-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Carlo Allegri/Reuters</media:credit>
+      <media:description>Warren Buffett, the board chairman and chief executive of Berkshire Hathaway, in 2013.</media:description>
+    </item>
+    <item>
+      <title>At a Lunch With Warren Buffett, Lessons About Index Funds</title>
+      <link>https://www.nytimes.com/2026/12/02/business/warren-buffett-investing-lessons.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/02/business/warren-buffett-investing-lessons.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/12/02/business/warren-buffett-investing-lessons.html" rel="standout"></atom:link>
+      <description>As a student of value investing at Columbia University, our columnist picked up some wisdom from the Oracle of Omaha.</description>
+      <dc:creator>Jeff Sommer</dc:creator>
+      <pubDate>Wed, 02 Dec 2026 17:38:54 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Buffett, Warren E</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Stocks and Bonds</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Standard &amp; Poor&#39;s 500-Stock Index</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Berkshire Hathaway Inc</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Vanguard Group Inc</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/02/multimedia/02biz-strategies-buffett-pgth/02biz-strategies-buffett-pgth-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Scott Morgan/Reuters</media:credit>
+      <media:description>Warren Buffett, Berkshire Hathaway’s chairman, in 2019. Mr. Buffett, whose market advice drew investors from around the world, died on Tuesday.</media:description>
+    </item>
+    <item>
+      <title>What Warren Buffett Meant for Business, Markets and More</title>
+      <link>https://www.nytimes.com/2026/12/02/business/dealbook/warren-buffett-impact-markets.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/02/business/dealbook/warren-buffett-impact-markets.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/12/02/business/dealbook/warren-buffett-impact-markets.html" rel="standout"></atom:link>
+      <description>Mr. Buffett left behind a legacy centered on investing, capitalism with a conscience and philanthropy.</description>
+      <dc:creator>Andrew Ross Sorkin, Bernhard Warner, Sarah Kessler, Michael J. de la Merced, Niko Gallogly, Brian O’Keefe, Sri Muppidi and Ian Mount</dc:creator>
+      <pubDate>Wed, 02 Dec 2026 13:29:26 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">internal-storyline-no</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Buffett, Warren E</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Munger, Charles T</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Berkshire Hathaway Inc</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Coca-Cola Company</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Stocks and Bonds</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Philanthropy</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Abel, Gregory E</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Anka, Paul</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Loomis, Carol J</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Sinatra, Frank</category>
+      <media:content height="1802" medium="image" url="https://static01.nyt.com/images/2026/12/02/multimedia/02db-buffett-jlcf/02db-buffett-jlcf-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Jason Lee/Reuters</media:credit>
+      <media:description>Tributes continue to pour out for Warren Buffett, the famed billionaire investor, who died yesterday.</media:description>
+    </item>
+    <item>
+      <title>Independent Scientists Find No Lead Contamination After Iowa Army Blast</title>
+      <link>https://www.nytimes.com/2026/12/02/climate/lead-contamination-iowa.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/02/climate/lead-contamination-iowa.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/12/02/climate/lead-contamination-iowa.html" rel="standout"></atom:link>
+      <description>The findings support earlier E.P.A. claims that the explosion didn’t launch a toxic plume of lead dust downwind over homes and farms, as the Army had initially warned.</description>
+      <dc:creator>Quinn Glabicki</dc:creator>
+      <pubDate>Wed, 02 Dec 2026 17:33:41 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Iowa Army Ammunition Plant (Middletown, Iowa)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Lead</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Air Pollution</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Defense and Military Forces</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Hazardous and Toxic Substances</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Tennessee Ammunition Plant Explosion (Oct 2025)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Environmental Protection Agency</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Federal Emergency Management Agency</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">United States Army</category>
+      <media:content height="1677" medium="image" url="https://static01.nyt.com/images/2026/12/02/multimedia/CLI-IOWA-BLAST-FALLOUT-01-mljt/CLI-IOWA-BLAST-FALLOUT-01-mljt-mediumSquareAt3X.jpg" width="1676"></media:content>
+      <media:credit>Quinn Glabicki/The New York Times</media:credit>
+      <media:description>One of the independent scientists testing soil for lead last week after the controversial blast in Iowa. </media:description>
+    </item>
+    <item>
+      <title>Best Movies of 2026</title>
+      <link>https://www.nytimes.com/2026/12/02/movies/best-movies-2026.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/02/movies/best-movies-2026.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/12/02/movies/best-movies-2026.html" rel="standout"></atom:link>
+      <description>Our film critics rank their 10 favorites of the year.</description>
+      <dc:creator>Manohla Dargis and Alissa Wilkinson</dc:creator>
+      <pubDate>Wed, 02 Dec 2026 10:02:57 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Movies</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Two Thousand Twenty Six</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Content Type: Service</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">Once Upon a Time in Harlem (Movie)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">All of a Sudden (Movie)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">Fatherland (Movie)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">La Gradiva (Movie)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">Pompei: Below the Clouds (Movie)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">Magellan (Movie)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">Miroirs No. 3 (Movie)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">My Undesirable Friends (Movie)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">NAZA (Movie)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">Artificial (Movie)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">You Can See Everything (Movie)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">Remake (Movie)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">Tender Loving Care (Movie)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">The Odyssey (2026) (Movie)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">The History of Concrete (Movie)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">Blue Heron (Movie)</category>
+    </item>
+    <item>
+      <title>Storm Pummels Southern California With Heavy Rain, Flooding and Mudflows: What to Know</title>
+      <link>https://www.nytimes.com/2026/12/02/us/la-rain-floods-california-storm.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/02/us/la-rain-floods-california-storm.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/12/02/us/la-rain-floods-california-storm.html" rel="standout"></atom:link>
+      <description>The severe weather set off raging currents that swept through communities across the region. Damage assessments in the worst-hit areas could take days, officials said.</description>
+      <dc:creator>Qasim Nauman</dc:creator>
+      <pubDate>Wed, 02 Dec 2026 14:32:23 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Floods</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Rain</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Power Failures and Blackouts</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">El Nino Southern Oscillation</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Ventura County (Calif)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Los Angeles (Calif)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">San Diego (Calif)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Los Angeles County (Calif)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">California</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/02/multimedia/02xp-ca-storm-wtk-ptql/02xp-ca-storm-wtk-ptql-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Loren Elliott for The New York Times</media:credit>
+      <media:description>A worker tries to clear a drain in Agoura Hills, Calif., on Tuesday.</media:description>
+    </item>
+    <item>
+      <title>California Storm’s Rain Totals Set Records in Los Angeles and Beyond</title>
+      <link>https://www.nytimes.com/2026/12/02/weather/california-rain-totals-storm.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/02/weather/california-rain-totals-storm.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/12/02/weather/california-rain-totals-storm.html" rel="standout"></atom:link>
+      <description>Clearer skies were forecast for Wednesday as the storm moved east and weakened.</description>
+      <dc:creator>Nazaneen Ghaffar</dc:creator>
+      <pubDate>Wed, 02 Dec 2026 16:47:00 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Rain</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Floods</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Weather</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Los Angeles County (Calif)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Ventura County (Calif)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Orange County (Calif)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Woodland Hills (Los Angeles, Calif)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Los Angeles (Calif)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">California</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/02/multimedia/02wea-californiarain-zghc/02wea-californiarain-zghc-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Mario Tama/Getty Images</media:credit>
+      <media:description>Water rushing down the Los Angeles River on Tuesday.</media:description>
+    </item>
+    <item>
+      <title>Congress Clears Another Epstein Files Bill With Unanimous Senate Vote</title>
+      <link>https://www.nytimes.com/2026/12/02/us/politics/senate-epstein-files-bill.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/02/us/politics/senate-epstein-files-bill.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/12/02/us/politics/senate-epstein-files-bill.html" rel="standout"></atom:link>
+      <description>Legislation to enforce a transparency law enacted last year after resistance from the Trump administration sailed through both chambers this week after Republicans defied their leaders to force it to the floor.</description>
+      <dc:creator>Michael Gold</dc:creator>
+      <pubDate>Wed, 02 Dec 2026 17:13:04 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Law and Legislation</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Sex Crimes</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Democratic Party</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Republican Party</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">House of Representatives</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Federal Bureau of Investigation</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Justice Department</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Senate</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Epstein, Jeffrey E (1953- )</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Merkley, Jeffrey A (1956- )</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Massie, Thomas H</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/02/multimedia/02dc-cong-epstein-pklq/02dc-cong-epstein-pklq-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Alex Kent/The New York Times</media:credit>
+      <media:description>Representative Thomas Massie of Kentucky, at a news conference on Wednesday with Epstein survivors, led a small breakaway faction of Republicans to force the measure to the House floor.</media:description>
+    </item>
+    <item>
+      <title>Jack Smith to Write Book About His Investigations of Trump as Special Counsel</title>
+      <link>https://www.nytimes.com/2026/12/02/us/politics/jack-smith-book-trump-investigation.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/02/us/politics/jack-smith-book-trump-investigation.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/12/02/us/politics/jack-smith-book-trump-investigation.html" rel="standout"></atom:link>
+      <description>Mr. Smith, the special counsel who twice obtained indictments against President Trump, will also examine the Justice Department’s subsequent push to punish those who pursued Mr. Trump.</description>
+      <dc:creator>Glenn Thrush</dc:creator>
+      <pubDate>Wed, 02 Dec 2026 14:00:07 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">House of Representatives</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Justice Department</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Mar-a-Lago (Palm Beach, Fla)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Blanche, Todd (Attorney)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Biden, Joseph R Jr</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Smith, Jack (Attorney)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Classified Information and State Secrets</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Presidential Election of 2020</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Federal Criminal Case Against Trump (Documents Case)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Senate</category>
+      <media:content height="1799" medium="image" url="https://static01.nyt.com/images/2026/12/02/multimedia/02dc-smith-kfpv/02dc-smith-kfpv-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Alex Kent/The New York Times</media:credit>
+      <media:description>Jack Smith testifying to a Senate committee in September. His new book is expected to be published in February.</media:description>
+    </item>
+    <item>
+      <title>She Was Expected to Die as a Toddler. She’s 13 Now.</title>
+      <link>https://www.nytimes.com/2026/12/02/well/spinraza-sma-spinal-muscular-atrophy.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/02/well/spinraza-sma-spinal-muscular-atrophy.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/12/02/well/spinraza-sma-spinal-muscular-atrophy.html" rel="standout"></atom:link>
+      <description>Emma Larson was diagnosed with spinal muscular atrophy as a baby. A new drug came in time to save her life, but not early enough for her to be unaffected by the disease.</description>
+      <dc:creator>Maggie Astor and Lexi Parra</dc:creator>
+      <pubDate>Wed, 02 Dec 2026 10:00:23 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Spinal Muscular Atrophy</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Drugs (Pharmaceuticals)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Children and Childhood</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Research</category>
+      <media:content height="1799" medium="image" url="https://static01.nyt.com/images/2026/12/02/multimedia/02WELL-SPINRAZA1-pmcv/02WELL-SPINRAZA1-pmcv-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Lexi Parra/The New York Times</media:credit>
+    </item>
+    <item>
+      <title>Maceo Parker, Saxophonist for James Brown, P-Funk and Prince, Has Died</title>
+      <link>https://www.nytimes.com/2026/12/02/arts/music/maceo-parker-dead.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/02/arts/music/maceo-parker-dead.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/12/02/arts/music/maceo-parker-dead.html" rel="standout"></atom:link>
+      <description>“Maceo! Blow your horn!,” Mr. Brown would say to the soul-funk musician, who also played on era-defining hits by Parliament and others. Mr. Parker was 83.</description>
+      <dc:creator>Bill Friskics-Warren</dc:creator>
+      <pubDate>Wed, 02 Dec 2026 18:00:35 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Rhythm and Blues (Music)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Music</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Deaths (Obituaries)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Brown, James (1933-2006)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Parker, Maceo</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Saxophones</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">internal-open-access-from-nl</category>
+    </item>
+    <item>
+      <title>How Iceland Raced to Save Sailors From a Disaster in Icy Waters</title>
+      <link>https://www.nytimes.com/2026/12/02/world/europe/iceland-ship-sinking-rescue.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/02/world/europe/iceland-ship-sinking-rescue.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/12/02/world/europe/iceland-ship-sinking-rescue.html" rel="standout"></atom:link>
+      <description>Three died when a fishing boat sank in churning North Atlantic waves last week, the country’s deadliest maritime disaster in nearly 15 years.</description>
+      <dc:creator>Amelia Nierenberg and Egill Bjarnason</dc:creator>
+      <pubDate>Wed, 02 Dec 2026 11:43:46 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Drownings</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Maritime Accidents and Safety</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Rescues</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Sailboats and Sailing</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Oceans and Seas</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Boats and Boating</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Helicopters</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Aviation Accidents, Safety and Disasters</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Iceland</category>
+    </item>
+    <item>
+      <title>The World’s Largest Wildlife Crossing Is Opening Near Los Angeles</title>
+      <link>https://www.nytimes.com/2026/12/02/us/wildlife-crossing-los-angeles.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/02/us/wildlife-crossing-los-angeles.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/12/02/us/wildlife-crossing-los-angeles.html" rel="standout"></atom:link>
+      <description>The project aims to provide safe passage over Highway 101 for mountain lions, coyotes, badgers, deer, lizards, butterflies and other creatures.</description>
+      <dc:creator>Livia Albeck-Ripka and Loren Elliott</dc:creator>
+      <pubDate>Wed, 02 Dec 2026 16:06:19 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Lions</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Animals</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Environment</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Roadkill</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Mountain Lions and Cougars</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Biodiversity</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Endangered and Extinct Species</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">National Wildlife Federation</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Los Angeles (Calif)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Santa Monica Mountains National Recreation Area (Calif)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">US Route 101 (Calif)</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/02/multimedia/02nat-wildlife-crossing-ztpj/02nat-wildlife-crossing-ztpj-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:description>The Wallis Annenberg Wildlife Crossing is 1,250 feet long, passes over Highway 101 and was designed to be used by mountain lions, coyotes, badgers, deer, lizards, butterflies and other wildlife.</media:description>
+    </item>
+    <item>
+      <title>Most Democrats Whiffed on a Near-Miraculous Bill. That Is Ominous.</title>
+      <link>https://www.nytimes.com/2026/12/02/opinion/permitting-bill-democrats-affordability.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/02/opinion/permitting-bill-democrats-affordability.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/12/02/opinion/permitting-bill-democrats-affordability.html" rel="standout"></atom:link>
+      <description>The comfortable passage of the permitting bill may obscure the remarkable Democratic intraparty divide it opened up.</description>
+      <dc:creator>Matthew Yglesias</dc:creator>
+      <pubDate>Wed, 02 Dec 2026 17:57:01 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Law and Legislation</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Oil (Petroleum) and Gasoline</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Midterm Elections (2026)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Environment</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Democratic Party</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">House of Representatives</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Senate</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">NVIDIA Corporation</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Megaspeed International Pte Ltd</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Commerce Department</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Huang, Jen-Hsun</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Huang, Alice (Technology Executive)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Heinrich, Martin</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Huffman, Jared (1964- )</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Obama, Barack</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Peltola, Mary</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Pulido, Bobby</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Talarico, James</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Schumer, Charles E</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Thune, John R</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">China</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/01/multimedia/dc-huang-new-1-lpgf/dc-huang-new-1-lpgf-mediumSquareAt3X-v3.jpg" width="1800"></media:content>
-      <media:credit>Haiyun Jiang/The New York Times</media:credit>
-      <media:description>Jensen Huang, the chief executive of Nvidia, arriving to testify before members of Congress behind closed doors on Tuesday.</media:description>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Turek, Josh (1979- )</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/02/opinion/02yglesias-2/02yglesias-2-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Garret Suhrie</media:credit>
     </item>
     <item>
-      <title>A Church Intern Packed the Pews. Then, the Pastor Discovered His Posts.</title>
-      <link>https://www.nytimes.com/2026/12/01/us/a-church-intern-packed-the-pews-then-the-pastor-discovered-his-posts.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/01/us/a-church-intern-packed-the-pews-then-the-pastor-discovered-his-posts.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/01/us/a-church-intern-packed-the-pews-then-the-pastor-discovered-his-posts.html" rel="standout"></atom:link>
-      <description>Fresh out of high school, Richard Ackerman devoted himself to two causes: breathing new life into Protestant congregations, and building a brand as an online provocateur.</description>
-      <dc:creator>Ruth Graham</dc:creator>
-      <pubDate>Tue, 01 Dec 2026 12:15:40 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Ackerman, Richard (2002- )</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Ministers (Protestant)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Presbyterian Church</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Protestant Churches</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Huntsville (Ala)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Social Media</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Conservatism (US Politics)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Anti-Semitism</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Content Type: Personal Profile</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">YouTube.com</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/11/30/multimedia/30nat-church-takeover-cvgk/30nat-church-takeover-cvgk-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Wes Frazer for The New York Times</media:credit>
-    </item>
-    <item>
-      <title>Banks See Red Flags in U.S. Requests on Venezuela Money Transfers</title>
-      <link>https://www.nytimes.com/2026/12/01/us/politics/banks-treasury-venezuela-funds.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/01/us/politics/banks-treasury-venezuela-funds.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/01/us/politics/banks-treasury-venezuela-funds.html" rel="standout"></atom:link>
-      <description>Some U.S. financial institutions have expressed concern that transactions they have been asked to process from a fund filled with oil revenues could violate anti-money-laundering regulations.</description>
-      <dc:creator>Tyler Pager</dc:creator>
-      <pubDate>Tue, 01 Dec 2026 22:54:34 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">International Relations</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States International Relations</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Regulation and Deregulation of Industry</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Banking and Financial Institutions</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Money Laundering</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Oil (Petroleum) and Gasoline</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Citigroup Inc</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Federal Reserve Bank of New York</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">JPMorgan Chase &amp; Company</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Treasury Department</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/01/multimedia/01dc-vzbanks-top-tcfl/01dc-vzbanks-top-tcfl-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Haiyun Jiang/The New York Times</media:credit>
-      <media:description>Scott Bessent, the Treasury secretary, at the White House last week. </media:description>
-    </item>
-    <item>
-      <title>Millions of Trump Accounts for Children Are Unclaimed, but Are Already Collecting Money</title>
-      <link>https://www.nytimes.com/2026/12/01/business/trump-accounts-dell-money.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/01/business/trump-accounts-dell-money.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/01/business/trump-accounts-dell-money.html" rel="standout"></atom:link>
-      <description>Also known as 530A accounts, the savings vehicles for children have accumulated a total of $9 billion, according to the Trump administration.</description>
-      <dc:creator>Tara Siegel Bernard</dc:creator>
-      <pubDate>Tue, 01 Dec 2026 20:54:28 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Personal Finances</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Child Savings Accounts</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Dell, Michael S</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Treasury Department</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Musk, Elon</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Philanthropy</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/11/30/multimedia/30Biz-Trump-Accounts-tmzw/30Biz-Trump-Accounts-tmzw-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Eric Lee for The New York Times</media:credit>
-      <media:description>The Trump administration recently automatically enrolled more than 60 million American children into Trump Accounts. </media:description>
-    </item>
-    <item>
-      <title>Senate Republicans Advance Trump Ally for Federal Watchdog Role at G.A.O.</title>
-      <link>https://www.nytimes.com/2026/12/01/us/politics/senate-republicans-trump-ally-gao.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/01/us/politics/senate-republicans-trump-ally-gao.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/01/us/politics/senate-republicans-trump-ally-gao.html" rel="standout"></atom:link>
-      <description>A key committee vote on Tuesday opened the door for the Senate to confirm Eric Ueland, a senior White House aide, for a key role overseeing the Trump administration.</description>
-      <dc:creator>Tony Romm</dc:creator>
-      <pubDate>Tue, 01 Dec 2026 17:45:36 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Ethics and Official Misconduct</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Appointments and Executive Changes</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Federal Budget (US)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Office of Management and Budget (US)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Ueland, Eric</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Paul, Rand</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Vought, Russell T</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Government Accountability Office</category>
-      <media:content height="1799" medium="image" url="https://static01.nyt.com/images/2026/12/01/multimedia/01dc-ueland-bcgt/01dc-ueland-bcgt-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Haiyun Jiang for The New York Times</media:credit>
-      <media:description>Eric Ueland at a hearing last year. He serves as the deputy director at the White House Office of Management and Budget.</media:description>
-    </item>
-    <item>
-      <title>Robert F. Kennedy Jr. Names Dr. Sara Brenner as Acting F.D.A. Commissioner</title>
-      <link>https://www.nytimes.com/2026/12/01/health/fda-sara-brenner-rfk-jr.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/01/health/fda-sara-brenner-rfk-jr.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/01/health/fda-sara-brenner-rfk-jr.html" rel="standout"></atom:link>
-      <description>Dr. Sara Brenner has extolled the health benefits of exercise and expressed skepticism about some vaccines. She worked on deep staff cuts last year that tanked morale at the agency.</description>
-      <dc:creator>Christina Jewett</dc:creator>
-      <pubDate>Tue, 01 Dec 2026 20:28:30 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Regulation and Deregulation of Industry</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Appointments and Executive Changes</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Vaccination and Immunization</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Drugs (Pharmaceuticals)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Food and Drug Administration</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Brenner, Sara (Doctor)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Kennedy, Robert F Jr</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/01/multimedia/01dc-fda-brenner-qwlh/01dc-fda-brenner-qwlh-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Elizabeth Frantz/Reuters</media:credit>
-      <media:description>Earlier this year, Dr. Sara Brenner moved from the F.D.A. to the Centers for Disease Control and Prevention, where she took on the role of senior counselor for public health.</media:description>
-    </item>
-    <item>
-      <title>What Was the Cybertruck?</title>
-      <link>https://www.nytimes.com/2026/12/01/magazine/cybertruck-elon-musk.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/01/magazine/cybertruck-elon-musk.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/01/magazine/cybertruck-elon-musk.html" rel="standout"></atom:link>
-      <description>It was built to look like the future, but its demise has more to tell us about Elon Musk’s distorted sense of the present.</description>
-      <dc:creator>Willy Staley</dc:creator>
-      <pubDate>Tue, 01 Dec 2026 10:00:51 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Musk, Elon</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Tesla Motors Inc</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">X (Formerly Twitter)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Electric and Hybrid Vehicles</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Sports Utility Vehicles and Light Trucks</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Social Media</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">High Net Worth Individuals</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Computers and the Internet</category>
-      <media:content height="1801" medium="image" url="https://static01.nyt.com/images/2026/12/06/magazine/06mag-screenland-1/06mag-screenland-1-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Photo illustration by Ben Denzer</media:credit>
-    </item>
-    <item>
-      <title>A.I. Hasn’t Cracked Encryption Yet. But It’s Getting Closer.</title>
-      <link>https://www.nytimes.com/2026/12/01/science/ai-encryption-anthorpic-crack-code.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/01/science/ai-encryption-anthorpic-crack-code.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/01/science/ai-encryption-anthorpic-crack-code.html" rel="standout"></atom:link>
-      <description>Amid rumors that Anthropic had cracked the encryption codes that secure communications and data online, the A.I. giant announced only a “theoretical” breakthrough.</description>
-      <dc:creator>Cade Metz</dc:creator>
-      <pubDate>Tue, 01 Dec 2026 16:47:02 +0000</pubDate>
+      <title>I Asked 27 Former Boko Haram Members How the Group Uses A.I. Their Answers Scared Me.</title>
+      <link>https://www.nytimes.com/2026/12/02/opinion/ai-terrorism-boko-haram.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/02/opinion/ai-terrorism-boko-haram.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/12/02/opinion/ai-terrorism-boko-haram.html" rel="standout"></atom:link>
+      <description>The A.I. emergency we aren’t paying enough attention to.</description>
+      <dc:creator>Antonia Juelich, Tim Marple, Gary Ackerman, Francesca Trianni and Stephanie Shen</dc:creator>
+      <pubDate>Wed, 02 Dec 2026 14:51:20 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">your-feed-opinionvideo</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Artificial Intelligence</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Terrorism</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Innovation</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Regulation and Deregulation of Industry</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Law and Legislation</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Computers and the Internet</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">US and Israeli Attack on Iran (2026)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Bombs and Explosives</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Computer Security</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Quantum Computing</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Computers and the Internet</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Anthropic AI LLC</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/01/multimedia/01SCI-ENCRYPTION-QA-01-tfqw/01SCI-ENCRYPTION-QA-01-tfqw-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Karsten Moran for The New York Times</media:credit>
-      <media:description>Anthropic advertisements appeared on digital billboards in Times Square on Nov. 19, the company’s first day of public trading.</media:description>
-    </item>
-    <item>
-      <title>Who Used A.I. Agents to Shop Over Black Friday? Hardly Anyone.</title>
-      <link>https://www.nytimes.com/2026/12/01/technology/ai-agents-black-friday.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/01/technology/ai-agents-black-friday.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/01/technology/ai-agents-black-friday.html" rel="standout"></atom:link>
-      <description>A.I. agents bought about $20 million of items for their human owners over the busiest shopping week of the year, according to new data.</description>
-      <dc:creator>Eli Tan and Kim Bhasin</dc:creator>
-      <pubDate>Tue, 01 Dec 2026 22:27:55 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Artificial Intelligence</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">E-Commerce</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Computers and the Internet</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Shopping and Retail</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Meta Platforms Inc</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Boko Haram</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Federal Bureau of Investigation</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Islamic State in Iraq and Syria (ISIS)</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">OpenAI Labs</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Shopify Inc</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Stripe Inc</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/01/multimedia/01biz-ai-agent-shopping-zvhq/01biz-ai-agent-shopping-zvhq-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Jeenah Moon/Reuters</media:credit>
-      <media:description>Meta has spent millions on a marketing blitz for Muse, plastering its fuzzy avatar across billboards and social media feeds.</media:description>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Microsoft Corp</category>
     </item>
     <item>
-      <title>Trump and His Team Have Sided With the Enemy</title>
-      <link>https://www.nytimes.com/2026/12/01/opinion/trump-witkoff-kushner-russia-putin-ukraine.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/01/opinion/trump-witkoff-kushner-russia-putin-ukraine.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/01/opinion/trump-witkoff-kushner-russia-putin-ukraine.html" rel="standout"></atom:link>
-      <description>The U.S. has supported unsavory leaders in the past, but the sycophancy directed at Vladimir Putin is unique.</description>
-      <dc:creator>Thomas L. Friedman</dc:creator>
-      <pubDate>Tue, 01 Dec 2026 21:31:23 +0000</pubDate>
+      <title>Gun Fight</title>
+      <link>https://www.nytimes.com/2026/12/02/briefing/supreme-court-gun-rights.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/02/briefing/supreme-court-gun-rights.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/12/02/briefing/supreme-court-gun-rights.html" rel="standout"></atom:link>
+      <description>We look at two gun rights cases before the Supreme Court.</description>
+      <dc:creator>Sam Sifton</dc:creator>
+      <pubDate>Wed, 02 Dec 2026 11:43:15 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">internal-storyline-no</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">internal-open-access-from-nl</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Firearms</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Supreme Court (US)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Sandy Hook Elementary School (Newtown, Conn)</category>
+      <media:content height="1798" medium="image" url="https://static01.nyt.com/images/2026/12/02/mosaic-02themorning-gunv3-639/mosaic-02themorning-gunv3-639-mediumSquareAt3X-v3.jpg" width="1800"></media:content>
+      <media:credit>The New York Times</media:credit>
+    </item>
+    <item>
+      <title>Ukraine Women Raped by Russian Soldiers Seek Justice</title>
+      <link>https://www.nytimes.com/2026/12/02/world/europe/ukraine-russia-war-crimes-iryna-dovhan-sema.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/02/world/europe/ukraine-russia-war-crimes-iryna-dovhan-sema.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/12/02/world/europe/ukraine-russia-war-crimes-iryna-dovhan-sema.html" rel="standout"></atom:link>
+      <description>Iryna Dovhan knew she was not alone in accusing Russian soldiers of rape in Ukraine. Then she set out to prove it.</description>
+      <dc:creator>Andrew E. Kramer and Mauricio Lima</dc:creator>
+      <pubDate>Wed, 02 Dec 2026 14:28:57 +0000</pubDate>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Russian Invasion of Ukraine (2022)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States International Relations</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Israel-Gaza War (2023- )</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">European Union</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">North Atlantic Treaty Organization</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Kushner, Jared</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Putin, Vladimir V</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Witkoff, Steven</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Crimea (Ukraine)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Europe</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">War Crimes, Genocide and Crimes Against Humanity</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Women and Girls</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">International Criminal Court</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Sema</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Iryna Dovhan</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Ukraine</category>
-      <media:content height="1802" medium="image" url="https://static01.nyt.com/images/2026/12/01/multimedia/01friedman-zmbl/01friedman-zmbl-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Kenzo Tribouillard/Agence France-Presse — Getty Images</media:credit>
-    </item>
-    <item>
-      <title>Jensen Huang’s Return Won’t Solve China’s A.I. Problems</title>
-      <link>https://www.nytimes.com/2026/12/01/opinion/international-world/china-ai-jensen-huang-nvidia.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/01/opinion/international-world/china-ai-jensen-huang-nvidia.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/01/opinion/international-world/china-ai-jensen-huang-nvidia.html" rel="standout"></atom:link>
-      <description>Nvidia’s chief may be back, but new U.S. chip restrictions put China’s goal of A.I. supremacy further out of reach.</description>
-      <dc:creator>Chris Miller</dc:creator>
-      <pubDate>Tue, 01 Dec 2026 20:24:21 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Artificial Intelligence</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Computer Chips</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Data Centers</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Megaspeed International Pte Ltd</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Commerce Department</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Beijing Bytedance Technology Co Ltd</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Anthropic AI LLC</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Alibaba Group Holding Ltd</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Huawei Technologies Co Ltd</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">OpenAI Labs</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Tencent Holdings Ltd</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Huang, Jen-Hsun</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">China</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Regulation and Deregulation of Industry</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">International Relations</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Industrial Espionage</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/11/30/opinion/30miller-image/30miller-image-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Illustration by Sam Whitney/The New York Times</media:credit>
-    </item>
-    <item>
-      <title>What’s Your Favorite Good-Bad Movie? We Want to Know.</title>
-      <link>https://www.nytimes.com/2026/11/30/movies/good-bad-movie-readers.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/11/30/movies/good-bad-movie-readers.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/11/30/movies/good-bad-movie-readers.html" rel="standout"></atom:link>
-      <description>Pitch us the campy, crude or misunderstood movie you’ll defend forever. A top submission will get its own installment.</description>
-      <dc:creator>Maya Salam</dc:creator>
-      <pubDate>Mon, 30 Nov 2026 10:02:54 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">internal-reader-callout</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Movies</category>
-      <media:content height="1080" medium="image" url="https://static01.nyt.com/images/2026/11/30/arts/30cul-goodbad-reader-callout/30cul-goodbad-reader-callout-mediumSquareAt3X.jpg" width="1080"></media:content>
-      <media:credit>Illustrations by Leesa Allmond; Videos via Touchstone Pictures, TriStar Pictures, DreamWorks Pictures and MGM </media:credit>
-    </item>
-    <item>
-      <title>Inside JFK’s New Terminal: Luggage Robots and Local Restaurants</title>
-      <link>https://www.nytimes.com/2026/12/01/nyregion/jfk-airport-terminal-6.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/01/nyregion/jfk-airport-terminal-6.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/01/nyregion/jfk-airport-terminal-6.html" rel="standout"></atom:link>
-      <description>The unveiling of Terminal 6 this week is the latest phase of a $19 billion overhaul designed to modernize Kennedy Airport.</description>
-      <dc:creator>Patrick McGeehan</dc:creator>
-      <pubDate>Tue, 01 Dec 2026 21:53:18 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Airports</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Airlines and Airplanes</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Restoration and Renovation</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Area Planning and Renewal</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Luggage and Packing</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Airport Security</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Aer Lingus Airlines</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Cathay Pacific Airways</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Delta Air Lines Inc</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Kennedy International Airport (Queens, NY)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Port Authority of New York and New Jersey</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Millennium Partners</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Hochul, Kathleen C</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">New York City</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/01/multimedia/01met-airport-mkvw/01met-airport-mkvw-mediumSquareAt3X-v2.jpg" width="1800"></media:content>
-      <media:credit>James Estrin/The New York Times</media:credit>
-      <media:description>The opening of Terminal 6 marks the completion of the first phase of the $19 billion overhaul of the airport by its operator, the Port Authority of New York and New Jersey.</media:description>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/02/multimedia/02Ukraine-activist-01-zvjh/02Ukraine-activist-01-zvjh-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:description>Iryna Dovhan, one of Ukraine’s most prominent human rights activists, in her garden in September.</media:description>
     </item>
   </channel>
 </rss>

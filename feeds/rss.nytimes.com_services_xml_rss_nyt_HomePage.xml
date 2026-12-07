@@ -3,17 +3,62 @@
   <channel>
     <title>NYT &gt; Top Stories</title>
     <link>https://www.nytimes.com</link>
-    <atom:link href="https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml?_cb=1796603318948" rel="self" type="application/rss+xml"></atom:link>
+    <atom:link href="https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml" rel="self" type="application/rss+xml"></atom:link>
     <description></description>
     <language>en-us</language>
     <copyright>Copyright 2026 The New York Times Company</copyright>
-    <lastBuildDate>Mon, 07 Dec 2026 00:28:39 +0000</lastBuildDate>
-    <pubDate>Mon, 07 Dec 2026 00:17:12 +0000</pubDate>
+    <lastBuildDate>Mon, 07 Dec 2026 09:34:08 +0000</lastBuildDate>
+    <pubDate>Mon, 07 Dec 2026 08:24:52 +0000</pubDate>
     <image>
       <title>NYT &gt; Top Stories</title>
       <url>https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png</url>
       <link>https://www.nytimes.com</link>
     </image>
+    <item>
+      <title>Trump Administration Used $300 Million TikTok Settlement to Fund D.C. Makeover</title>
+      <link>https://www.nytimes.com/2026/12/06/us/politics/trump-tiktok-settlement-dc-makeover.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/06/us/politics/trump-tiktok-settlement-dc-makeover.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/12/06/us/politics/trump-tiktok-settlement-dc-makeover.html" rel="standout"></atom:link>
+      <description>The government has funneled money paid by defendants to settle federal lawsuits, including $300 million from TikTok, into the president’s pet projects in the capital.</description>
+      <dc:creator>David A. Fahrenthold, Tyler Pager, David McCabe and Alan Feuer</dc:creator>
+      <pubDate>Mon, 07 Dec 2026 08:24:52 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Compensation for Damages (Law)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Suits and Litigation (Civil)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">White House East Wing and Ballroom (Washington, DC)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Justice Department</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">TikTok (ByteDance)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Washington (DC)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Federal Budget (US)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Social Media</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Ethics and Official Misconduct</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">National Parks, Monuments and Seashores</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Beijing Bytedance Technology Co Ltd</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Federal Trade Commission</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Interior Department</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Kennedy, John F, Center for the Performing Arts</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">National Park Service</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Treasury Department</category>
+      <media:content height="1801" medium="image" url="https://static01.nyt.com/images/2026/12/07/multimedia/07dc-tiktok-mgjz/07dc-tiktok-mgjz-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Tierney L. Cross for The New York Times</media:credit>
+      <media:description>The Justice Department said TikTok had agreed to give settlement money to a National Park Service bank account used to collect anonymous donations from the public for President Trump’s projects, </media:description>
+    </item>
+    <item>
+      <title>Trump Posts Renderings of a Transformed Kennedy Center to Truth Social</title>
+      <link>https://www.nytimes.com/2026/12/06/arts/design/trump-kennedy-center-renovation-truth-social.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/06/arts/design/trump-kennedy-center-renovation-truth-social.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/12/06/arts/design/trump-kennedy-center-renovation-truth-social.html" rel="standout"></atom:link>
+      <description>A day after a judge allowed the president to close the Kennedy Center for a two-year renovation, Mr. Trump posted to social media renderings of the venue wreathed in neo-Classical columns.</description>
+      <dc:creator>Julia Jacobs</dc:creator>
+      <pubDate>Mon, 07 Dec 2026 02:05:50 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Kennedy, John F, Center for the Performing Arts</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Beatty, Joyce</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/06/multimedia/06cul-kencen-images-gbfz/06cul-kencen-images-gbfz-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Salwan Georges for The New York Times</media:credit>
+      <media:description>The renderings posted by President Trump ran counter to publicly disclosed renovation plans focusing on fixing structural weaknesses and outdated equipment, and preserving the building’s exterior.</media:description>
+    </item>
     <item>
       <title>Gadi Eisenkot Says He Is Ready to Form New Government in Israel</title>
       <link>https://www.nytimes.com/2026/12/06/world/middleeast/israel-government-gadi-eisenkot-prime-minister-netanyahu.html</link>
@@ -94,24 +139,6 @@
       <media:description>“I wanted to do it on my own terms,” Senator Chuck Schumer told The Times in an interview.</media:description>
     </item>
     <item>
-      <title>Chuck Schumer Announces Retirement After Recent Criticisms From Democrats</title>
-      <link>https://www.nytimes.com/2026/12/06/us/politics/schumers-decision-democrats-criticism.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/06/us/politics/schumers-decision-democrats-criticism.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/06/us/politics/schumers-decision-democrats-criticism.html" rel="standout"></atom:link>
-      <description>Senator Chuck Schumer’s announcement of his retirement prompted praise on his leadership, but progressives had been critiquing his support for Israel and stance on health care policy.</description>
-      <dc:creator>Tim Balk</dc:creator>
-      <pubDate>Sun, 06 Dec 2026 19:58:06 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Schumer, Charles E</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Senate</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Democratic Party</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">New York City</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">New York State</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/01/05/multimedia/05politics-schumer-dem-criticism-03-pblk/05politics-schumer-dem-criticism-03-pblk-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Kenny Holston/The New York Times</media:credit>
-      <media:description>Senator Chuck Schumer of New York faced criticism from some Democrats over his posture toward the Trump administration.</media:description>
-    </item>
-    <item>
       <title>For Trump, Bipartisan Eruption Over Huang Underscores Painful New Reality</title>
       <link>https://www.nytimes.com/2026/12/06/us/politics/for-trump-bipartisan-eruption-over-huang-underscores-painful-new-reality.html</link>
       <guid isPermaLink="true">https://www.nytimes.com/2026/12/06/us/politics/for-trump-bipartisan-eruption-over-huang-underscores-painful-new-reality.html</guid>
@@ -160,127 +187,113 @@
       <media:description>Howard Lutnick spoke on Friday at an Arizona site being developed by the Taiwan Semiconductor Manufacturing Company.</media:description>
     </item>
     <item>
-      <title>Todd Blanche Says There Is No Evidence Jensen Huang, Nvidia CEO, Was National Security Risk</title>
-      <link>https://www.nytimes.com/2026/12/06/us/politics/jensen-huang-attorney-general.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/06/us/politics/jensen-huang-attorney-general.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/06/us/politics/jensen-huang-attorney-general.html" rel="standout"></atom:link>
-      <description>“I don’t even know that she is a spy,” the attorney general said on Sunday, referring to the woman with whom Jensen Huang, the leader of Nvidia, has admitted to having an affair.</description>
-      <dc:creator>Devlin Barrett</dc:creator>
-      <pubDate>Sun, 06 Dec 2026 18:07:04 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Espionage and Intelligence Services</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Computer Chips</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Artificial Intelligence</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Central Intelligence Agency</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Justice Department</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Megaspeed International Pte Ltd</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">NVIDIA Corporation</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Blanche, Todd (Attorney)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Huang, Alice (Technology Executive)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Ratcliffe, John Lee (1965- )</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Warren, Elizabeth</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
-      <media:content height="1799" medium="image" url="https://static01.nyt.com/images/2026/12/06/multimedia/06dc-blanche-TB-jpkm/06dc-blanche-TB-jpkm-mediumSquareAt3X-v2.jpg" width="1800"></media:content>
-      <media:credit>Al Drago for The New York Times</media:credit>
-      <media:description>Attorney General Todd Blanche dismissed on Sunday the idea of interviewing Jensen Huang himself.</media:description>
+      <title>The Americans Who Believe They’ll Find a Better Life in Russia</title>
+      <link>https://www.nytimes.com/2026/12/07/world/europe/american-immigrants-russia.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/07/world/europe/american-immigrants-russia.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/12/07/world/europe/american-immigrants-russia.html" rel="standout"></atom:link>
+      <description>Hundreds of disaffected Americans from across the political spectrum have moved to President Vladimir V. Putin’s Russia, boosting Kremlin propaganda.</description>
+      <dc:creator>Sarah Chatta</dc:creator>
+      <pubDate>Mon, 07 Dec 2026 05:01:16 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Visas</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Conservatism (US Politics)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Citizenship and Naturalization</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Putin, Vladimir V</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">United States</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Russia</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/07/multimedia/07russia-americans-01-vtzl/07russia-americans-01-vtzl-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Igor Ivanko/Agence France-Presse — Getty Images</media:credit>
+      <media:description>Since 2024, President Vladimir V. Putin has offered special visas to “ideological immigrants” who reject Western liberalism.</media:description>
     </item>
     <item>
-      <title>Trump Administration Used $300 Million TikTok Settlement to Fund D.C. Makeover</title>
-      <link>https://www.nytimes.com/2026/12/06/us/politics/trump-tiktok-settlement-dc-makeover.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/06/us/politics/trump-tiktok-settlement-dc-makeover.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/06/us/politics/trump-tiktok-settlement-dc-makeover.html" rel="standout"></atom:link>
-      <description>The government has funneled money paid by defendants to settle federal lawsuits, including $300 million from TikTok, into the president’s pet projects in the capital.</description>
-      <dc:creator>David A. Fahrenthold, Tyler Pager, David McCabe and Alan Feuer</dc:creator>
-      <pubDate>Mon, 07 Dec 2026 00:17:12 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Compensation for Damages (Law)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Suits and Litigation (Civil)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">White House East Wing and Ballroom (Washington, DC)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Justice Department</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">TikTok (ByteDance)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Washington (DC)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Federal Budget (US)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Social Media</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Ethics and Official Misconduct</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">National Parks, Monuments and Seashores</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Beijing Bytedance Technology Co Ltd</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Federal Trade Commission</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Interior Department</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Kennedy, John F, Center for the Performing Arts</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">National Park Service</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">NVIDIA Corporation</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Treasury Department</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Huang, Jen-Hsun</category>
-      <media:content height="1801" medium="image" url="https://static01.nyt.com/images/2026/12/07/multimedia/07dc-tiktok-mgjz/07dc-tiktok-mgjz-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Tierney L. Cross for The New York Times</media:credit>
-      <media:description>The Justice Department said TikTok had agreed to give settlement money to a National Park Service bank account used to collect anonymous donations from the public for President Trump’s projects, </media:description>
+      <title>Liang Jiecai’s Fatal Beating on Brooklyn Subway Platform Rekindles Passengers’ Fears</title>
+      <link>https://www.nytimes.com/2026/12/06/nyregion/jacky-liang-jiecai-subway-attack-protest.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/06/nyregion/jacky-liang-jiecai-subway-attack-protest.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/12/06/nyregion/jacky-liang-jiecai-subway-attack-protest.html" rel="standout"></atom:link>
+      <description>Thousands crossed the Brooklyn Bridge on Saturday chanting the name of Liang Jiecai, 42, who was killed at a Brooklyn subway station. Asian Americans said they felt especially vulnerable.</description>
+      <dc:creator>Miles G. Cohen and Chelsia Rose Marcius</dc:creator>
+      <pubDate>Mon, 07 Dec 2026 03:47:58 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Subways</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Transit Systems</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Murders, Attempted Murders and Homicides</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Asian-Americans</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Commuting</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Assaults</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Chinese-Americans</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Police</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Metropolitan Transportation Authority</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Mamdani, Zohran</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Hochul, Kathleen C</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Brooklyn (NYC)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Brooklyn Bridge (NYC)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Jiecai, Liang</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/06/multimedia/06met-subway-attack-htbk/06met-subway-attack-htbk-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Ryan Murphy/Getty Images</media:credit>
+      <media:description>People walked across the Brooklyn Bridge in protest after Liang Jiecai, a 42-year-old chef, died from injuries suffered in a violent assault involving a group of youths on a subway platform.</media:description>
     </item>
     <item>
-      <title>Trump Posts Renderings of a Transformed Kennedy Center to Truth Social</title>
-      <link>https://www.nytimes.com/2026/12/06/arts/design/trump-kennedy-center-renovation-truth-social.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/06/arts/design/trump-kennedy-center-renovation-truth-social.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/06/arts/design/trump-kennedy-center-renovation-truth-social.html" rel="standout"></atom:link>
-      <description>A day after a judge allowed the president to close the Kennedy Center for a two-year renovation, Mr. Trump posted to social media renderings of the venue wreathed in neoclassical columns.</description>
-      <dc:creator>Julia Jacobs</dc:creator>
-      <pubDate>Sun, 06 Dec 2026 20:18:18 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Kennedy, John F, Center for the Performing Arts</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Beatty, Joyce</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/06/multimedia/06cul-kencen-images-gbfz/06cul-kencen-images-gbfz-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Salwan Georges for The New York Times</media:credit>
-      <media:description>The renderings posted by President Trump ran counter to publicly disclosed renovation plans focusing on fixing structural weaknesses and outdated equipment, and preserving the building’s exterior.</media:description>
+      <title>Man Dies After Brooklyn Subway Attack: What We Know</title>
+      <link>https://www.nytimes.com/2026/12/06/nyregion/brooklyn-subway-attack-what-we-know.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/06/nyregion/brooklyn-subway-attack-what-we-know.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/12/06/nyregion/brooklyn-subway-attack-what-we-know.html" rel="standout"></atom:link>
+      <description>Liang Jiecai, a 42-year-old Chinese immigrant, died after an assault by three youths, the youngest of whom is 12.</description>
+      <dc:creator>Jin Yu Young</dc:creator>
+      <pubDate>Sun, 06 Dec 2026 14:55:22 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Murders, Attempted Murders and Homicides</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Assaults</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Subways</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Asian-Americans</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Chinese-Americans</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Demonstrations, Protests and Riots</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Liang Jiecai (Jacky)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Menin, Julie</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Mamdani, Zohran</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Brooklyn (NYC)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">New York City</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/06/multimedia/06xp-subway-wwk-01-fpct/06xp-subway-wwk-01-fpct-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Ryan Murphy/Getty Images</media:credit>
+      <media:description>Demonstrators gather in support of Liang Jiecai, a 42-year-old restaurant worker known as Jacky, who died on Friday after being attacked on a subway, according to the police.</media:description>
     </item>
     <item>
-      <title>Nantucket’s Christmas Stroll Has Turned Into a Day-Drinking Banger</title>
-      <link>https://www.nytimes.com/2026/12/06/us/nantucket-christmas-stroll-weekend.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/06/us/nantucket-christmas-stroll-weekend.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/06/us/nantucket-christmas-stroll-weekend.html" rel="standout"></atom:link>
-      <description>Influencers, wealthy tourists and abundant alcohol are changing the character of the island and one of its most storied traditions, some locals say.</description>
-      <dc:creator>Jenna Russell</dc:creator>
-      <pubDate>Sun, 06 Dec 2026 16:17:30 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Social Media</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Advertising and Marketing</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Parties (Social)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Shopping and Retail</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Christmas</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Walking</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Nantucket (Mass)</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/06/multimedia/06nat-nantucket-stroll-01-qzjf/06nat-nantucket-stroll-01-qzjf-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Matt Cosby for The New York Times</media:credit>
-      <media:description>Visitors decked out in elf costumes as they take part in Nantucket’s Christmas Stroll, which kicked off on Friday. </media:description>
+      <title>Venezuela’s Delcy Rodríguez Aims to Avoid Confrontation With U.S.</title>
+      <link>https://www.nytimes.com/2026/12/06/world/americas/venezuela-delcy-rodriguez-interview.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/06/world/americas/venezuela-delcy-rodriguez-interview.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/12/06/world/americas/venezuela-delcy-rodriguez-interview.html" rel="standout"></atom:link>
+      <description>Delcy Rodríguez, the interim president, made clear in an interview with The Times that she wanted to avoid open confrontation with the Trump administration.</description>
+      <dc:creator>Anatoly Kurmanaev and Tyler Pager</dc:creator>
+      <pubDate>Mon, 07 Dec 2026 01:44:22 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Rodriguez, Delcy (1969- )</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Venezuela</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States International Relations</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Embargoes and Sanctions</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Credit and Debt</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Maduro, Nicolas</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Nationalization of Industry</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Electric Light and Power</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/06/multimedia/06int-venezuela-delcy-fvtj/06int-venezuela-delcy-fvtj-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Adriana Loureiro Fernandez for The New York Times</media:credit>
+      <media:description>Delcy Rodríguez during the interview. She said President Trump had been respectful in his dealings with her. </media:description>
     </item>
     <item>
-      <title>U.S. to Buy Delaney Hall Detention Center in Newark, Records Show</title>
-      <link>https://www.nytimes.com/2026/12/06/nyregion/newark-nj-delaney-hall-detention-center-sale.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/06/nyregion/newark-nj-delaney-hall-detention-center-sale.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/06/nyregion/newark-nj-delaney-hall-detention-center-sale.html" rel="standout"></atom:link>
-      <description>Some politicians fear the purchase of the privately run center from the Geo Group could further hamper scrutiny of the troubled facility.</description>
-      <dc:creator>Luis Ferré-Sadurní</dc:creator>
-      <pubDate>Sun, 06 Dec 2026 21:34:20 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Illegal Immigration</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Immigration Detention</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Deportation</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Hunger Strikes</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Immigration and Emigration</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">American Civil Liberties Union</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Delaney Hall (Newark, NJ)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">GEO Group Inc</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Homeland Security Department</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Immigration and Customs Enforcement (US)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Newark Liberty International Airport (NJ)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Baraka, Ras</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Davenport, Jennifer (1975- )</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">McIver, LaMonica</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Menendez, Robert Jr</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Sherrill, Mikie</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Essex County (NJ)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">New Jersey</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/06/multimedia/06met-delaney-kvlp/06met-delaney-kvlp-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Madison Swart for The New York Times</media:credit>
-      <media:description>Delaney Hall, located on an industrial stretch in Newark, has been a crucial part of the Trump administration’s deportation campaign in the region.</media:description>
+      <title>British Drone Makers Reach for the Sky and Get Tangled in Red Tape</title>
+      <link>https://www.nytimes.com/2026/12/07/world/europe/british-drone-makers-reach-for-the-sky-and-get-tangled-in-red-tape.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/07/world/europe/british-drone-makers-reach-for-the-sky-and-get-tangled-in-red-tape.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/12/07/world/europe/british-drone-makers-reach-for-the-sky-and-get-tangled-in-red-tape.html" rel="standout"></atom:link>
+      <description>Entrepreneurs and companies say they are ready to invest in Britain’s defense industry, but that regulations are getting in the way.</description>
+      <dc:creator>Michael D. Shear</dc:creator>
+      <pubDate>Mon, 07 Dec 2026 05:01:07 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Drones (Pilotless Planes)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Defense and Military Forces</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Regulation and Deregulation of Industry</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Innovation</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Defense Department</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Ministry of Defense (Great Britain)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">England</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Europe</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Great Britain</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Ukraine</category>
+      <media:content height="1801" medium="image" url="https://static01.nyt.com/images/2026/12/04/multimedia/04int-uk-drones-2-ltvj/04int-uk-drones-2-ltvj-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Wojtek Radwanski/Agence France-Presse — Getty Images</media:credit>
+      <media:description>Britain’s defense secretary, Wes Streeting, center, talking with soldiers in Poland last month. He said this week that British defense start-ups faced “endless forms.”</media:description>
     </item>
     <item>
       <title>Ukraine’s General Drapatyi Sees “No Reason” for Talks With Russia</title>
@@ -301,51 +314,71 @@
       <media:description>Lt. Gen. Mykhailo Drapatyi in August. He took over as Ukrainian army chief in July. </media:description>
     </item>
     <item>
-      <title>Trump Waived the Pollution Rules at a Texas Plant. It’s Spewing Carcinogens.</title>
-      <link>https://www.nytimes.com/2026/12/06/climate/port-neches-chemical-trump-waiver-tests.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/06/climate/port-neches-chemical-trump-waiver-tests.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/06/climate/port-neches-chemical-trump-waiver-tests.html" rel="standout"></atom:link>
-      <description>The chemical industry has pushed the administration to exempt scores of polluters from new regulations.</description>
-      <dc:creator>Eric Lipton, Mira Rojanasakul and Meridith Kohut</dc:creator>
-      <pubDate>Sun, 06 Dec 2026 14:39:40 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Factories and Manufacturing</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Regulation and Deregulation of Industry</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Hazardous and Toxic Substances</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Air Pollution</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Chemicals</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Cancer</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Environment</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Pollution</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Environmental Protection Agency</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Indorama Ventures Public Co Ltd</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Johns Hopkins University</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Port Neches (Tex)</category>
-      <media:content height="1000" medium="image" url="https://static01.nyt.com/images/2026/12/03/multimedia/2026-eto-results-index/2026-eto-results-index-mediumSquareAt3X-v8.png" width="1000"></media:content>
-      <media:credit>The New York Times</media:credit>
+      <title>Thomas H. Begay, Who Used Navajo to Help Win World War II, Dies at 101</title>
+      <link>https://www.nytimes.com/2026/12/07/obituaries/thomas-begay-dead.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/07/obituaries/thomas-begay-dead.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/12/07/obituaries/thomas-begay-dead.html" rel="standout"></atom:link>
+      <description>Mr. Begay was one of the last of the Navajo code talkers, who used their native language as an unbreakable code during World War II.</description>
+      <dc:creator>Daniel E. Slotnik</dc:creator>
+      <pubDate>Mon, 07 Dec 2026 07:45:12 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Defense and Military Forces</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Native Americans</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">World War II (1939-45)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Deaths (Obituaries)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Veterans</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Cryptography, Codes and Ciphers</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Bureau of Indian Affairs</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">United States Marine Corps</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Nez, Chester (1921-2014)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Chinle (Ariz)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Gallup (NM)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">South Korea</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Pearl Harbor (Hawaii)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Iwo Jima (Japan)</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/07/multimedia/07begay-khqj/07begay-khqj-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Ross D. Franklin/Associated Press</media:credit>
+      <media:description>Thomas H. Begay in Phoenix in 2022.</media:description>
     </item>
     <item>
-      <title>The Last Thing the Supreme Court Needs Is a Cold War</title>
-      <link>https://www.nytimes.com/2026/12/06/opinion/supreme-court-packing-blumenthal-gorsuch.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/06/opinion/supreme-court-packing-blumenthal-gorsuch.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/06/opinion/supreme-court-packing-blumenthal-gorsuch.html" rel="standout"></atom:link>
-      <description>It would cause more problems than it solves.</description>
-      <dc:creator>David French</dc:creator>
-      <pubDate>Sun, 06 Dec 2026 17:14:02 +0000</pubDate>
+      <title>Want a Pet but Don’t Have the Space or Money? China Has a Rental App for That.</title>
+      <link>https://www.nytimes.com/2026/12/07/world/asia/china-pet-rental-app.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/07/world/asia/china-pet-rental-app.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/12/07/world/asia/china-pet-rental-app.html" rel="standout"></atom:link>
+      <description>Locked out of pet ownership by low incomes and small homes, young people are paying for the chance to walk a stranger’s dog, cat-sit or even tend to a pony.</description>
+      <dc:creator>Berry Wang and Tiffany May</dc:creator>
+      <pubDate>Mon, 07 Dec 2026 05:04:36 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Pets</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Cats</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Youth</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Dogs</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Animals</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">China</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Mobile Applications</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Loneliness</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Animal Abuse, Rights and Welfare</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Economic Conditions and Trends</category>
+    </item>
+    <item>
+      <title>Democrats Took Full Control of 22 States. Rejoice — and Govern Well.</title>
+      <link>https://www.nytimes.com/2026/12/07/opinion/democrats-control-state-legislatures.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/07/opinion/democrats-control-state-legislatures.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/12/07/opinion/democrats-control-state-legislatures.html" rel="standout"></atom:link>
+      <description>For real progress over the next two years, look to state legislatures.</description>
+      <dc:creator>Michelle Cottle</dc:creator>
+      <pubDate>Mon, 07 Dec 2026 06:00:06 +0000</pubDate>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Federal Courts (US)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Decisions and Verdicts</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Courts and the Judiciary</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">State Legislatures</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Law and Legislation</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">States (US)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Politics and Government</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Elections, State Legislature</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Medicaid</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Midterm Elections (2026)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Data Centers</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Redistricting and Reapportionment</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Democratic Party</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Supreme Court (US)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Blumenthal, Richard</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Gorsuch, Neil M</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Roosevelt, Franklin Delano</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">United States</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/06/multimedia/06French-mbgv/06French-mbgv-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Greg Kahn for The New York Times</media:credit>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/07/multimedia/07cottle1-fhgp/07cottle1-fhgp-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Naila Ruechel for The New York Times</media:credit>
     </item>
     <item>
       <title>‘The Revolution Against Death’ by Joshua Oppenheimer</title>
@@ -358,6 +391,32 @@
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Documentary Films and Programs</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Parkinson&#39;s Disease</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Conventions, Fairs and Trade Shows</category>
+    </item>
+    <item>
+      <title>India’s Quota for Women in Parliament to Test History of Inequality</title>
+      <link>https://www.nytimes.com/2026/12/07/world/asia/india-parliament-seats-women-equality.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/07/world/asia/india-parliament-seats-women-equality.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/12/07/world/asia/india-parliament-seats-women-equality.html" rel="standout"></atom:link>
+      <description>A new law promises women a third of seats in Parliament, but longstanding gender discrimination and sexual violence are bigger challenges.</description>
+      <dc:creator>Jeremy W. Peters</dc:creator>
+      <pubDate>Mon, 07 Dec 2026 05:44:18 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Legislatures and Parliaments</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Women and Girls</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Discrimination</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Law and Legislation</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Gender</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Sex Crimes</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Women&#39;s Rights</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Elections</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Constitutions</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Redistricting and Reapportionment</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Bharatiya Janata Party</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Modi, Narendra</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Gandhi, Indira</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">India</category>
+      <media:content height="1801" medium="image" url="https://static01.nyt.com/images/2026/12/07/multimedia/07int-india-women-01-bctv/07int-india-women-01-bctv-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Rahul Singh/ANI, via Reuters</media:credit>
+      <media:description>Prime Minister Narendra Modi of India posed with female lawmakers after Parliament passed a bill that included reserving a third of seats for women.</media:description>
     </item>
   </channel>
 </rss>

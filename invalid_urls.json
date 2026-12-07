@@ -24,5 +24,7 @@
   "https://www.aljazeera.com/xml/rss/all.xml": "403 Client Error: Forbidden for url: https://www.aljazeera.com/xml/rss/all.xml",
   "https://feeds.washingtonpost.com/rss/world": "404 Client Error: Not Found for url: https://feeds.washingtonpost.com/rss/world",
   "https://ir.thomsonreuters.com/rss/news-releases.xml": "403 Client Error: Forbidden for url: https://ir.thomsonreuters.com/rss/news-releases.xml",
-  "https://www.theguardian.com/world/rss": "403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss"
+  "https://www.theguardian.com/world/rss": "403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
+  "http://news.bbc.co.uk/rss/feeds.opml": "HTTPConnectionPool(host='news.bbc.co.uk', port=80): Read timed out. (read timeout=30)",
+  "https://www.coindesk.com/arc/outboundfeeds/rss/": "429 Client Error: Too Many Requests for url: https://www.coindesk.com/arc/outboundfeeds/rss/"
 }

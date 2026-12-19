@@ -3,17 +3,63 @@
   <channel>
     <title>NYT &gt; Top Stories</title>
     <link>https://www.nytimes.com</link>
-    <atom:link href="https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml?_cb=1797698372081" rel="self" type="application/rss+xml"></atom:link>
+    <atom:link href="https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml" rel="self" type="application/rss+xml"></atom:link>
     <description></description>
     <language>en-us</language>
     <copyright>Copyright 2026 The New York Times Company</copyright>
-    <lastBuildDate>Sat, 19 Dec 2026 16:39:32 +0000</lastBuildDate>
-    <pubDate>Sat, 19 Dec 2026 15:42:11 +0000</pubDate>
+    <lastBuildDate>Sat, 19 Dec 2026 20:02:17 +0000</lastBuildDate>
+    <pubDate>Sat, 19 Dec 2026 19:29:36 +0000</pubDate>
     <image>
       <title>NYT &gt; Top Stories</title>
       <url>https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png</url>
       <link>https://www.nytimes.com</link>
     </image>
+    <item>
+      <title>U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions</title>
+      <link>https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html" rel="standout"></atom:link>
+      <description>The mysterious disaster at one of Europe’s largest TNT producers killed at least 14 people and injured more than 1,700.</description>
+      <dc:creator>Michael Schwirtz, Julian E. Barnes and Adam Entous</dc:creator>
+      <pubDate>Sat, 19 Dec 2026 19:27:45 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Russian Invasion of Ukraine (2022)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States International Relations</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Defense and Military Forces</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Espionage and Intelligence Services</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">GRU (Russia)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Russia</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Serbia</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Europe</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/19/multimedia/19int-serbia-explosions-topart-hmwv/19int-serbia-explosions-topart-hmwv-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Djordje Kostic/Associated Press</media:credit>
+      <media:description>Russian involvement in the explosions at the Prva Iskra factory would raise difficult questions for Serbia. An attack of this kind could be considered an act of war.</media:description>
+    </item>
+    <item>
+      <title>Poland Says Russia Paid Teenagers to Deface Monuments With Incendiary Graffiti</title>
+      <link>https://www.nytimes.com/2026/12/19/world/europe/poland-russia-ukraine-sabotage.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/19/world/europe/poland-russia-ukraine-sabotage.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/12/19/world/europe/poland-russia-ukraine-sabotage.html" rel="standout"></atom:link>
+      <description>The sudden appearance of provocative graffiti on Polish war monuments is an effort by Russia to drive a wedge between Poland and Ukraine, Polish authorities say.</description>
+      <dc:creator>Andrew Higgins</dc:creator>
+      <pubDate>Sat, 19 Dec 2026 18:17:53 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Russian Invasion of Ukraine (2022)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Espionage and Intelligence Services</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Politics and Government</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">World War II (1939-45)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Defense and Military Forces</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">International Relations</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Propaganda</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Vandalism</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Holocaust and the Nazi Era</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">GRU (Russia)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Ukrainian Partisan Army (UPA)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Putin, Vladimir V</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Nawrocki, Karol</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Skripal, Sergei V</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Zelensky, Volodymyr</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/20/multimedia/20poland-sabotage-promo-qpcv/20poland-sabotage-promo-qpcv-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Sergei Gapon/Agence France-Presse — Getty Images</media:credit>
+    </item>
     <item>
       <title>Supreme Court Memo on Dobbs Leak Inquiry Shows Battle With Justice Dept.</title>
       <link>https://www.nytimes.com/2026/12/19/us/politics/supreme-court-memo-dobbs-leak-doj.html</link>
@@ -57,43 +103,6 @@
       <media:description>Since the election, Attorney General Todd Blanche has traveled to U.S. attorneys’ offices around the country, focused on drug interdiction and fighting violent crime.</media:description>
     </item>
     <item>
-      <title>As Tisch Steps Up Anti-Crime Rhetoric, Mamdani Gives Tacit Backing</title>
-      <link>https://www.nytimes.com/2026/12/19/nyregion/tisch-mamdani-liang-crime.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/19/nyregion/tisch-mamdani-liang-crime.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/19/nyregion/tisch-mamdani-liang-crime.html" rel="standout"></atom:link>
-      <description>Commissioner Jessica Tisch’s embrace of federal involvement in two subway crime cases might seem to run counter to the wishes of Mayor Zohran Mamdani, but he has reasons to support her.</description>
-      <dc:creator>Sally Goldenberg and Maria Cramer</dc:creator>
-      <pubDate>Sat, 19 Dec 2026 15:06:54 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Mamdani, Zohran</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Tisch, Jessica (1981- )</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Federal-State Relations (US)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Subways</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Crime and Criminals</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">New York City</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/19/multimedia/19met-tisch-mamdani-01-gpbc/19met-tisch-mamdani-01-gpbc-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Jefferson Siegel for The New York Times</media:credit>
-      <media:description>Jessica Tisch, the New York City police commissioner, invited two top federal law enforcement officials to Police Headquarters to announce their intervention in two subway crime cases.</media:description>
-    </item>
-    <item>
-      <title>An Immigrant Chef, Liang “Jacky” Jiecai Became a Symbol After a Brutal Death</title>
-      <link>https://www.nytimes.com/2026/12/19/nyregion/jacky-liang-obituary.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/19/nyregion/jacky-liang-obituary.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/19/nyregion/jacky-liang-obituary.html" rel="standout"></atom:link>
-      <description>Liang Jiecai left a village known for its radishes and found restaurant work in Venezuela and Brooklyn. His fatal beating spurred a protest movement.</description>
-      <dc:creator>Andy Newman, Keith Bradsher and Miles G. Cohen</dc:creator>
-      <pubDate>Sat, 19 Dec 2026 14:48:07 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Chinese-Americans</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Murders, Attempted Murders and Homicides</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Demonstrations, Protests and Riots</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Bath Beach (Brooklyn, NY)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Brooklyn (NYC)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">China</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Liang Jiecai (Jacky)</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/19/multimedia/19met-liang-obit-zjfv/19met-liang-obit-zjfv-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Lexi Parra/The New York Times</media:credit>
-      <media:description>Hundreds of people attended Liang Jiecai’s funeral on Friday in Dyker Heights, Brooklyn.</media:description>
-    </item>
-    <item>
       <title>How Randy Villegas Won in California by Defying the Democrats’ Playbook</title>
       <link>https://www.nytimes.com/2026/12/19/us/politics/randy-villegas-central-valley-california.html</link>
       <guid isPermaLink="true">https://www.nytimes.com/2026/12/19/us/politics/randy-villegas-central-valley-california.html</guid>
@@ -132,44 +141,81 @@
       <media:description>“Workers, health care, families, those have to be Republican issues in the future,” Vice President JD Vance has said. </media:description>
     </item>
     <item>
-      <title>At Luigi Mangione’s Federal Sentencing, Two Families ‘Destroyed’ by a Killing</title>
-      <link>https://www.nytimes.com/2026/12/19/nyregion/at-mangiones-federal-sentencing-two-families-destroyed-by-a-killing.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/19/nyregion/at-mangiones-federal-sentencing-two-families-destroyed-by-a-killing.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/19/nyregion/at-mangiones-federal-sentencing-two-families-destroyed-by-a-killing.html" rel="standout"></atom:link>
-      <description>Several family members of Brian Thompson, the slain health care executive, all spoke publicly for the first time of their loss in the courtroom hearing.</description>
-      <dc:creator>Hurubie Meko, Anusha Bayya and Kate Christobek</dc:creator>
-      <pubDate>Sat, 19 Dec 2026 08:00:07 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Decisions and Verdicts</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Mangione, Luigi</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Agnifilo, Karen Friedman</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Thompson, Brian (1974-2024)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">UnitedHealth Group Inc</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Stalking (Crime)</category>
-      <media:content height="1799" medium="image" url="https://static01.nyt.com/images/2026/12/19/multimedia/19met-mangione-ztqm/19met-mangione-ztqm-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Anna Connors for The New York Times</media:credit>
-      <media:description>Pat Thompson, the mother of Brian Thompson, was the last of his family and friends to speak to the court. “My life will never be the same,” she said.</media:description>
+      <title>Stephen and Katie Miller Host the Trump Elite Behind the Gates</title>
+      <link>https://www.nytimes.com/2026/12/19/us/politics/stephen-katie-miller-trump.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/19/us/politics/stephen-katie-miller-trump.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/12/19/us/politics/stephen-katie-miller-trump.html" rel="standout"></atom:link>
+      <description>“Probably 60 percent of D.C. affirmatively hates us,’’ said Attorney General Todd Blanche, explaining why the Millers’ military base home has become a Trump green zone and social hub.</description>
+      <dc:creator>Elisabeth Bumiller</dc:creator>
+      <pubDate>Sat, 19 Dec 2026 17:01:05 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Illegal Immigration</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Deportation</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Military Bases and Installations</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Parties (Social)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Defense Department</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Homeland Security Department</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Immigration and Customs Enforcement (US)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Metropolitan Club</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">United States Agency for International Development</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Bannon, Stephen K</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Bessent, Scott</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Blanche, Todd (Attorney)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Bondi, Pamela J</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Carter, Jimmy</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Cheung, Steven (1982- )</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Hegseth, Pete</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Kirk, Charlie (1993- )</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Leavitt, Karoline</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Mailman, May (1988- )</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Miller, Katie Rose</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Miller, Stephen (1985- )</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Reagan, Ronald Wilson</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Musk, Elon</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
+      <media:content height="1726" medium="image" url="https://static01.nyt.com/images/2026/12/19/multimedia/19dc-millers-02-cjft/19dc-millers-02-cjft-mediumSquareAt3X.jpg" width="1727"></media:content>
+      <media:credit>Haiyun Jiang for The New York Times</media:credit>
+      <media:description>Stephen Miller, the chief of staff, and his wife, Katie Miller, host Sunday dinners for two dozen or so guests.</media:description>
     </item>
     <item>
-      <title>Two Years After Brian Thompson’s Killing, UnitedHealthcare Remains a Target of Consumer Outrage</title>
-      <link>https://www.nytimes.com/2026/12/18/nyregion/unitedhealthcare-cost-mangione-thompson.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/18/nyregion/unitedhealthcare-cost-mangione-thompson.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/18/nyregion/unitedhealthcare-cost-mangione-thompson.html" rel="standout"></atom:link>
-      <description>Rising health care costs and delays in coverage for medical care have kept a spotlight on the insurance conglomerate.</description>
-      <dc:creator>Reed Abelson and Christopher Rowland</dc:creator>
-      <pubDate>Sat, 19 Dec 2026 14:45:52 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Health Insurance and Managed Care</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Prices (Fares, Fees and Rates)</category>
+      <title>‘Dunesday’ Brings Marvel and Dune Fans to Sold-Out Screenings</title>
+      <link>https://www.nytimes.com/2026/12/19/style/avengers-doomsday-dune-part-three-double-feature.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/19/style/avengers-doomsday-dune-part-three-double-feature.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/12/19/style/avengers-doomsday-dune-part-three-double-feature.html" rel="standout"></atom:link>
+      <description>Screenings were selling out for the simultaneous release of two blockbusters, “Avengers: Doomsday” and “Dune: Part Three.”</description>
+      <dc:creator>Sarah Bahr, Sophia June and Lanna Apisukh</dc:creator>
+      <pubDate>Sat, 19 Dec 2026 10:02:02 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Movies</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Fans (Persons)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Box Office Sales</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Lincoln Square (Manhattan, NY)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Manhattan (NYC)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Upper West Side (Manhattan, NY)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">Dune: Part Three (Movie)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">Avengers: Doomsday (Movie)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Times Square and 42nd Street (Manhattan, NY)</category>
+      <media:content height="1799" medium="image" url="https://static01.nyt.com/images/2026/12/19/multimedia/19ST-DUNESDAY-01-tcmj/19ST-DUNESDAY-01-tcmj-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:description>Emma Fraley, dressed as Lady Jessica from Frank Herbert’s “Dune” novels, traveled from Boston to the AMC Lincoln Square. </media:description>
+    </item>
+    <item>
+      <title>‘Avengers: Doomsday’ Heads for a Box Office Record Despite Poor Reviews</title>
+      <link>https://www.nytimes.com/2026/12/19/business/media/avengers-doomsday-dune-part-three-box-office.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/19/business/media/avengers-doomsday-dune-part-three-box-office.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/12/19/business/media/avengers-doomsday-dune-part-three-box-office.html" rel="standout"></atom:link>
+      <description>The Marvel movie was on pace to collect $380 million in North America. “Dune: Part Three” was headed for a blockbuster $80 million debut of its own.</description>
+      <dc:creator>Brooks Barnes</dc:creator>
+      <pubDate>Sat, 19 Dec 2026 19:29:36 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Box Office Sales</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Movies</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Polls and Public Opinion</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Regulation and Deregulation of Industry</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Assassinations and Attempted Assassinations</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">UnitedHealth Group Inc</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">CVS Health</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Thompson, Brian (1974-2024)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/18/multimedia/18met-mangione-uhc-wqft/18met-mangione-uhc-wqft-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Tim Evans/Reuters</media:credit>
-      <media:description>Federal and state lawmakers are trying to rein in the health care conglomerates, including UnitedHealth.</media:description>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Records and Achievements</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Marvel Entertainment</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Legendary Entertainment</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Warner Brothers</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Walt Disney Company</category>
+      <media:content height="1798" medium="image" url="https://static01.nyt.com/images/2026/12/20/multimedia/20biz-avengers-dune-tphv/20biz-avengers-dune-tphv-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Chris Pizzello/Invision, via Associated Press</media:credit>
+      <media:description>“Avengers: Doomsday” opened on the same weekend as another big-budget tale of intergalactic strife, “Dune: Part Three.” Fans nicknamed the showdown “Dunesday.”</media:description>
     </item>
     <item>
       <title>Andrew Garfield Feels It All. Including in This Interview.</title>
@@ -218,21 +264,61 @@
       <media:credit>Damon Winter/The New York Times</media:credit>
     </item>
     <item>
-      <title>My Year of Doomscrolling</title>
-      <link>https://www.nytimes.com/2026/12/19/opinion/doomscroll-phone-2026-events.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/19/opinion/doomscroll-phone-2026-events.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/19/opinion/doomscroll-phone-2026-events.html" rel="standout"></atom:link>
-      <description>I, like most addicts, believe my phone, and the deluge of information it delivers, is making me more miserable.</description>
-      <dc:creator>Molly Jong-Fast and Matthew Johnson</dc:creator>
-      <pubDate>Sat, 19 Dec 2026 12:00:10 +0000</pubDate>
+      <title>Trump’s Way of Doing Things Is Over</title>
+      <link>https://www.nytimes.com/2026/12/19/opinion/trump-lame-duck-congress-epstein.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/19/opinion/trump-lame-duck-congress-epstein.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/12/19/opinion/trump-lame-duck-congress-epstein.html" rel="standout"></atom:link>
+      <description>American politics is at a turning point. Robert Siegel, E.J. Dionne Jr. and Christine Rosen takes stock of the year and looks ahead to what’s next.</description>
+      <dc:creator>Robert Siegel, E.J. Dionne Jr., Christine Rosen and Vishakha Darbha</dc:creator>
+      <pubDate>Sat, 19 Dec 2026 17:11:27 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">audio-neutral-informative</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Social Media</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">International Relations</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States International Relations</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">US and Israeli Attack on Iran (2026)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Defense and Military Forces</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Politics and Government</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Midterm Elections (2026)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Israel-Gaza War (2023- )</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Artificial Intelligence</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Polls and Public Opinion</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Regulation and Deregulation of Industry</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Law and Legislation</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Iran-Israel War (2025- )</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Federal-State Relations (US)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Appointments and Executive Changes</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Data Centers</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Two Thousand Twenty Six</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">iPhone</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Screen Time (Device)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">American Enterprise Institute for Public Policy Research</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Democratic Party</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Democratic Socialists of America</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Gallup Poll</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">House of Representatives</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Republican Party</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Senate</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Supreme Court (US)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Eisenkot, Gadi</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Epstein, Jeffrey E (1953- )</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Lutnick, Howard W</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Netanyahu, Benjamin</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Ocasio-Cortez, Alexandria</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Putin, Vladimir V</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Rubio, Marco</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Schumer, Charles E</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Xi Jinping</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Zelensky, Volodymyr</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">China</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Europe</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Florida</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Gaza Strip</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Israel</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Lebanon</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Middle East</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">United States</category>
-      <media:content height="1704" medium="image" url="https://static01.nyt.com/images/2026/12/19/opinion/19jongfast-stillshare/19jongfast-stillshare-mediumSquareAt3X.jpg" width="1705"></media:content>
-      <media:credit>Photo Illustration by Matthew Johnson for The New York Times</media:credit>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">West Bank</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/19/opinion/19opinions-roundtable-image/19opinions-roundtable-image-mediumSquareAt3X-v2.png" width="1800"></media:content>
+      <media:credit>The New York Times</media:credit>
     </item>
     <item>
       <title>Short Story</title>
@@ -251,21 +337,22 @@
       <media:credit>María Jesús Contreras</media:credit>
     </item>
     <item>
-      <title>F.A.A. Officials Privately Push for A.I. to Take Over Some Air Traffic Duties</title>
-      <link>https://www.nytimes.com/2026/12/18/business/air-traffic-controllers-artificial-intelligence.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/18/business/air-traffic-controllers-artificial-intelligence.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/18/business/air-traffic-controllers-artificial-intelligence.html" rel="standout"></atom:link>
-      <description>In a recent meeting with air traffic leaders, a senior F.A.A. official described an initiative to use human controllers only by “exception” in the oversight of high-altitude aircraft.</description>
-      <dc:creator>Kate Kelly, Karoun Demirjian and Nicholas Nehamas</dc:creator>
-      <pubDate>Sat, 19 Dec 2026 03:21:01 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Airlines and Airplanes</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Air Traffic Control</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Artificial Intelligence</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Bedford, Bryan</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Federal Aviation Administration</category>
-      <media:content height="1799" medium="image" url="https://static01.nyt.com/images/2026/12/18/multimedia/18dc-faa-ai-lgpq/18dc-faa-ai-lgpq-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Kent Nishimura for The New York Times</media:credit>
-      <media:description>The air traffic control tower at Ronald Reagan National Airport earlier this year.</media:description>
+      <title>At Luigi Mangione’s Federal Sentencing, Two Families ‘Destroyed’ by a Killing</title>
+      <link>https://www.nytimes.com/2026/12/19/nyregion/at-mangiones-federal-sentencing-two-families-destroyed-by-a-killing.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/19/nyregion/at-mangiones-federal-sentencing-two-families-destroyed-by-a-killing.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/12/19/nyregion/at-mangiones-federal-sentencing-two-families-destroyed-by-a-killing.html" rel="standout"></atom:link>
+      <description>Several family members of Brian Thompson, the slain health care executive, all spoke publicly for the first time of their loss in the courtroom hearing.</description>
+      <dc:creator>Hurubie Meko, Anusha Bayya and Kate Christobek</dc:creator>
+      <pubDate>Sat, 19 Dec 2026 16:46:29 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Decisions and Verdicts</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Mangione, Luigi</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Agnifilo, Karen Friedman</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Thompson, Brian (1974-2024)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">UnitedHealth Group Inc</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Stalking (Crime)</category>
+      <media:content height="1799" medium="image" url="https://static01.nyt.com/images/2026/12/19/multimedia/19met-mangione-ztqm/19met-mangione-ztqm-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Anna Connors for The New York Times</media:credit>
+      <media:description>Pat Thompson, the mother of Brian Thompson, was the last of his family and friends to speak to the court. “My life will never be the same,” she said.</media:description>
     </item>
   </channel>
 </rss>

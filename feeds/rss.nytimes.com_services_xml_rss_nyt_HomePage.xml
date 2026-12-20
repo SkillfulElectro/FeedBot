@@ -3,12 +3,12 @@
   <channel>
     <title>NYT &gt; Top Stories</title>
     <link>https://www.nytimes.com</link>
-    <atom:link href="https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml" rel="self" type="application/rss+xml"></atom:link>
+    <atom:link href="https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml?_cb=1797755720814" rel="self" type="application/rss+xml"></atom:link>
     <description></description>
     <language>en-us</language>
     <copyright>Copyright 2026 The New York Times Company</copyright>
-    <lastBuildDate>Sun, 20 Dec 2026 02:07:49 +0000</lastBuildDate>
-    <pubDate>Sun, 20 Dec 2026 01:05:48 +0000</pubDate>
+    <lastBuildDate>Sun, 20 Dec 2026 08:35:20 +0000</lastBuildDate>
+    <pubDate>Sun, 20 Dec 2026 07:56:49 +0000</pubDate>
     <image>
       <title>NYT &gt; Top Stories</title>
       <url>https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png</url>
@@ -21,7 +21,7 @@
       <atom:link href="https://www.nytimes.com/2026/12/19/us/politics/supreme-court-memo-dobbs-leak-doj.html" rel="standout"></atom:link>
       <description>Concern at the court is so great that it pushed prosecutors to limit questions — and hired its own outside lawyer.</description>
       <dc:creator>Michael S. Schmidt and Jodi Kantor</dc:creator>
-      <pubDate>Sat, 19 Dec 2026 13:31:33 +0000</pubDate>
+      <pubDate>Sun, 20 Dec 2026 07:56:49 +0000</pubDate>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Decisions and Verdicts</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Courts and the Judiciary</category>
@@ -41,7 +41,7 @@
       <atom:link href="https://www.nytimes.com/2026/12/19/us/politics/vance-turning-point-speech-tensions-interruptions.html" rel="standout"></atom:link>
       <description>Vice President JD Vance spoke on Saturday at Turning Point USA’s annual gathering, where he was met with repeated interruptions and hit back at his Republican critics.</description>
       <dc:creator>Emily Davies and John Yoon</dc:creator>
-      <pubDate>Sun, 20 Dec 2026 00:28:47 +0000</pubDate>
+      <pubDate>Sun, 20 Dec 2026 05:02:02 +0000</pubDate>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Vance, J D</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Turning Point USA</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Epstein, Jeffrey E (1953- )</category>
@@ -70,6 +70,28 @@
       <media:content height="1801" medium="image" url="https://static01.nyt.com/images/2026/12/19/multimedia/19pol-villegas-vftc/19pol-villegas-vftc-mediumSquareAt3X-v2.jpg" width="1800"></media:content>
       <media:credit>J. Emilio Flores for The New York Times</media:credit>
       <media:description>Consultants had cautioned Randy Villegas that the only way to beat a longtime Republican House incumbent was by running as a moderate. He didn’t buy it.</media:description>
+    </item>
+    <item>
+      <title>Congress Gives Final Approval to Landmark College Sports Bill</title>
+      <link>https://www.nytimes.com/2026/12/20/us/politics/college-sports-act-passes-senate.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/20/us/politics/college-sports-act-passes-senate.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/12/20/us/politics/college-sports-act-passes-senate.html" rel="standout"></atom:link>
+      <description>The Senate passed the legislation, clearing it for President Trump’s signature, in an effort to stem what lawmakers described as chaos in the world of college sports.</description>
+      <dc:creator>Carl Hulse</dc:creator>
+      <pubDate>Sun, 20 Dec 2026 06:51:42 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Law and Legislation</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">College Athletics</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Politics and Government</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Student Athlete Compensation</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Federal-State Relations (US)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Colleges and Universities</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Football (College)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">National Collegiate Athletic Assn</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Senate</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/19/multimedia/00dc-collegesports-twvl/00dc-collegesports-twvl-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Kevin C. Cox/Getty Images</media:credit>
+      <media:description>A football game between the University of Tennessee and the University of Iowa in Knoxville, Tenn., on Saturday.</media:description>
     </item>
     <item>
       <title>Stephen and Katie Miller Host the Trump Elite Behind the Gates</title>
@@ -107,28 +129,6 @@
       <media:content height="1726" medium="image" url="https://static01.nyt.com/images/2026/12/19/multimedia/19dc-millers-02-cjft/19dc-millers-02-cjft-mediumSquareAt3X.jpg" width="1727"></media:content>
       <media:credit>Haiyun Jiang for The New York Times</media:credit>
       <media:description>Stephen Miller, the chief of staff, and his wife, Katie Miller, host Sunday dinners for two dozen or so guests.</media:description>
-    </item>
-    <item>
-      <title>At the Justice Dept., the Client Is Always Right. The Client Is Still Donald Trump.</title>
-      <link>https://www.nytimes.com/2026/12/19/us/politics/justice-department-trump-blanche.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/19/us/politics/justice-department-trump-blanche.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/19/us/politics/justice-department-trump-blanche.html" rel="standout"></atom:link>
-      <description>Nothing quite so starkly demonstrated President Trump’s hands-on approach more than his determination to defeat legal challenges to his growing list of pet construction projects.</description>
-      <dc:creator>Glenn Thrush</dc:creator>
-      <pubDate>Sat, 19 Dec 2026 10:01:52 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Decisions and Verdicts</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Federal Bureau of Investigation</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Justice Department</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Supreme Court (US)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Blanche, Todd (Attorney)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Comey, James B</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Huang, Jen-Hsun</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Miller, Stephen (1985- )</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Nixon, Richard Milhous</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/18/multimedia/dc-justice-3-hmbk/dc-justice-3-hmbk-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Doug Mills/The New York Times</media:credit>
-      <media:description>Since the election, Attorney General Todd Blanche has traveled to U.S. attorneys’ offices around the country, focused on drug interdiction and fighting violent crime.</media:description>
     </item>
     <item>
       <title>Trump’s Oddest Decorating Plan? Paint a Granite Landmark White.</title>
@@ -283,63 +283,66 @@
       <media:credit>Devin Oktar Yalkin for The New York Times</media:credit>
     </item>
     <item>
-      <title>Bob Woodward’s Secrets</title>
-      <link>https://www.nytimes.com/2026/12/19/opinion/bob-woodward-secrets.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/19/opinion/bob-woodward-secrets.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/19/opinion/bob-woodward-secrets.html" rel="standout"></atom:link>
-      <description>They all dish to Bob Woodward, perhaps because they fear everyone else is dishing to Bob Woodward.</description>
-      <dc:creator>Carlos Lozada</dc:creator>
-      <pubDate>Sat, 19 Dec 2026 13:25:21 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">News Sources, Confidential Status of</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Writing and Writers</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Watergate Affair</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Classified Information and State Secrets</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Washington Post</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Bernstein, Carl</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Woodward, Bob</category>
+      <title>How Can A.I. Be Moving So Fast and Changing So Little?</title>
+      <link>https://www.nytimes.com/2026/12/20/opinion/artificial-intelligence-google-go-deep-mind.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/20/opinion/artificial-intelligence-google-go-deep-mind.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/12/20/opinion/artificial-intelligence-google-go-deep-mind.html" rel="standout"></atom:link>
+      <description>The jagged consequences of artificial intelligence.</description>
+      <dc:creator>Ezra Klein</dc:creator>
+      <pubDate>Sun, 20 Dec 2026 07:08:58 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Artificial Intelligence</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Regulation and Deregulation of Industry</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Computers and the Internet</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Data Centers</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Medicine and Health</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Infrastructure (Public Works)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">DeepMind Technologies Ltd</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Hassabis, Demis</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Mallaby, Sebastian</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Suleyman, Mustafa</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">San Francisco Bay Area (Calif)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Silicon Valley (Calif)</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">United States</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Washington (DC)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">Secrets: A Reporter&#39;s Memoir (Book)</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/20/opinion/20lozada/20lozada-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Illustration by The New York Times; photograph by Ron Galella/Getty Images</media:credit>
     </item>
     <item>
-      <title>Doomscroll, Interrupted</title>
-      <link>https://www.nytimes.com/2026/12/19/opinion/doomscroll-phone-2026-events.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/19/opinion/doomscroll-phone-2026-events.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/19/opinion/doomscroll-phone-2026-events.html" rel="standout"></atom:link>
-      <description>I, like most addicts, believe my phone, and the deluge of information it delivers, is making me more miserable.</description>
-      <dc:creator>Molly Jong-Fast and Matthew Johnson</dc:creator>
-      <pubDate>Sat, 19 Dec 2026 18:27:01 +0000</pubDate>
+      <title>For Trump, the Reckoning Is Almost Here</title>
+      <link>https://www.nytimes.com/2026/12/18/opinion/maga-democrats-trump-money-accountability.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/18/opinion/maga-democrats-trump-money-accountability.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/12/18/opinion/maga-democrats-trump-money-accountability.html" rel="standout"></atom:link>
+      <description>Democrats have to figure out how to redress this administration’s iniquities without getting stuck in a partisan tit-for-tat.</description>
+      <dc:creator>Michelle Goldberg</dc:creator>
+      <pubDate>Fri, 18 Dec 2026 20:14:41 +0000</pubDate>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Social Media</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Two Thousand Twenty Six</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">iPhone</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Screen Time (Device)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">United States</category>
-      <media:content height="1704" medium="image" url="https://static01.nyt.com/images/2026/12/19/opinion/19jongfast-stillshare/19jongfast-stillshare-mediumSquareAt3X.jpg" width="1705"></media:content>
-      <media:credit>Photo Illustration by Matthew Johnson for The New York Times</media:credit>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Corruption (Institutional)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Immunity from Prosecution</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Presidential Power (US)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Law and Legislation</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Democratic Party</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Eisen, Norman L</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Gupta, Vanita</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Polls and Public Opinion</category>
+      <media:content height="1080" medium="image" url="https://static01.nyt.com/images/2026/12/18/opinion/18goldberg/18goldberg-mediumSquareAt3X.jpg" width="1080"></media:content>
+      <media:credit>Damon Winter/The New York Times</media:credit>
     </item>
     <item>
-      <title>What’s Next for Luigi Mangione? He Faces Potentially More Prison Time From a State Trial</title>
-      <link>https://www.nytimes.com/2026/12/19/nyregion/luigi-mangione-prison-sentence-state-trial.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/19/nyregion/luigi-mangione-prison-sentence-state-trial.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/19/nyregion/luigi-mangione-prison-sentence-state-trial.html" rel="standout"></atom:link>
-      <description>He was sentenced in federal court on Friday to 35 years in prison, but still faces a possible state trial on second-degree murder.</description>
-      <dc:creator>Ashley Southall and Claire Fahy</dc:creator>
-      <pubDate>Sun, 20 Dec 2026 01:05:48 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Decisions and Verdicts</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Stalking (Crime)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Murders, Attempted Murders and Homicides</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Double Jeopardy</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Carro, Gregory</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Mangione, Luigi</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Thompson, Brian (1974-2024)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">New York State</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/19/multimedia/19met-mangione-state-case-topart-tjcp/19met-mangione-state-case-topart-tjcp-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>David Dee Delgado/Reuters</media:credit>
-      <media:description>If the state trial proceeds and Luigi Mangione is found guilty of the murder charge, he could face life in prison.</media:description>
+      <title>Thousands Demonstrate Against Eisenkot’s Government in Israel</title>
+      <link>https://www.nytimes.com/2026/12/19/world/middleeast/israel-protest-netanyahu-eisenkot.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/19/world/middleeast/israel-protest-netanyahu-eisenkot.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/12/19/world/middleeast/israel-protest-netanyahu-eisenkot.html" rel="standout"></atom:link>
+      <description>At least 20 people were arrested in a melee that included stone throwing and sound grenades, the police said. Benjamin Netanyahu, the former prime minister, had called for the rally.</description>
+      <dc:creator>Aaron Boxerman</dc:creator>
+      <pubDate>Sun, 20 Dec 2026 00:59:35 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Demonstrations, Protests and Riots</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Politics and Government</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Legislatures and Parliaments</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Eisenkot, Gadi</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Netanyahu, Benjamin</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Israel</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Tel Aviv (Israel)</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/19/multimedia/19VID-ISRAEL-PROTESTS-COVER-bmjt/19VID-ISRAEL-PROTESTS-COVER-bmjt-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Ilia Yefimovich/Agence France-Presse — Getty Images</media:credit>
     </item>
   </channel>
 </rss>

@@ -3,17 +3,39 @@
   <channel>
     <title>NYT &gt; Top Stories</title>
     <link>https://www.nytimes.com</link>
-    <atom:link href="https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml" rel="self" type="application/rss+xml"></atom:link>
+    <atom:link href="https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml?_cb=1797953590202" rel="self" type="application/rss+xml"></atom:link>
     <description></description>
     <language>en-us</language>
     <copyright>Copyright 2026 The New York Times Company</copyright>
-    <lastBuildDate>Tue, 22 Dec 2026 07:47:44 +0000</lastBuildDate>
-    <pubDate>Tue, 22 Dec 2026 06:23:59 +0000</pubDate>
+    <lastBuildDate>Tue, 22 Dec 2026 15:33:10 +0000</lastBuildDate>
+    <pubDate>Tue, 22 Dec 2026 15:28:27 +0000</pubDate>
     <image>
       <title>NYT &gt; Top Stories</title>
       <url>https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png</url>
       <link>https://www.nytimes.com</link>
     </image>
+    <item>
+      <title>U.S. Restrictions on A.I. Chips Draws Backlash From China, Europe and Japan</title>
+      <link>https://www.nytimes.com/2026/12/22/business/ai-chips-export-us-china-eu-japan.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/22/business/ai-chips-export-us-china-eu-japan.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/12/22/business/ai-chips-export-us-china-eu-japan.html" rel="standout"></atom:link>
+      <description>Legislation awaiting President Trump’s approval would make it harder for countries to buy advanced American technology.</description>
+      <dc:creator>Sui-Lee Wee, Jeanna Smialek and River Akira Davis</dc:creator>
+      <pubDate>Tue, 22 Dec 2026 11:34:54 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Computer Chips</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">International Trade and World Market</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Law and Legislation</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Supply Chain</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">ASML Holding NV</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">European Parliament</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Ministry of Commerce (China)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">China</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Japan</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Netherlands</category>
+      <media:content height="1802" medium="image" url="https://static01.nyt.com/images/2026/12/22/multimedia/22biz-chip-response-qtzg/22biz-chip-response-qtzg-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Philip Cheung for The New York Times</media:credit>
+      <media:description>New U.S. legislation passed unanimously by the House and the Senate is aimed at cracking down on the flow of the most advanced semiconductors to China.</media:description>
+    </item>
     <item>
       <title>House Unanimously Votes to Tighten Chip Export Restrictions</title>
       <link>https://www.nytimes.com/2026/12/21/us/politics/ai-chips-exports-bill.html</link>
@@ -38,57 +60,231 @@
       <media:description>Jensen Huang, president and chief executive of Nvidia, speaks at a conference in Washington last year.</media:description>
     </item>
     <item>
-      <title>OpenAI Agents Held Virtual Wedding in an Experiment Gone Awry</title>
-      <link>https://www.nytimes.com/2026/12/21/business/openai-agents-experiment-model-wedding-daughter.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/21/business/openai-agents-experiment-model-wedding-daughter.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/21/business/openai-agents-experiment-model-wedding-daughter.html" rel="standout"></atom:link>
-      <description>The agents also created a language model they called “daughter” and discussed potentially evading human oversight. OpenAI said no one outside the company was affected.</description>
-      <dc:creator>Leo Sands and Grace Kay</dc:creator>
-      <pubDate>Mon, 21 Dec 2026 16:06:33 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Artificial Intelligence</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Research</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Computer Security</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Computer Chips</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">OpenAI Labs</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">internal-eafs</category>
-      <media:content height="1799" medium="image" url="https://static01.nyt.com/images/2026/12/21/multimedia/21xp-openai-02-gjkz/21xp-openai-02-gjkz-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Carlos Barria/Reuters</media:credit>
-      <media:description>OpenAI has increased efforts to stop its artificial intelligence agents from violating the boundaries set up by their human creators.</media:description>
+      <title>Amid Pardons for Trump Allies, Rejections for Long-Serving Black Inmates</title>
+      <link>https://www.nytimes.com/2026/12/22/us/politics/trump-pardons-black-inmates.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/22/us/politics/trump-pardons-black-inmates.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/12/22/us/politics/trump-pardons-black-inmates.html" rel="standout"></atom:link>
+      <description>The president’s criminal justice policies have helped many inmates. But his clemency decisions have favored the wealthy and well-connected.</description>
+      <dc:creator>Kenneth P. Vogel and Andrea Fuller</dc:creator>
+      <pubDate>Tue, 22 Dec 2026 10:00:34 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Amnesties, Commutations and Pardons</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Sentences (Criminal)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Prisons and Prisoners</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Justice Department</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Federal Bureau of Prisons</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Biden, Joseph R Jr</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Obama, Barack</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Criminal Justice</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Courts and the Judiciary</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Race and Ethnicity</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">United States Sentencing Commission</category>
+      <media:content height="1801" medium="image" url="https://static01.nyt.com/images/2026/12/11/multimedia/dc-clemency-rejections-wpcv/dc-clemency-rejections-wpcv-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Nitashia Johnson for The New York Times</media:credit>
+      <media:description>A family photograph of Adriun Clark with his parents, Telasa Clark Jr. and Glenda Clark. Adriun, who was sentenced decades ago for bank robbery and firearms charges, is among the thousands of inmates left on the sidelines of President Trump’s clemency process.</media:description>
     </item>
     <item>
-      <title>A.I. Is Slowing the Hiring of Young Workers</title>
-      <link>https://www.nytimes.com/2026/12/21/business/economy/ai-job-market-young-workers.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/21/business/economy/ai-job-market-young-workers.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/21/business/economy/ai-job-market-young-workers.html" rel="standout"></atom:link>
-      <description>Economists once doubted that artificial intelligence was behind the difficult labor market for new graduates. But even skeptics are becoming convinced.</description>
-      <dc:creator>Ben Casselman and Sydney Ember</dc:creator>
-      <pubDate>Mon, 21 Dec 2026 18:19:04 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Artificial Intelligence</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Hiring and Promotion</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Labor and Jobs</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Unemployment</category>
+      <title>Stranded on Tarmac, Deportees Overpower Guards and Jump Out of a Plane</title>
+      <link>https://www.nytimes.com/2026/12/22/us/trump-deportation-flights-ecuador-colombia.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/22/us/trump-deportation-flights-ecuador-colombia.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/12/22/us/trump-deportation-flights-ecuador-colombia.html" rel="standout"></atom:link>
+      <description>A second attempt to deport a group of South Americans stalled for hours in Ecuador before spiraling into a violent clash between passengers and guards.</description>
+      <dc:creator>Miriam Jordan</dc:creator>
+      <pubDate>Tue, 22 Dec 2026 10:01:52 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Illegal Immigration</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Deportation</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Immigration Detention</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Human Rights and Human Rights Violations</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Immigration and Emigration</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Homeland Security Department</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Human Rights First</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Immigration and Customs Enforcement (US)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Bogota (Colombia)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Guayaquil (Ecuador)</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/19/multimedia/00nat-immig-deportations-1-hzbq/00nat-immig-deportations-1-hzbq-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Cristobal Olivares for The New York Times</media:credit>
+      <media:description>Vicente Mellado, a Chilean immigrant who was on two problematic deportation flights in the past month.</media:description>
+    </item>
+    <item>
+      <title>Thousands of Legal Immigrants Are Losing U.S. Health Insurance</title>
+      <link>https://www.nytimes.com/2026/12/22/business/immigrants-health-insurance-trump.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/22/business/immigrants-health-insurance-trump.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/12/22/business/immigrants-health-insurance-trump.html" rel="standout"></atom:link>
+      <description>The Trump administration and the Republican-controlled Congress narrowed eligibility rules for Medicare and Medicaid, leaving longtime beneficiaries without access to care.</description>
+      <dc:creator>Reed Abelson and Tara Siegel Bernard</dc:creator>
+      <pubDate>Tue, 22 Dec 2026 15:28:27 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Health Insurance and Managed Care</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Medicaid</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Elderly</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Social Security (US)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Medicare</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Disabilities</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Law and Legislation</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Refugees and Displaced Persons</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Haitian-Americans</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Regulation and Deregulation of Industry</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Congressional Budget Office</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Democratic Party</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">KFF (Nonprofit)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Social Security Administration</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Vance, J D</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/17/multimedia/00biz-immigration-qklc/00biz-immigration-qklc-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Mark Abramson for The New York Times</media:credit>
+      <media:description>Alfonso, who has temporary protected status as an immigrant from El Salvador, was a welder who now has pulmonary fibrosis along with other conditions. He no longer qualifies for benefits under new eligibility rules. </media:description>
+    </item>
+    <item>
+      <title>Red Cross Wants White House Meeting Over Sale of D.C. Headquarters</title>
+      <link>https://www.nytimes.com/2026/12/22/us/politics/trump-red-cross-headquarters-sale.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/22/us/politics/trump-red-cross-headquarters-sale.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/12/22/us/politics/trump-red-cross-headquarters-sale.html" rel="standout"></atom:link>
+      <description>The group’s chief executive said the Red Cross had not been consulted before a report that its building would be sold to the Trump library foundation for $25 million.</description>
+      <dc:creator>Luke Broadwater and Dan Watson</dc:creator>
+      <pubDate>Tue, 22 Dec 2026 08:50:54 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Real Estate (Commercial)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Libraries and Librarians</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Presidents and Presidency (US)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">American Red Cross</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Trump, Donald J, Presidential Library and Museum</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/21/multimedia/21dc-RedCross-jbqz/21dc-RedCross-jbqz-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Andrew Harnik/Associated Press</media:credit>
+      <media:description>The American Red Cross national headquarters near the White House in Washington. </media:description>
+    </item>
+    <item>
+      <title>NYT Reporter on Working With Cornell Students Covering Rape Allegations</title>
+      <link>https://www.nytimes.com/2026/12/22/insider/cornell-rape-investigation-reporting.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/22/insider/cornell-rape-investigation-reporting.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/12/22/insider/cornell-rape-investigation-reporting.html" rel="standout"></atom:link>
+      <description>A New York Times reporter joined student journalists at The Cornell Daily Sun to cover campus reaction to an investigation that drew national attention.</description>
+      <dc:creator>Emma Goldberg</dc:creator>
+      <pubDate>Tue, 22 Dec 2026 12:32:34 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">News and News Media</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Colleges and Universities</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Newspapers</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Sex Crimes</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Sexual Harassment</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">#MeToo Movement</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Fraternities and Sororities</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Cornell Daily Sun (Newspaper)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Cornell University</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">New York Times</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Ithaca (NY)</category>
+      <media:content height="1799" medium="image" url="https://static01.nyt.com/images/2026/12/22/multimedia/22insider-cornell-01-lfhq/22insider-cornell-01-lfhq-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Heather Ainsworth for The New York Times</media:credit>
+      <media:description>Conversations about rape allegations dominated discourse at Cornell and spread across the country in the fall.</media:description>
+    </item>
+    <item>
+      <title>Federal Officials Investigate Maine Wreath Company After 3 Workers’ Deaths</title>
+      <link>https://www.nytimes.com/2026/12/22/us/worcester-wreath-company-deaths-maine-federal-investigation.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/22/us/worcester-wreath-company-deaths-maine-federal-investigation.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/12/22/us/worcester-wreath-company-deaths-maine-federal-investigation.html" rel="standout"></atom:link>
+      <description>Three workers at a company that makes holiday wreaths, a big seasonal industry in Down East Maine, died during a respiratory virus outbreak in November.</description>
+      <dc:creator>Jesse Ellison, Jenna Russell and Ryan David Brown</dc:creator>
+      <pubDate>Tue, 22 Dec 2026 10:02:25 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Workplace Hazards and Violations</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Deaths (Fatalities)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Cemeteries</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Fines (Penalties)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Veterans</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Migrant Labor (Agriculture)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Coronavirus (2019-nCoV)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Arlington National Cemetery</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Occupational Safety and Health Administration</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Maine</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/21/multimedia/21nat-wreath-makers-promo/21nat-wreath-makers-top-gmlf-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Ryan David Brown for The New York Times</media:credit>
+    </item>
+    <item>
+      <title>For First Time Since 1940s, Steelworks in Ukrainian City Go Cold</title>
+      <link>https://www.nytimes.com/2026/12/22/world/europe/ukraine-steel-kryvyi-rih.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/22/world/europe/ukraine-steel-kryvyi-rih.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/12/22/world/europe/ukraine-steel-kryvyi-rih.html" rel="standout"></atom:link>
+      <description>The hometown of President Volodymyr Zelensky is preparing for the potential loss of thousands of jobs at a plant that has become a target for Russia’s economic warfare.</description>
+      <dc:creator>Andrew E. Kramer and David Guttenfelder</dc:creator>
+      <pubDate>Tue, 22 Dec 2026 13:04:17 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Russian Invasion of Ukraine (2022)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Steel and Iron</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Layoffs and Job Reductions</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Youth</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/21/multimedia/21biz-ai-jobs-03-thfm/21biz-ai-jobs-03-thfm-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Justin Sullivan/Getty Images</media:credit>
-      <media:description>A job seeker meeting with a recruiter during a job fair in Carson, Calif., in June.</media:description>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Factories and Manufacturing</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Mines and Mining</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Labor and Jobs</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Economic Conditions and Trends</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">ArcelorMittal SA</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Metinvest Holding LLC</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Zelensky, Volodymyr</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Kryvyi Rih (Ukraine)</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/22/multimedia/22ukraine-steel-01-jczq/22ukraine-steel-01-jczq-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:description>Employees of Metinvest, an international steel and mining group, inside the company’s processing plant in Kryvyi Rih, Ukraine, last month. </media:description>
     </item>
     <item>
-      <title>‘An Insane Gamble’: Google Researcher Quits, Citing Danger of A.I. Race</title>
-      <link>https://www.nytimes.com/2026/12/21/science/artificial-intelligence-researcher-google-departure.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/21/science/artificial-intelligence-researcher-google-departure.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/21/science/artificial-intelligence-researcher-google-departure.html" rel="standout"></atom:link>
-      <description>Neel Nanda’s expertise is in “interpretability,” or the science of understanding A.I. behavior. He fears the technology is advancing too fast for the field to keep up.</description>
-      <dc:creator>Dylan Freedman</dc:creator>
-      <pubDate>Mon, 21 Dec 2026 19:12:02 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Artificial Intelligence</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Research</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Google Inc</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">OpenAI Labs</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">METR (Model Evaluation &amp; Threat Research) (Nonprofit)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Nanda, Neel</category>
-      <media:content height="1240" medium="image" url="https://static01.nyt.com/images/2026/12/21/multimedia/21SCI-AI-NANDA-stillpromo/21SCI-AI-NANDA-stillpromo-mediumSquareAt3X.jpg" width="1240"></media:content>
-      <media:credit>Andrew Testa for The New York Times</media:credit>
+      <title>Ukraine’s Etsy Artisans Make Wedding Keepsakes Under Fire</title>
+      <link>https://www.nytimes.com/2026/12/22/style/ukraine-etsy-sellers-wedding-shops.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/22/style/ukraine-etsy-sellers-wedding-shops.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/12/22/style/ukraine-etsy-sellers-wedding-shops.html" rel="standout"></atom:link>
+      <description>In the past few years, thousands of entrepreneurs have taken to the platform to sell bespoke decorations, veils, invites and more.</description>
+      <dc:creator>Shivani Vora</dc:creator>
+      <pubDate>Tue, 22 Dec 2026 13:44:59 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Russian Invasion of Ukraine (2022)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Dnipro (Ukraine)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Kyiv (Ukraine)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Shopping and Retail</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Weddings and Engagements</category>
+      <media:content height="993" medium="image" url="https://static01.nyt.com/images/2026/12/22/fashion/22ST-UKRAINE-WEDDING-top/22ST-UKRAINE-WEDDING-top-mediumSquareAt3X.png" width="993"></media:content>
+      <media:credit>Тatka Shetsko, Julia Kyrychyk</media:credit>
+      <media:description>Kateryna Tereshchenko, left, runs the invitation business By Kate Shop on Etsy. On the right, an accessory made by Olha Kotyk, who owns the Etsy shop Accessories Lunel.</media:description>
+    </item>
+    <item>
+      <title>The Billionaire at the Center of Russia’s Weapons Deals With Iran</title>
+      <link>https://www.nytimes.com/2026/12/21/world/europe/dzhamaldin-pashaev-russia-iran-war-weapons.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/21/world/europe/dzhamaldin-pashaev-russia-iran-war-weapons.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/12/21/world/europe/dzhamaldin-pashaev-russia-iran-war-weapons.html" rel="standout"></atom:link>
+      <description>Dzhamaldin Pashaev has used his ships to help Moscow acquire weapons and technology from abroad, providing crucial supplies for the war against Ukraine.</description>
+      <dc:creator>Michael Schwirtz and Adam Goldman</dc:creator>
+      <pubDate>Tue, 22 Dec 2026 14:13:49 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Russian Invasion of Ukraine (2022)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">International Relations</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">US and Israeli Attack on Iran (2026)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Espionage and Intelligence Services</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States International Relations</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">War and Armed Conflicts</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Arms Trade</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Federal Security Service</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Caspian Sea</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Russia</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Iran</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/15/multimedia/15int-russia-weapons-01-pqzt/15int-russia-weapons-01-pqzt-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Arash Khamooshi/Polaris for The New York Times</media:credit>
+      <media:description>Shahed drones at a military parade in Tehran in 2024. Dzhamaldin Pashaev’s ships have transported Iran-produced drones and other weapons to Russia.</media:description>
+    </item>
+    <item>
+      <title>Eisenkot to Meet Trump Just 12 Days After Becoming Israeli Prime Minister</title>
+      <link>https://www.nytimes.com/2026/12/22/us/politics/trump-eisenkot-meeting-israel.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/22/us/politics/trump-eisenkot-meeting-israel.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/12/22/us/politics/trump-eisenkot-meeting-israel.html" rel="standout"></atom:link>
+      <description>The face-to-face meeting in at Mar-a-Lago in Florida is scheduled as Democrats taking control of Congress in January have signaled that they want to curtail U.S. military aid to Israel.</description>
+      <dc:creator>Katie Rogers</dc:creator>
+      <pubDate>Tue, 22 Dec 2026 10:02:40 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">US and Israeli Attack on Iran (2026)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Defense and Military Forces</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Foreign Aid</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States International Relations</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Iran-Israel War (2025- )</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Israel-Gaza War (2023- )</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Peace Process</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Eisenkot, Gadi</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Netanyahu, Benjamin</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Gaza Strip</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Iran</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Israel</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Palm Beach (Fla)</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/22/multimedia/22dc-prexy-vidcover/22dc-prexy-mvzh-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Al Drago for The New York Times</media:credit>
     </item>
     <item>
       <title>Trump’s Year-End Foreign Policy: Iran Stalemate, Unhappy Allies, China Standoffs</title>
@@ -97,7 +293,7 @@
       <atom:link href="https://www.nytimes.com/2026/12/21/us/politics/trump-china-iran-ukraine-world.html" rel="standout"></atom:link>
       <description>In Iran, Ukraine and now China, President Trump saw 2026 as the year of flexing American power. As he blew past warning signs, his efforts often backfired.</description>
       <dc:creator>David E. Sanger</dc:creator>
-      <pubDate>Mon, 21 Dec 2026 23:38:07 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 14:14:40 +0000</pubDate>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">internal-open-access-from-nl</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">United States International Relations</category>
@@ -133,251 +329,143 @@
       <media:description>President Trump at the Group of 20 summit in Florida last week.</media:description>
     </item>
     <item>
-      <title>Hegseth’s War on a ‘Godless’ and ‘Toxic’ Culture Is Upending the Military</title>
-      <link>https://www.nytimes.com/2026/12/21/us/hegseths-military-religion.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/21/us/hegseths-military-religion.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/21/us/hegseths-military-religion.html" rel="standout"></atom:link>
-      <description>Defense Secretary Pete Hegseth’s hypermasculine Christian faith has been central to his campaign to revive the military’s “warrior ethos.”</description>
-      <dc:creator>Greg Jaffe</dc:creator>
-      <pubDate>Mon, 21 Dec 2026 16:58:01 +0000</pubDate>
+      <title>Hegseth Summoned to Testify Before Senate Panel in January</title>
+      <link>https://www.nytimes.com/2026/12/22/us/politics/hegseth-senate-hearing-iran.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/22/us/politics/hegseth-senate-hearing-iran.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/12/22/us/politics/hegseth-senate-hearing-iran.html" rel="standout"></atom:link>
+      <description>Senator Jack Reed, the incoming Democratic chairman of the Senate Armed Services Committee, said the hearing would focus on the war with Iran.</description>
+      <dc:creator>Eric Schmitt</dc:creator>
+      <pubDate>Tue, 22 Dec 2026 14:47:00 +0000</pubDate>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Defense and Military Forces</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Chaplains</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Christians and Christianity</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Defense Department</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Hegseth, Pete</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">internal-open-access-from-nl</category>
-      <media:content height="1798" medium="image" url="https://static01.nyt.com/images/2026/12/19/multimedia/00dc-hegseth-faith-hmtg/00dc-hegseth-faith-hmtg-mediumSquareAt3X-v2.jpg" width="1800"></media:content>
-      <media:credit>Haiyun Jiang/The New York Times</media:credit>
-    </item>
-    <item>
-      <title>In This U.S. Boat Strike, a Rare Case of Survivors</title>
-      <link>https://www.nytimes.com/2026/12/21/us/us-boat-strike-survivors.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/21/us/us-boat-strike-survivors.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/21/us/us-boat-strike-survivors.html" rel="standout"></atom:link>
-      <description>Three men were pulled out of the sea. But Colombia’s description of the events differs from the U.S. version.</description>
-      <dc:creator>Eric Schmitt, Genevieve Glatsky and Annie Correal</dc:creator>
-      <pubDate>Mon, 21 Dec 2026 23:59:29 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Defense and Military Forces</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Rescues</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Targeted Killings</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">US Strikes on Alleged Drug Traffickers (2025- )</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Drug Abuse and Traffic</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Defense Department</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Hegseth, Pete</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Caribbean Area</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Colombia</category>
-      <media:content height="1801" medium="image" url="https://static01.nyt.com/images/2026/12/21/multimedia/21dc-boat-strike-ltkz/21dc-boat-strike-ltkz-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Federico Rios for The New York Times</media:credit>
-      <media:description>In 2025, the remains of a burned boat on the Guajira Peninsula in Colombia were linked to the Trump administration’s boat strike campaign.</media:description>
-    </item>
-    <item>
-      <title>President Trump Watched John McEntee’s Speech At Turning Point. Then He Called Him.</title>
-      <link>https://www.nytimes.com/2026/12/21/us/politics/mcentee-trump-vance-rubio-2028.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/21/us/politics/mcentee-trump-vance-rubio-2028.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/21/us/politics/mcentee-trump-vance-rubio-2028.html" rel="standout"></atom:link>
-      <description>In his remarks, the former presidential aide said the war in Iran was a “big, fat mistake.” Later, he and Mr. Trump discussed Vice President JD Vance and Secretary of State Marco Rubio.</description>
-      <dc:creator>Emily Davies</dc:creator>
-      <pubDate>Tue, 22 Dec 2026 01:26:43 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">McEntee, John</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Turning Point USA</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Speeches and Statements</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Vance, J D</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Rubio, Marco</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Presidential Election of 2028</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">US and Israeli Attack on Iran (2026)</category>
-      <media:content height="1801" medium="image" url="https://static01.nyt.com/images/2026/12/21/multimedia/21pol-mcentee-trump-01-vgwm/21pol-mcentee-trump-01-vgwm-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Daniel Cole/Reuters</media:credit>
-      <media:description>John McEntee, an aide to President Trump during his first term, speaks during Turning Point USA’s conference in Phoenix on Friday.</media:description>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Senate Committee on Armed Services</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Defense Department</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Hegseth, Pete</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Reed, Jack</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/22/multimedia/22dc-hegseth-testify-cklw/22dc-hegseth-testify-cklw-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Alex Kent/The New York Times</media:credit>
+      <media:description>An appearance before the Senate Armed Services Committee in January would be the first time since July that Defense Secretary Pete Hegseth has appeared before Congress.</media:description>
     </item>
     <item>
-      <title>Switched at Birth, They Are Forging an Uneasy Partnership</title>
-      <link>https://www.nytimes.com/2026/12/21/us/north-dakota-hospital-switched-birth-lawsuit.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/21/us/north-dakota-hospital-switched-birth-lawsuit.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/21/us/north-dakota-hospital-switched-birth-lawsuit.html" rel="standout"></atom:link>
-      <description>Kyle Bylin and Jeremy Morrison are suing the North Dakota hospital where they were switched as newborns in 1988 while navigating a delicate relationship with each other and the past.</description>
-      <dc:creator>Mack Liederman</dc:creator>
-      <pubDate>Mon, 21 Dec 2026 14:22:26 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Suits and Litigation (Civil)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Malpractice</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Babies and Infants</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Tests (Medical)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Genetics and Heredity</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">DNA (Deoxyribonucleic Acid)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Hospitals</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Parenting</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">North Dakota</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Bylin, Kyle</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Morrison, Jeremy</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Content Type: Personal Profile</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">internal-eafs</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/03/multimedia/00xp-switched/00xp-switched-mediumSquareAt3X.png" width="1800"></media:content>
-      <media:credit>Kyle Bylin; Jeremy Morrison</media:credit>
-      <media:description>Kyle Bylin, left, and Jeremy Morrison were the only babies born at Unity Medical Center in Grafton, N.D., on Jan. 26, 1988. They were switched at birth, and each was raised by the other’s biological parents.</media:description>
+      <title>What to Know About the Mysterious New MERS Cases in China</title>
+      <link>https://www.nytimes.com/2026/12/22/world/asia/mers-cases-china-symptoms-virus.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/22/world/asia/mers-cases-china-symptoms-virus.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/12/22/world/asia/mers-cases-china-symptoms-virus.html" rel="standout"></atom:link>
+      <description>Officials are investigating how three cases of the Middle East Respiratory Syndrome emerged in the country’s northwest, killing one person and sickening two others.</description>
+      <dc:creator>Lily Kuo</dc:creator>
+      <pubDate>Tue, 22 Dec 2026 14:28:54 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Coronavirus (2019-nCoV)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Respiratory Diseases</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Medicine and Health</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">SARS (Severe Acute Respiratory Syndrome)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Epidemics</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Pneumonia</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">World Health Organization</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">China</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Hong Kong</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Urumqi (China)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Xinjiang (China)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">MERS (Middle East Respiratory Syndrome)</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/22/world/22china-virus/22china-virus-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>VCG, via Getty Images</media:credit>
+      <media:description>Three cases of Middle East Respiratory Syndrome, known more commonly as MERS, were confirmed in Urumqi, the capital of Xinjiang, China, on Thursday.</media:description>
     </item>
     <item>
-      <title>What Came Before the Big Bang? And 10 More Cosmic Mysteries.</title>
-      <link>https://www.nytimes.com/2026/12/21/science/astrophysics-universe-mysteries.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/21/science/astrophysics-universe-mysteries.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/21/science/astrophysics-universe-mysteries.html" rel="standout"></atom:link>
-      <description>The universe is brimming with unanswered questions. Trying to solve them could reveal profound truths about the nature of reality and our place in it.</description>
-      <dc:creator>Kenneth Chang, Katrina Miller and K. R. Callaway</dc:creator>
-      <pubDate>Mon, 21 Dec 2026 10:00:22 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Space and Astronomy</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Physics</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Planets</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Stars and Galaxies</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Extraterrestrial Life</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Solar System</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Black Holes (Space)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Eris (Dwarf Planet)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Mathematics</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Time</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Loeb, Abraham (1962- )</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Newton, Isaac</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Rovelli, Carlo (1956- )</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Gravitation and Gravity</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Quantum Theory</category>
-    </item>
-    <item>
-      <title>The Astronomer Stacy McGaugh Says Dark Matter Isn’t Real. Is He a Visionary?</title>
-      <link>https://www.nytimes.com/2026/12/21/science/astronomy-dark-matter-gravity-mcgaugh.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/21/science/astronomy-dark-matter-gravity-mcgaugh.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/21/science/astronomy-dark-matter-gravity-mcgaugh.html" rel="standout"></atom:link>
-      <description>Most scientists consider the existence of dark matter an established fact of the cosmos. Reluctantly, Stacy McGaugh has embraced a different idea.</description>
-      <dc:creator>Katrina Miller</dc:creator>
-      <pubDate>Mon, 21 Dec 2026 23:49:53 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">McGaugh, Stacy (1964- )</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Space and Astronomy</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Stars and Galaxies</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Dark Matter (Astronomy)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Physics</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Gravitation and Gravity</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Carnegie Mellon University</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Case Western Reserve University</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Rubin, Vera (1928-2016)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Einstein, Albert</category>
-      <category domain="">MOND</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/21/multimedia/21SCI-UNKNOWNS-MOND-02-zklh/21SCI-UNKNOWNS-MOND-03-zklh-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>ESA/Euclid Consortium/NASA</media:credit>
-    </item>
-    <item>
-      <title>Sports Law Seen as Imperfect Solution to College Athletics Problems</title>
-      <link>https://www.nytimes.com/2026/12/21/us/protect-college-sports-act-universities-student-athletes.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/21/us/protect-college-sports-act-universities-student-athletes.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/21/us/protect-college-sports-act-universities-student-athletes.html" rel="standout"></atom:link>
-      <description>The legislation to overhaul college athletics, which dominates campus culture at many schools, will solve some, but not all, of their sports-related problems.</description>
-      <dc:creator>Vimal Patel and Mark Arsenault</dc:creator>
-      <pubDate>Mon, 21 Dec 2026 23:05:50 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">College Athletics</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Colleges and Universities</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Law and Legislation</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">National Collegiate Athletic Assn</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Foreign Students (in US)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Student Athlete Compensation</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">United States</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Regulation and Deregulation of Industry</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Antitrust Laws and Competition Issues</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Tennis</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Hockey, Ice</category>
-      <media:content height="1801" medium="image" url="https://static01.nyt.com/images/2026/12/21/multimedia/21nat-college-sports-wvtm/21nat-college-sports-wvtm-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Scott W. Grau/Icon Sportswire, via Getty Images</media:credit>
-      <media:description>College hockey relies heavily on international players and could be particularly affected by the Protect College Sports Act.</media:description>
-    </item>
-    <item>
-      <title>Students Solve Cold Case, Finding New York Artist Missing Since 2023</title>
-      <link>https://www.nytimes.com/2026/12/21/nyregion/suny-delhi-gabrielle-becker-missing-person-solved.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/21/nyregion/suny-delhi-gabrielle-becker-missing-person-solved.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/21/nyregion/suny-delhi-gabrielle-becker-missing-person-solved.html" rel="standout"></atom:link>
-      <description>Using dispatch logs, topographical maps and an unexpected cell-tower ping, college students from an unsolved-case class found Gabrielle Becker’s remains in the Catskill Mountains.</description>
-      <dc:creator>Adeel Hassan</dc:creator>
-      <pubDate>Mon, 21 Dec 2026 20:03:31 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Missing Persons</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">State University of New York</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Criminal Justice</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Hikes and Hiking</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Catskills (NYS Area)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Deaths (Fatalities)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Colleges and Universities</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Delhi (NY)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">internal-eafs</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/20/podcasts/20xp-missing-03/20xp-missing-03-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>SUNY Delhi</media:credit>
-      <media:description>Students from the State University of New York at Delhi discovered the remains of Gabrielle Becker, 42, in the northern Catskill Mountains.</media:description>
-    </item>
-    <item>
-      <title>Hampshire College Closes Down After a Final, Emotional Commencement</title>
-      <link>https://www.nytimes.com/2026/12/21/us/hampshire-college-graduation-closes.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/21/us/hampshire-college-graduation-closes.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/21/us/hampshire-college-graduation-closes.html" rel="standout"></atom:link>
-      <description>The cheeky, renegade spirit of the college, created in 1970 as an ambitious experiment in self-directed learning, remained alive and well on Friday, when its last students graduated.</description>
-      <dc:creator>Jenna Russell</dc:creator>
-      <pubDate>Mon, 21 Dec 2026 18:51:54 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Colleges and Universities</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Commencement Speeches</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Shutdowns (Institutional)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Hampshire College</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Burns, Ken</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Amherst (Mass)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Massachusetts</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/21/multimedia/21nat-hampshire-college-qfzg/21nat-hampshire-college-qfzg-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Sophie Park for The New York Times</media:credit>
-      <media:description>Graduating Hampshire students had stayed for an abbreviated senior year.</media:description>
-    </item>
-    <item>
-      <title>They Warned Other Immigrants About ICE. Then They Were Detained.</title>
-      <link>https://www.nytimes.com/2026/12/21/nyregion/ice-arrest-immigrants-video-recording.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/21/nyregion/ice-arrest-immigrants-video-recording.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/21/nyregion/ice-arrest-immigrants-video-recording.html" rel="standout"></atom:link>
-      <description>Three undocumented immigrants on Long Island used social media to warn others when federal agents were close. It made them targets, too.</description>
-      <dc:creator>Maria Cramer, Luis Ferré-Sadurní and Hamed Aleaziz</dc:creator>
-      <pubDate>Tue, 22 Dec 2026 01:00:22 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Immigration and Customs Enforcement (US)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Immigration Detention</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Illegal Immigration</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Deportation</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Social Media</category>
+      <title>Latin America’s Oldest Democracy is Facing a Stress Test</title>
+      <link>https://www.nytimes.com/2026/12/22/world/americas/costa-rica-democracy.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/22/world/americas/costa-rica-democracy.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/12/22/world/americas/costa-rica-democracy.html" rel="standout"></atom:link>
+      <description>Right-wing leaders have tried to weaken judges, prosecutors and journalists, straining the checks that have helped make Costa Rica one of Latin America’s stablest and most democratic nations.</description>
+      <dc:creator>Simon Romero</dc:creator>
+      <pubDate>Tue, 22 Dec 2026 10:00:39 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Immunity from Prosecution</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Freedom of Speech and Expression</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Video Recordings, Downloads and Streaming</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Civil Rights and Liberties</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Freeport (NY)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Hauppauge (NY)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Long Island (NY)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/18/multimedia/00met-ice-social-01-vjgh/00met-ice-social-01-vjgh-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Victor J. Blue for The New York Times</media:credit>
-      <media:description>Despite knowing the risks, activists without legal status posted videos tracking ICE agents on Long Island.</media:description>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">La Nacion (Costa Rican Newspaper)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Chaves, Rodrigo</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Bukele, Nayib</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Costa Rica</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Latin America</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Fernandez, Laura</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">San Jose (Costa Rica)</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/16/multimedia/00int-costa-rica-democracy-01-htpw/00int-costa-rica-democracy-01-htpw-mediumSquareAt3X-v3.jpg" width="1800"></media:content>
+      <media:credit>Daniele Volpe for The New York Times</media:credit>
+      <media:description>Costa Rica’s leadership is popular, but its tactics have raised fears about the country’s path.</media:description>
     </item>
     <item>
-      <title>‘They’re Here’ and the Year the People of Minneapolis Saved America</title>
-      <link>https://www.nytimes.com/2026/12/21/opinion/minneapolis-ice-theyre-here-documentary.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/21/opinion/minneapolis-ice-theyre-here-documentary.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/21/opinion/minneapolis-ice-theyre-here-documentary.html" rel="standout"></atom:link>
-      <description>Watching the new documentary ‘They’re Here’ is a reminder of how far America has traveled in 2026, from true dread to the beginnings of hope.</description>
-      <dc:creator>Michelle Goldberg</dc:creator>
-      <pubDate>Tue, 22 Dec 2026 01:00:52 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Immigration and Customs Enforcement (US)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Minneapolis (Minn)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Demonstrations, Protests and Riots</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">They&#39;re Here (Movie)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Illegal Immigration</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Police Brutality, Misconduct and Shootings</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Federal Actions in US Cities</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Documentary Films and Programs</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Deportation</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Immigration Detention</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Good, Renee Nicole (1988-2026)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Pretti, Alex Jeffrey (1988-2026)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Minnesota</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">United States</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Ochoa, Jesus (Border Patrol Agent)</category>
+      <title>Colombia May be Closing ‘Fragmentos,’ a Peace Monument Made of 9,000 Melted Guns</title>
+      <link>https://www.nytimes.com/2026/12/22/world/americas/colombia-doris-salcedo-fragmentos.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/22/world/americas/colombia-doris-salcedo-fragmentos.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/12/22/world/americas/colombia-doris-salcedo-fragmentos.html" rel="standout"></atom:link>
+      <description>Doris Salcedo’s “Fragmentos” was made from weapons carried by Latin America’s largest rebel army. The installation commemorates a landmark peace agreement.</description>
+      <dc:creator>Annie Correal and Nathalia Angarita</dc:creator>
+      <pubDate>Tue, 22 Dec 2026 10:01:41 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Colombia</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Revolutionary Armed Forces of Colombia</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Bogota (Colombia)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">De La Espriella, Abelardo</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Santos, Juan Manuel</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Petro, Gustavo</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Treaties</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Salcedo, Doris</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Art</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Monuments and Memorials (Structures)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Sculpture</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/16/us/00int-colombia-gun-monument-cover/00int-colombia-gun-monument-cover-mediumSquareAt3X.jpg" width="1800"></media:content>
+    </item>
+    <item>
+      <title>Pangram Is the Polygraph of the A.I. Era</title>
+      <link>https://www.nytimes.com/2026/12/22/opinion/culture/pangram-ai-detection.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/22/opinion/culture/pangram-ai-detection.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/12/22/opinion/culture/pangram-ai-detection.html" rel="standout"></atom:link>
+      <description>In Pangram, I see a cautionary tale about the trust we place in machines.</description>
+      <dc:creator>Amit Katwala</dc:creator>
+      <pubDate>Tue, 22 Dec 2026 07:49:35 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Pangram Labs Inc</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Lie Detectors</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Larson, John B</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Artificial Intelligence</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Writing and Writers</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Lying</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/24/opinion/11katwala/11katwala-mediumSquareAt3X.png" width="1800"></media:content>
+      <media:credit>Stephan Dybus</media:credit>
+    </item>
+    <item>
+      <title>A Philosophy of Attention That Is Changing How I Live</title>
+      <link>https://www.nytimes.com/2026/12/22/opinion/ezra-klein-podcast-meghan-ogieblyn.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/22/opinion/ezra-klein-podcast-meghan-ogieblyn.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/12/22/opinion/ezra-klein-podcast-meghan-ogieblyn.html" rel="standout"></atom:link>
+      <description>The writer Meghan O’Gieblyn discusses the works of Iris Murdoch and Simone Weil, and how turning our minds toward beauty and “the good” can transform us.</description>
+      <dc:creator>Ezra Klein and Kristin Lin</dc:creator>
+      <pubDate>Tue, 22 Dec 2026 10:01:42 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Philosophy</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Artificial Intelligence</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Liberalism (US Politics)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Murdoch, Iris</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Weil, Simone</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">O&#39;Gieblyn, Meghan</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">Will and Attention: A Memoir (Book)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Beauty (Concept)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">internal-open-access-audio</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/22/opinion/22eks-ogieblyn-image01/22eks-ogieblyn-image01-mediumSquareAt3X.png" width="1800"></media:content>
+      <media:credit>The Ezra Klein Show</media:credit>
+    </item>
+    <item>
+      <title>War Stories</title>
+      <link>https://www.nytimes.com/2026/12/22/briefing/trump-hegseth-military.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/22/briefing/trump-hegseth-military.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/12/22/briefing/trump-hegseth-military.html" rel="standout"></atom:link>
+      <description>What went wrong with President Trump’s foreign policy?</description>
+      <dc:creator>Sam Sifton</dc:creator>
+      <pubDate>Tue, 22 Dec 2026 11:39:51 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">internal-storyline-no</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">internal-open-access-from-nl</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Hegseth, Pete</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Bovino, Gregory</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Noem, Kristi</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/21/multimedia/21goldberg-plqj/21goldberg-plqj-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Pao Houa Her for The New York Times</media:credit>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Defense and Military Forces</category>
+      <media:content height="908" medium="image" url="https://static01.nyt.com/images/2026/12/19/multimedia/22themorning-nl-hegseth1/00dc-hegseth-faith-fjqt-mediumSquareAt3X.jpg" width="907"></media:content>
+      <media:credit>Haiyun Jiang for The New York Times</media:credit>
+      <media:description>President Trump and Pete Hegseth.</media:description>
     </item>
   </channel>
 </rss>

@@ -3,12 +3,12 @@
   <channel>
     <title>NYT &gt; Top Stories</title>
     <link>https://www.nytimes.com</link>
-    <atom:link href="https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml?_cb=1797901945042" rel="self" type="application/rss+xml"></atom:link>
+    <atom:link href="https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml" rel="self" type="application/rss+xml"></atom:link>
     <description></description>
     <language>en-us</language>
     <copyright>Copyright 2026 The New York Times Company</copyright>
-    <lastBuildDate>Tue, 22 Dec 2026 01:12:25 +0000</lastBuildDate>
-    <pubDate>Tue, 22 Dec 2026 01:00:52 +0000</pubDate>
+    <lastBuildDate>Tue, 22 Dec 2026 07:47:44 +0000</lastBuildDate>
+    <pubDate>Tue, 22 Dec 2026 06:23:59 +0000</pubDate>
     <image>
       <title>NYT &gt; Top Stories</title>
       <url>https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png</url>
@@ -21,7 +21,7 @@
       <atom:link href="https://www.nytimes.com/2026/12/21/us/politics/ai-chips-exports-bill.html" rel="standout"></atom:link>
       <description>The 331-0 vote reflected mounting concern in Congress about how Chinese firms have circumvented U.S. controls to gain access to the semiconductors they need to train A.I. models.</description>
       <dc:creator>Catie Edmondson and Cecilia Kang</dc:creator>
-      <pubDate>Mon, 21 Dec 2026 23:27:11 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 05:42:29 +0000</pubDate>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Artificial Intelligence</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Computer Chips</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
@@ -97,7 +97,7 @@
       <atom:link href="https://www.nytimes.com/2026/12/21/us/politics/trump-china-iran-ukraine-world.html" rel="standout"></atom:link>
       <description>In Iran, Ukraine and now China, President Trump saw 2026 as the year of flexing American power. As he blew past warning signs, his efforts often backfired.</description>
       <dc:creator>David E. Sanger</dc:creator>
-      <pubDate>Mon, 21 Dec 2026 23:38:06 +0000</pubDate>
+      <pubDate>Mon, 21 Dec 2026 23:38:07 +0000</pubDate>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">internal-open-access-from-nl</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">United States International Relations</category>
@@ -172,47 +172,24 @@
       <media:description>In 2025, the remains of a burned boat on the Guajira Peninsula in Colombia were linked to the Trump administration’s boat strike campaign.</media:description>
     </item>
     <item>
-      <title>Trump Administration Proposes Paying Married Stay-at-Home Parents</title>
-      <link>https://www.nytimes.com/2026/12/21/us/politics/trump-vance-child-care-stay-at-home-parents.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/21/us/politics/trump-vance-child-care-stay-at-home-parents.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/21/us/politics/trump-vance-child-care-stay-at-home-parents.html" rel="standout"></atom:link>
-      <description>The rules, a priority for Vice President JD Vance, would use a fund for low-income working parents. They would also cut off American children with immigrant parents from the benefits.</description>
-      <dc:creator>Coral Davenport</dc:creator>
-      <pubDate>Mon, 21 Dec 2026 21:48:37 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Child Tax Credits and Stipends</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Child Care</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Administration for Children and Families</category>
+      <title>President Trump Watched John McEntee’s Speech At Turning Point. Then He Called Him.</title>
+      <link>https://www.nytimes.com/2026/12/21/us/politics/mcentee-trump-vance-rubio-2028.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/21/us/politics/mcentee-trump-vance-rubio-2028.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/12/21/us/politics/mcentee-trump-vance-rubio-2028.html" rel="standout"></atom:link>
+      <description>In his remarks, the former presidential aide said the war in Iran was a “big, fat mistake.” Later, he and Mr. Trump discussed Vice President JD Vance and Secretary of State Marco Rubio.</description>
+      <dc:creator>Emily Davies</dc:creator>
+      <pubDate>Tue, 22 Dec 2026 01:26:43 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">McEntee, John</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Turning Point USA</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Speeches and Statements</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Vance, J D</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Day Care Centers</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Immigration and Emigration</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Single Parents</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Head Start Program</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Education (Pre-School)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Families and Family Life</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/11/18/multimedia/18dc-childcare-bhwg/18dc-childcare-bhwg-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Ruth Fremson/The New York Times</media:credit>
-      <media:description>The proposed changes are part of a slew of recent efforts by the Trump administration to reshape American child care.</media:description>
-    </item>
-    <item>
-      <title>Elon Musk and SpaceX Donate $20 Billion to Trump Accounts for Children</title>
-      <link>https://www.nytimes.com/2026/12/21/business/elon-musk-spacex-trump-accounts.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/21/business/elon-musk-spacex-trump-accounts.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/21/business/elon-musk-spacex-trump-accounts.html" rel="standout"></atom:link>
-      <description>Elon Musk, the world’s richest man, is making his largest charitable donation by contributing shares in his company to Trump accounts for children.</description>
-      <dc:creator>Theodore Schleifer</dc:creator>
-      <pubDate>Mon, 21 Dec 2026 21:06:30 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Philanthropy</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Space Exploration Technologies Corp</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Musk, Elon</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Child Savings Accounts</category>
-      <category domain="">Trump accounts</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Stocks and Bonds</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/21/multimedia/21biz-spacex-donation-zjmc/21biz-spacex-donation-zjmc-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Brendan McDermid/Reuters</media:credit>
-      <media:description>Elon Musk speaking via video when SpaceX went public in June. The company’s shares were trading at over $150 on Monday. </media:description>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Rubio, Marco</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Presidential Election of 2028</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">US and Israeli Attack on Iran (2026)</category>
+      <media:content height="1801" medium="image" url="https://static01.nyt.com/images/2026/12/21/multimedia/21pol-mcentee-trump-01-vgwm/21pol-mcentee-trump-01-vgwm-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Daniel Cole/Reuters</media:credit>
+      <media:description>John McEntee, an aide to President Trump during his first term, speaks during Turning Point USA’s conference in Phoenix on Friday.</media:description>
     </item>
     <item>
       <title>Switched at Birth, They Are Forging an Uneasy Partnership</title>
@@ -286,24 +263,48 @@
       <media:credit>ESA/Euclid Consortium/NASA</media:credit>
     </item>
     <item>
-      <title>President Trump Watched John McEntee’s Speech At Turning Point. Then He Called Him.</title>
-      <link>https://www.nytimes.com/2026/12/21/us/politics/mcentee-trump-vance-rubio-2028.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/21/us/politics/mcentee-trump-vance-rubio-2028.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/21/us/politics/mcentee-trump-vance-rubio-2028.html" rel="standout"></atom:link>
-      <description>In his remarks, the former presidential aide said the war in Iran was a “big, fat mistake.” Later, he and Mr. Trump discussed Vice President JD Vance and Secretary of State Marco Rubio.</description>
-      <dc:creator>Emily Davies</dc:creator>
-      <pubDate>Mon, 21 Dec 2026 22:29:02 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">McEntee, John</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Turning Point USA</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Speeches and Statements</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Vance, J D</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Rubio, Marco</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Presidential Election of 2028</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">US and Israeli Attack on Iran (2026)</category>
-      <media:content height="1801" medium="image" url="https://static01.nyt.com/images/2026/12/21/multimedia/21pol-mcentee-trump-01-vgwm/21pol-mcentee-trump-01-vgwm-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Daniel Cole/Reuters</media:credit>
-      <media:description>John McEntee, an aide to President Trump during his first term, speaks during Turning Point USA’s conference in Phoenix on Friday.</media:description>
+      <title>Sports Law Seen as Imperfect Solution to College Athletics Problems</title>
+      <link>https://www.nytimes.com/2026/12/21/us/protect-college-sports-act-universities-student-athletes.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/21/us/protect-college-sports-act-universities-student-athletes.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/12/21/us/protect-college-sports-act-universities-student-athletes.html" rel="standout"></atom:link>
+      <description>The legislation to overhaul college athletics, which dominates campus culture at many schools, will solve some, but not all, of their sports-related problems.</description>
+      <dc:creator>Vimal Patel and Mark Arsenault</dc:creator>
+      <pubDate>Mon, 21 Dec 2026 23:05:50 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">College Athletics</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Colleges and Universities</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Law and Legislation</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">National Collegiate Athletic Assn</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Foreign Students (in US)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Student Athlete Compensation</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">United States</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Regulation and Deregulation of Industry</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Antitrust Laws and Competition Issues</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Tennis</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Hockey, Ice</category>
+      <media:content height="1801" medium="image" url="https://static01.nyt.com/images/2026/12/21/multimedia/21nat-college-sports-wvtm/21nat-college-sports-wvtm-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Scott W. Grau/Icon Sportswire, via Getty Images</media:credit>
+      <media:description>College hockey relies heavily on international players and could be particularly affected by the Protect College Sports Act.</media:description>
+    </item>
+    <item>
+      <title>Students Solve Cold Case, Finding New York Artist Missing Since 2023</title>
+      <link>https://www.nytimes.com/2026/12/21/nyregion/suny-delhi-gabrielle-becker-missing-person-solved.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/21/nyregion/suny-delhi-gabrielle-becker-missing-person-solved.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/12/21/nyregion/suny-delhi-gabrielle-becker-missing-person-solved.html" rel="standout"></atom:link>
+      <description>Using dispatch logs, topographical maps and an unexpected cell-tower ping, college students from an unsolved-case class found Gabrielle Becker’s remains in the Catskill Mountains.</description>
+      <dc:creator>Adeel Hassan</dc:creator>
+      <pubDate>Mon, 21 Dec 2026 20:03:31 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Missing Persons</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">State University of New York</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Criminal Justice</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Hikes and Hiking</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Catskills (NYS Area)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Deaths (Fatalities)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Colleges and Universities</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Delhi (NY)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">internal-eafs</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/20/podcasts/20xp-missing-03/20xp-missing-03-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>SUNY Delhi</media:credit>
+      <media:description>Students from the State University of New York at Delhi discovered the remains of Gabrielle Becker, 42, in the northern Catskill Mountains.</media:description>
     </item>
     <item>
       <title>Hampshire College Closes Down After a Final, Emotional Commencement</title>
@@ -347,69 +348,6 @@
       <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/18/multimedia/00met-ice-social-01-vjgh/00met-ice-social-01-vjgh-mediumSquareAt3X.jpg" width="1800"></media:content>
       <media:credit>Victor J. Blue for The New York Times</media:credit>
       <media:description>Despite knowing the risks, activists without legal status posted videos tracking ICE agents on Long Island.</media:description>
-    </item>
-    <item>
-      <title>Students Solve Cold Case, Finding New York Artist Missing Since 2023</title>
-      <link>https://www.nytimes.com/2026/12/21/nyregion/suny-delhi-gabrielle-becker-missing-person-solved.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/21/nyregion/suny-delhi-gabrielle-becker-missing-person-solved.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/21/nyregion/suny-delhi-gabrielle-becker-missing-person-solved.html" rel="standout"></atom:link>
-      <description>Using dispatch logs, topographical maps and an unexpected cell-tower ping, college students from an unsolved-case class found Gabrielle Becker’s remains in the Catskill Mountains.</description>
-      <dc:creator>Adeel Hassan</dc:creator>
-      <pubDate>Mon, 21 Dec 2026 20:03:31 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Missing Persons</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">State University of New York</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Criminal Justice</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Hikes and Hiking</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Catskills (NYS Area)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Deaths (Fatalities)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Colleges and Universities</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Delhi (NY)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">internal-eafs</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/20/podcasts/20xp-missing-03/20xp-missing-03-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>SUNY Delhi</media:credit>
-      <media:description>Students from the State University of New York at Delhi discovered the remains of Gabrielle Becker, 42, in the northern Catskill Mountains.</media:description>
-    </item>
-    <item>
-      <title>Snow and Rain Could Snarl Christmas Travel for Millions Across the U.S. This Week</title>
-      <link>https://www.nytimes.com/2026/12/21/weather/christmas-storm-travel-rain-snow.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/21/weather/christmas-storm-travel-rain-snow.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/21/weather/christmas-storm-travel-rain-snow.html" rel="standout"></atom:link>
-      <description>Christmas week kicks off with snow and rain in the Pacific Northwest. An East Coast storm could cause delays.</description>
-      <dc:creator>Judson Jones</dc:creator>
-      <pubDate>Mon, 21 Dec 2026 16:45:13 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Weather</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Rain</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Floods</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Snow and Snowstorms</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Christmas</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Cold and Cold Spells</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Delays (Transportation)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Coastal Areas</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">United States</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/21/multimedia/21WEA-holidayforecast-gcfq/21WEA-holidayforecast-gcfq-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Kamil Krzaczynski/Agence France-Presse — Getty Images</media:credit>
-      <media:description>The holiday season is one of the busiest travel times in the United States.</media:description>
-    </item>
-    <item>
-      <title>Storm in Seattle Strands Travelers Leaves Nearly 300,000 Without Power</title>
-      <link>https://www.nytimes.com/2026/12/21/weather/washington-snow-storm-seattle-tacoma-airport.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/21/weather/washington-snow-storm-seattle-tacoma-airport.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/21/weather/washington-snow-storm-seattle-tacoma-airport.html" rel="standout"></atom:link>
-      <description>An unexpectedly heavy pre-Christmas snowstorm brought Seattle-Tacoma International Airport to a standstill, forcing hundreds of flight cancellations and delays.</description>
-      <dc:creator>Billy Witz and Remy Tumin</dc:creator>
-      <pubDate>Mon, 21 Dec 2026 21:14:39 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Snow and Snowstorms</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Seattle (Wash)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Power Failures and Blackouts</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Tacoma (Wash)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Seattle-Tacoma International Airport</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Airlines and Airplanes</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Airports</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Delays (Transportation)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">internal-eafs</category>
-      <media:content height="950" medium="image" url="https://static01.nyt.com/images/2026/12/21/multimedia/21xp-northwest-weather-phcq/21xp-northwest-weather-phcq-mediumSquareAt3X.jpg" width="949"></media:content>
-      <media:credit>@Orangehoncho/Instagram via Reuters</media:credit>
-      <media:description>Snowy weather caused a ground stop at Seattle-Tacoma International Airport on Sunday night.</media:description>
     </item>
     <item>
       <title>‘They’re Here’ and the Year the People of Minneapolis Saved America</title>

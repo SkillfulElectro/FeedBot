@@ -3,31 +3,110 @@
   <channel>
     <title>NYT &gt; Top Stories</title>
     <link>https://www.nytimes.com</link>
-    <atom:link href="https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml?_cb=1798853007586" rel="self" type="application/rss+xml"></atom:link>
+    <atom:link href="https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml" rel="self" type="application/rss+xml"></atom:link>
     <description></description>
     <language>en-us</language>
     <copyright>Copyright 2027 The New York Times Company</copyright>
-    <lastBuildDate>Sat, 02 Jan 2027 01:23:27 +0000</lastBuildDate>
-    <pubDate>Sat, 02 Jan 2027 01:20:19 +0000</pubDate>
+    <lastBuildDate>Sat, 02 Jan 2027 08:18:47 +0000</lastBuildDate>
+    <pubDate>Sat, 02 Jan 2027 07:31:33 +0000</pubDate>
     <image>
       <title>NYT &gt; Top Stories</title>
       <url>https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png</url>
       <link>https://www.nytimes.com</link>
     </image>
     <item>
-      <title>Trump Cites Iran’s Conduct and Diplomatic Failures in Announcing the New Strikes</title>
-      <link>https://www.nytimes.com/2027/01/01/world/middleeast/trump-iran-strikes-diplomatic-failures.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2027/01/01/world/middleeast/trump-iran-strikes-diplomatic-failures.html</guid>
-      <atom:link href="https://www.nytimes.com/2027/01/01/world/middleeast/trump-iran-strikes-diplomatic-failures.html" rel="standout"></atom:link>
-      <description>The president noted “increasingly brazen conduct” by Tehran in explaining the U.S. initiative.</description>
-      <dc:creator>Erica L. Green</dc:creator>
-      <pubDate>Fri, 01 Jan 2027 23:59:17 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Iran</category>
+      <title>Facing a New Political Order, Trump Shows That He Can Still Set the Agenda</title>
+      <link>https://www.nytimes.com/2027/01/01/us/politics/trump-iran-war-power.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2027/01/01/us/politics/trump-iran-war-power.html</guid>
+      <atom:link href="https://www.nytimes.com/2027/01/01/us/politics/trump-iran-war-power.html" rel="standout"></atom:link>
+      <description>Missiles began falling on Iran roughly 36 hours before a new Democratic Congress takes over on Capitol Hill, setting the stage for a clash over who is really in charge in Washington for the next two years.</description>
+      <dc:creator>Peter Baker</dc:creator>
+      <pubDate>Sat, 02 Jan 2027 02:39:09 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">US and Israeli Attack on Iran (2026)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">US-Cuba Conflict (2026- )</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States International Relations</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Midterm Elections (2026)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">House of Representatives</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Senate</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">War and Armed Conflicts</category>
-      <media:content height="1801" medium="image" url="https://static01.nyt.com/images/2027/01/01/multimedia/01iran-blog-trump1-whbg/01iran-blog-trump1-whbg-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2027/01/01/multimedia/01dc-trump-wqft/01dc-trump-wqft-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Haiyun Jiang/The New York Times</media:credit>
+      <media:description>President Trump may have passed the zenith of his power, but he has no intention of quietly transitioning to a new political order or abandoning his goals.</media:description>
+    </item>
+    <item>
+      <title>Massive Strikes in Iran and Trump’s Unclear End Game</title>
+      <link>https://www.nytimes.com/2027/01/01/us/politics/trump-iran-strikes-end-game.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2027/01/01/us/politics/trump-iran-strikes-end-game.html</guid>
+      <atom:link href="https://www.nytimes.com/2027/01/01/us/politics/trump-iran-strikes-end-game.html" rel="standout"></atom:link>
+      <description>President Trump took the nation back to war against Iran without explaining how this round will achieve what previous bombing did not.</description>
+      <dc:creator>David E. Sanger</dc:creator>
+      <pubDate>Sat, 02 Jan 2027 05:03:33 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">US and Israeli Attack on Iran (2026)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States International Relations</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Iran</category>
+      <media:content height="1801" medium="image" url="https://static01.nyt.com/images/2027/01/01/multimedia/01dc-prexy-gqmp/01dc-prexy-gqmp-mediumSquareAt3X.jpg" width="1800"></media:content>
       <media:credit>Pete Marovich for The New York Times</media:credit>
-      <media:description>President Trump at a news conference at Mar-a-Lago on Monday.</media:description>
+      <media:description>President Trump during a news conference on Monday. The United States launched attacks on drone and missile storage sites in Cuba at the beginning of this week, and renewed attacks on Iran at the end of the week.</media:description>
+    </item>
+    <item>
+      <title>Congressional Democrats Vow to Curb Trump’s Use of Military Force</title>
+      <link>https://www.nytimes.com/2027/01/01/world/middleeast/iran-war-us-strikes-trump-congress-democrats.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2027/01/01/world/middleeast/iran-war-us-strikes-trump-congress-democrats.html</guid>
+      <atom:link href="https://www.nytimes.com/2027/01/01/world/middleeast/iran-war-us-strikes-trump-congress-democrats.html" rel="standout"></atom:link>
+      <description>“The new Senate Democratic majority will use every constitutional tool at our disposal to rein him in,” Senator Chuck Schumer said in a statement.</description>
+      <dc:creator>Michael Gold</dc:creator>
+      <pubDate>Sat, 02 Jan 2027 03:37:19 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">US and Israeli Attack on Iran (2026)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States International Relations</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Impeachment</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Democratic Party</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Senate</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">House of Representatives</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Coons, Christopher A</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Jeffries, Hakeem</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Jordan, Jim (1964- )</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Khanna, Ro</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Meeks, Gregory W</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Schumer, Charles E</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2027/01/01/multimedia/01iran-blog-live-congress-reax-fwgb/01iran-blog-live-congress-reax-fwgb-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Tierney L. Cross for The New York Times</media:credit>
+      <media:description>Senator Chuck Schumer, who will become the Senate majority leader soon, said that the war on Iran must come to a quick end.</media:description>
+    </item>
+    <item>
+      <title>The Los Angeles Flood Control System Confronts a Deluge</title>
+      <link>https://www.nytimes.com/2027/01/01/weather/los-angeles-flood-control-dams.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2027/01/01/weather/los-angeles-flood-control-dams.html</guid>
+      <atom:link href="https://www.nytimes.com/2027/01/01/weather/los-angeles-flood-control-dams.html" rel="standout"></atom:link>
+      <description>The system can hold vast amounts, and what it cannot is channeled to the aquifer.</description>
+      <dc:creator>Ishani Desai and Shawn Hubler</dc:creator>
+      <pubDate>Sat, 02 Jan 2027 03:45:05 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Floods</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Levees and Dams</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Infrastructure (Public Works)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Los Angeles (Calif)</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2027/01/01/multimedia/01calif-storms-live-dams-ghbv/01calif-storms-live-dams-ghbv-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Mario Tama/Getty Images</media:credit>
+      <media:description>Storm runoff flows through the Arroyo Seco near the Rose Bowl stadium in Pasadena, Calif., on Friday.</media:description>
+    </item>
+    <item>
+      <title>Storm Brings Fresh Devastation to Altadena, Hit Hard by Wildfires</title>
+      <link>https://www.nytimes.com/2027/01/01/weather/california-floods-fire-altadena.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2027/01/01/weather/california-floods-fire-altadena.html</guid>
+      <atom:link href="https://www.nytimes.com/2027/01/01/weather/california-floods-fire-altadena.html" rel="standout"></atom:link>
+      <description>After half of the area’s homes were razed by fire, torrential rains and a tornado tore through the area and turned construction sites into mud.</description>
+      <dc:creator>Lauren Herstik and Sasha von Oldershausen</dc:creator>
+      <pubDate>Sat, 02 Jan 2027 02:56:43 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Southern California Wildfires (Jan 2025)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Rain</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Disasters and Emergencies</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Altadena (Calif)</category>
+      <media:content height="1801" medium="image" url="https://static01.nyt.com/images/2027/01/02/multimedia/01calif-storms-live-altadena1/01calif-storms-live-altadena1-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Philip Cheung for The New York Times</media:credit>
+      <media:description>Clearing a mudslide on a residential street in Altadena, Calif., on Friday.</media:description>
     </item>
     <item>
       <title>JetBlue Plane Evacuated in Florida After Landing With Its Nose Gear Up</title>
@@ -35,8 +114,8 @@
       <guid isPermaLink="true">https://www.nytimes.com/2027/01/01/us/jetblue-plane-crash-fort-lauderdale.html</guid>
       <atom:link href="https://www.nytimes.com/2027/01/01/us/jetblue-plane-crash-fort-lauderdale.html" rel="standout"></atom:link>
       <description>Five passengers were taken to a hospital after the pilots declared an emergency and the plane landed with its nose gear up at the Fort Lauderdale-Hollywood International Airport on Friday evening.</description>
-      <dc:creator>Johnny Diaz</dc:creator>
-      <pubDate>Sat, 02 Jan 2027 00:28:37 +0000</pubDate>
+      <dc:creator>Johnny Diaz and Neil Reisner</dc:creator>
+      <pubDate>Sat, 02 Jan 2027 07:31:33 +0000</pubDate>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Aviation Accidents, Safety and Disasters</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Fort Lauderdale (Fla)</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Florida</category>
@@ -45,41 +124,10 @@
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">JetBlue Airways Corporation</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Fort Lauderdale-Hollywood International Airport</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Broward County (Fla)</category>
-      <media:content height="930" medium="image" url="https://static01.nyt.com/images/2027/01/01/multimedia/01xp-jet-blue/01xp-jet-blue-mediumSquareAt3X.jpg" width="931"></media:content>
-      <media:credit>Joshua Davie</media:credit>
-      <media:description>A Jet Blue airliner at Fort Lauderdale-Hollywood International Airport landed without its nose gear at the airport on Friday.</media:description>
-    </item>
-    <item>
-      <title>Tornadoes Are Unusual in Southern California. It’s Had Two This Week.</title>
-      <link>https://www.nytimes.com/2027/01/01/weather/tornadoes-southern-california-rare.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2027/01/01/weather/tornadoes-southern-california-rare.html</guid>
-      <atom:link href="https://www.nytimes.com/2027/01/01/weather/tornadoes-southern-california-rare.html" rel="standout"></atom:link>
-      <description>“This isn’t Tornado Alley, you know,” said one meteorologist in Los Angeles.</description>
-      <dc:creator>Erin McCann and Amanda Holpuch</dc:creator>
-      <pubDate>Fri, 01 Jan 2027 22:04:40 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Tornadoes</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Weather</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Winter (Season)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">National Weather Service</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Los Angeles County (Calif)</category>
-      <media:content height="1801" medium="image" url="https://static01.nyt.com/images/2027/01/01/multimedia/01calif-storms-live-tornadoes-are-rare-zvkm-copy/01calif-storms-live-tornadoes-are-rare-zvkm-copy-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Philip Cheung for The New York Times</media:credit>
-      <media:description>Two small tornadoes hit the Los Angeles area this week, causing damage to trees, flattening fences and dislodging a recreational vehicle.</media:description>
-    </item>
-    <item>
-      <title>A Sinkhole Opened Under a Home as Storm Battered Southern California</title>
-      <link>https://www.nytimes.com/2027/01/01/weather/california-sinkholes-storm.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2027/01/01/weather/california-sinkholes-storm.html</guid>
-      <atom:link href="https://www.nytimes.com/2027/01/01/weather/california-sinkholes-storm.html" rel="standout"></atom:link>
-      <description>A Hollywood Hills resident was awakened by the sound of a sinkhole opening up under her house as a powerful storm battered Southern California. Someone fell into a hole elsewhere in the city and was rescued.</description>
-      <dc:creator>Sasha von Oldershausen</dc:creator>
-      <pubDate>Sat, 02 Jan 2027 01:20:19 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Rescues</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Sinkholes</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Rain</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2027/01/01/us/01calif-storms-live-sinkhole-top/01calif-storms-live-sinkhole-top-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Monique Parent</media:credit>
-      <media:description>Firefighters told a Hollywood Hills resident, Monique Parent, to evacuate after a sinkhole opened under her house.</media:description>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Airlines and Airplanes</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2027/02/01/multimedia/01xp-jet-blue-hvzp/01xp-jet-blue-hvzp-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Marco Bello/Reuters</media:credit>
+      <media:description>A Jet Blue airliner at Fort Lauderdale-Hollywood International Airport landed without its nose gear on Friday.</media:description>
     </item>
     <item>
       <title>The Role of Trump’s Trustees in the Kennedy Center Chaos</title>
@@ -109,7 +157,7 @@
       <atom:link href="https://www.nytimes.com/2027/01/01/world/americas/carney-trump-canada-tariffs.html" rel="standout"></atom:link>
       <description>The decision by the White House to boost tariffs on Canadian autos comes as many Canadians say they would rather stand fast than give in to coercion.</description>
       <dc:creator>Ian Austen</dc:creator>
-      <pubDate>Fri, 01 Jan 2027 21:28:26 +0000</pubDate>
+      <pubDate>Fri, 01 Jan 2027 21:28:27 +0000</pubDate>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">International Trade and World Market</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Customs (Tariff)</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Factories and Manufacturing</category>
@@ -124,63 +172,20 @@
       <media:description>Vehicles crossing the Gordie Howe International Bridge connecting Windsor, Ontario, and Detroit. </media:description>
     </item>
     <item>
-      <title>Texas Attorney General Nathan Johnson Takes Aim at GOP Policies</title>
-      <link>https://www.nytimes.com/2027/01/01/us/texas-new-attorney-general-sees-a-fight-ahead-with-trump.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2027/01/01/us/texas-new-attorney-general-sees-a-fight-ahead-with-trump.html</guid>
-      <atom:link href="https://www.nytimes.com/2027/01/01/us/texas-new-attorney-general-sees-a-fight-ahead-with-trump.html" rel="standout"></atom:link>
-      <description>Nathan Johnson, the first Democrat to hold the office in a generation, said he won’t enforce a classroom Ten Commandments mandate and move against restrictions on travel for abortions.</description>
-      <dc:creator>J. David Goodman and Lauren McGaughy</dc:creator>
-      <pubDate>Fri, 01 Jan 2027 18:15:10 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Law and Legislation</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Attorneys General</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Texas</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/01/01/multimedia/01nat-tx-ag-interview-1-plcw/01nat-tx-ag-interview-1-plcw-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Jordan Vonderhaar for The New York Times</media:credit>
-      <media:description>Nathan Johnson, the attorney general-elect of Texas, in Austin earlier this month.</media:description>
-    </item>
-    <item>
-      <title>Mamdani Ran on Big Promises. How Has He Done So Far?</title>
-      <link>https://www.nytimes.com/2027/01/01/nyregion/mamdani-campaign-promises-report-card.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2027/01/01/nyregion/mamdani-campaign-promises-report-card.html</guid>
-      <atom:link href="https://www.nytimes.com/2027/01/01/nyregion/mamdani-campaign-promises-report-card.html" rel="standout"></atom:link>
-      <description>Mayor Zohran Mamdani vowed to make “relentless improvement” in New Yorkers’ lives as mayor. He has made good on some campaign promises but has abandoned others.</description>
-      <dc:creator>Sally Goldenberg and Dana Rubinstein</dc:creator>
-      <pubDate>Fri, 01 Jan 2027 16:54:45 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">New York City</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Mamdani, Zohran</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Mayors</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Politics and Government</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Budgets and Budgeting</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/28/multimedia/mamdani-promises-top-tbgv/mamdani-promises-top-tbgv-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Mostafa Bassim for The New York Times</media:credit>
-      <media:description>Mayor Zohran Mamdani has fallen short on his vow to create a Department of Public Safety to take over certain emergency police calls.</media:description>
-    </item>
-    <item>
-      <title>Diet Pills, Pets and Jet Skis: New U.S. Laws Taking Effect on Jan. 1</title>
-      <link>https://www.nytimes.com/2027/01/01/us/new-laws-taking-effect-january-2027.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2027/01/01/us/new-laws-taking-effect-january-2027.html</guid>
-      <atom:link href="https://www.nytimes.com/2027/01/01/us/new-laws-taking-effect-january-2027.html" rel="standout"></atom:link>
-      <description>On Friday, the New Year ushered in hundreds of new laws that took effect around the country. Here are some of the laws to know.</description>
-      <dc:creator>Maia Spoto</dc:creator>
-      <pubDate>Fri, 01 Jan 2027 18:46:27 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Law and Legislation</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">States (US)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Two Thousand Twenty Seven</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Artificial Intelligence</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Regulation and Deregulation of Industry</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Social Media</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Children and Childhood</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Medicaid</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Minimum Wage</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Transgender</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Interscholastic Athletics</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Pets</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Jet Skis</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/01/01/multimedia/01nat-new-laws-wvtz/01nat-new-laws-wvtz-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Brittany Greeson for The New York Times</media:credit>
-      <media:description>The minimum wage in Michigan will rise to $15.00.</media:description>
+      <title>Stewart Brand, Creator of the ‘Whole Earth Catalog,’ Has Died</title>
+      <link>https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html</guid>
+      <atom:link href="https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html" rel="standout"></atom:link>
+      <description>A counterculture guru whose compendium for hippies won a National Book Award, he became an early champion of personal computers and the internet. He was 88.</description>
+      <dc:creator>Robert D. McFadden</dc:creator>
+      <pubDate>Sat, 02 Jan 2027 03:38:48 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Computers and the Internet</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Desktop Computers</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Nineteen Hundred Sixties</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Deaths (Obituaries)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">Whole Earth Catalog (Book)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Brand, Stewart</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Long Now Foundation</category>
     </item>
     <item>
       <title>How A.I. Coaxes Us to Turn Our Brains Off</title>
@@ -201,26 +206,6 @@
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">OpenAI Labs</category>
       <media:content height="1799" medium="image" url="https://static01.nyt.com/images/2027/01/10/magazine/10mag-Brain-01/10mag-Brain-01-mediumSquareAt3X.jpg" width="1800"></media:content>
       <media:credit>Illustration by Ricardo Tomás</media:credit>
-    </item>
-    <item>
-      <title>Before Deadly Kashmir Avalanche, Villagers Warned of Danger Above Them</title>
-      <link>https://www.nytimes.com/2027/01/01/world/asia/kashmir-avalanche-india-rescue.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2027/01/01/world/asia/kashmir-avalanche-india-rescue.html</guid>
-      <atom:link href="https://www.nytimes.com/2027/01/01/world/asia/kashmir-avalanche-india-rescue.html" rel="standout"></atom:link>
-      <description>Indian rescuers have found five survivors and more than 40 bodies so far. Some residents of the area said the local government had ignored pleas to build barriers on a nearby ridge.</description>
-      <dc:creator>Showkat Nanda and Jeremy W. Peters</dc:creator>
-      <pubDate>Fri, 01 Jan 2027 20:25:15 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Avalanches</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Deaths (Fatalities)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Snow and Snowstorms</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Kashmir</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Kashmir and Jammu (India)</category>
-      <category domain=""></category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Rescues</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Himalayas</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2027/01/01/multimedia/01int-india-avalanche-4-kbfm/01int-india-avalanche-4-kbfm-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Dar Yasin/Associated Press</media:credit>
-      <media:description>A villager carrying a child along a snow-covered road, about 30 miles from Gurez Valley, where an avalanche struck in Indian-controlled Kashmir this week. The area was hit by an unusually intense snow storm.</media:description>
     </item>
     <item>
       <title>Trump’s War With Iran Has Weakened America</title>
